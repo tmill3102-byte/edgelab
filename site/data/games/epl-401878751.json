@@ -19,11 +19,11 @@
   "away": {
     "abbr": "EVE",
     "name": "Everton",
-    "record": "4-4-3",
+    "record": "4-5-3",
     "id": "368"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,44 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": 100.0,
-      "ml_away": 255.0,
-      "ml_draw": 260.0,
-      "spread_home": -0.5,
-      "spread_home_odds": -110.0,
-      "spread_away": 0.5,
-      "spread_away_odds": -130.0,
+      "ml_away": 270.0,
+      "ml_draw": 270.0,
+      "ml_home": -105.0,
       "total": 2.5,
+      "under_odds": 115.0,
       "over_odds": -140.0,
-      "under_odds": 110.0
+      "spread_away": 0.5,
+      "spread_away_odds": -125.0,
+      "spread_home": -0.5,
+      "spread_home_odds": -110.0
     }
   },
-  "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "badge": {
+    "tier": "Medium",
+    "edge": 0.0305,
+    "selection": "EVE ML",
+    "market": "1X2",
+    "book": "draftkings"
+  },
+  "model_summary": "Expected goals AVL 1.35 \u2013 EVE 1.21 \u00b7 total 2.56",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.40 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WDDDD",
+    "away": "L5 LWWLD"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "AVL ML",
-              "side": "home",
-              "line": null,
-              "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -98,27 +79,28 @@
               "selection": "EVE ML",
               "side": "away",
               "line": null,
-              "odds": 255.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 270.0,
+              "model_raw": 0.3331,
+              "model_prob": 0.2873,
+              "market_prob": 0.2567,
+              "fair_odds": 248,
+              "edge": 0.0305,
+              "edge_at_price": 0.017,
+              "ev": 0.0629,
+              "tier": "Medium",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model EVE win 33.3% vs market no-vig 25.7%.",
+                "Expected goals AVL 1.35 - EVE 1.21 (Poisson).",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes EVE 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Playable at +255 or better (current +270); re-check injuries/line 60 min before start.",
+              "proven": true
             }
           }
         },
@@ -130,27 +112,61 @@
               "selection": "Draw",
               "side": "draw",
               "line": null,
-              "odds": 260.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 270.0,
+              "model_raw": 0.2658,
+              "model_prob": 0.2604,
+              "market_prob": 0.2567,
+              "fair_odds": 284,
+              "edge": 0.0036,
+              "edge_at_price": -0.0099,
+              "ev": -0.0367,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 26.6% vs market no-vig 25.7%.",
+                "Expected goals AVL 1.35 - EVE 1.21 (Poisson).",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Market makes Draw 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +292 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "AVL ML",
+              "side": "home",
+              "line": null,
+              "odds": -105.0,
+              "model_raw": 0.4012,
+              "model_prob": 0.4524,
+              "market_prob": 0.4865,
+              "fair_odds": 121,
+              "edge": -0.0341,
+              "edge_at_price": -0.0598,
+              "ev": -0.1167,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model AVL win 40.1% vs market no-vig 48.7%.",
+                "Expected goals AVL 1.35 - EVE 1.21 (Poisson).",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes AVL 49%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at +125 or better.",
+              "proven": true
             }
           }
         }
@@ -160,6 +176,39 @@
       "market": "Spread",
       "sides": [
         {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "EVE +0.5",
+              "side": "away",
+              "line": 0.5,
+              "odds": -125.0,
+              "model_raw": 0.5988,
+              "model_prob": 0.5484,
+              "market_prob": 0.5147,
+              "fair_odds": -121,
+              "edge": 0.0336,
+              "edge_at_price": -0.0072,
+              "ev": -0.013,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model EVE +0.5 covers 59.9% vs market 51.5%.",
+                "Poisson xG AVL 1.35-1.21 EVE.",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
+              ],
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -116 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
           "side": "home",
           "offers": {
             "draftkings": {
@@ -168,58 +217,27 @@
               "side": "home",
               "line": -0.5,
               "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4012,
+              "model_prob": 0.4516,
+              "market_prob": 0.4853,
+              "fair_odds": 121,
+              "edge": -0.0336,
+              "edge_at_price": -0.0722,
+              "ev": -0.1378,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model AVL -0.5 covers 40.1% vs market 48.5%.",
+                "Poisson xG AVL 1.35-1.21 EVE.",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "EVE +0.5",
-              "side": "away",
-              "line": 0.5,
-              "odds": -130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +126 or better.",
+              "proven": true
             }
           }
         }
@@ -229,6 +247,39 @@
       "market": "Total",
       "sides": [
         {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 2.5",
+              "side": "under",
+              "line": 2.5,
+              "odds": 115.0,
+              "model_raw": 0.5297,
+              "model_prob": 0.4712,
+              "market_prob": 0.4436,
+              "fair_odds": 112,
+              "edge": 0.0275,
+              "edge_at_price": 0.0061,
+              "ev": 0.013,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model under 2.5: 53.0% vs market 44.4%.",
+                "Projected total 2.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
+              ],
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Monitor only; if anything, wait for +116 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
           "side": "over",
           "offers": {
             "draftkings": {
@@ -237,58 +288,27 @@
               "side": "over",
               "line": 2.5,
               "odds": -140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4703,
+              "model_prob": 0.5288,
+              "market_prob": 0.5564,
+              "fair_odds": -112,
+              "edge": -0.0275,
+              "edge_at_price": -0.0545,
+              "ev": -0.0934,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 2.5: 47.0% vs market 55.6%.",
+                "Projected total 2.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "EVE L5 LWWLD (MOV -0.2), AVL L5 WDDDD (MOV -0.2)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "under",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Under 2.5",
-              "side": "under",
-              "line": 2.5,
-              "odds": 110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -108 or better.",
+              "proven": true
             }
           }
         }

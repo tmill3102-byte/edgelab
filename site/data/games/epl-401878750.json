@@ -19,11 +19,11 @@
   "away": {
     "abbr": "ARS",
     "name": "Arsenal",
-    "record": "9-1-1",
+    "record": "9-2-1",
     "id": "359"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -34,26 +34,39 @@
   "lines": {
     "draftkings": {
       "ml_home": 300.0,
-      "ml_away": -115.0,
       "ml_draw": 270.0,
+      "ml_away": -110.0,
       "spread_home": 0.5,
-      "spread_home_odds": -110.0,
+      "spread_home_odds": -115.0,
       "spread_away": -0.5,
-      "spread_away_odds": -130.0,
+      "spread_away_odds": -120.0,
       "total": 2.5,
-      "over_odds": -125.0,
-      "under_odds": -105.0
+      "under_odds": 105.0,
+      "over_odds": -125.0
     }
   },
-  "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "badge": {
+    "tier": "Medium",
+    "edge": 0.0306,
+    "selection": "Under 2.5",
+    "market": "Total",
+    "book": "draftkings"
+  },
+  "model_summary": "Expected goals BRE 1.33 \u2013 ARS 1.09 \u00b7 total 2.43",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.40 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 DWLWW",
+    "away": "L5 WWWDD"
+  },
   "markets": [
     {
       "market": "1X2",
@@ -67,58 +80,30 @@
               "side": "home",
               "line": null,
               "odds": 300.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4216,
+              "model_prob": 0.3123,
+              "market_prob": 0.2394,
+              "fair_odds": 220,
+              "edge": 0.0729,
+              "edge_at_price": 0.0623,
+              "ev": 0.2492,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BRE win 42.2% vs market no-vig 23.9%.",
+                "Expected goals BRE 1.33 - ARS 1.09 (Poisson).",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (42% vs 24%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "ARS ML",
-              "side": "away",
-              "line": null,
-              "odds": -115.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes BRE 24%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +227 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +116,63 @@
               "side": "draw",
               "line": null,
               "odds": 270.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2724,
+              "model_prob": 0.2643,
+              "market_prob": 0.2589,
+              "fair_odds": 278,
+              "edge": 0.0054,
+              "edge_at_price": -0.006,
+              "ev": -0.0222,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 27.2% vs market no-vig 25.9%.",
+                "Expected goals BRE 1.33 - ARS 1.09 (Poisson).",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes Draw 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +286 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "ARS ML",
+              "side": "away",
+              "line": null,
+              "odds": -110.0,
+              "model_raw": 0.306,
+              "model_prob": 0.4234,
+              "market_prob": 0.5017,
+              "fair_odds": 136,
+              "edge": -0.0783,
+              "edge_at_price": -0.1004,
+              "ev": -0.1917,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model ARS win 30.6% vs market no-vig 50.2%.",
+                "Expected goals BRE 1.33 - ARS 1.09 (Poisson).",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
+              ],
+              "flags": [
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: price drifted against this side (-125 -> -110)",
+                "model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes ARS 50%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at +141 or better.",
+              "proven": true
             }
           }
         }
@@ -167,27 +189,31 @@
               "selection": "BRE +0.5",
               "side": "home",
               "line": 0.5,
-              "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -115.0,
+              "model_raw": 0.694,
+              "model_prob": 0.5747,
+              "market_prob": 0.4951,
+              "fair_odds": -135,
+              "edge": 0.0796,
+              "edge_at_price": 0.0398,
+              "ev": 0.0744,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BRE +0.5 covers 69.4% vs market 49.5%.",
+                "Poisson xG BRE 1.33-1.09 ARS.",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (69% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -129 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -199,27 +225,30 @@
               "selection": "ARS -0.5",
               "side": "away",
               "line": -0.5,
-              "odds": -130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -120.0,
+              "model_raw": 0.306,
+              "model_prob": 0.4253,
+              "market_prob": 0.5049,
+              "fair_odds": 135,
+              "edge": -0.0796,
+              "edge_at_price": -0.1201,
+              "ev": -0.2202,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model ARS -0.5 covers 30.6% vs market 50.5%.",
+                "Poisson xG BRE 1.33-1.09 ARS.",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +140 or better.",
+              "proven": true
             }
           }
         }
@@ -229,6 +258,39 @@
       "market": "Total",
       "sides": [
         {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 2.5",
+              "side": "under",
+              "line": 2.5,
+              "odds": 105.0,
+              "model_raw": 0.563,
+              "model_prob": 0.4981,
+              "market_prob": 0.4675,
+              "fair_odds": 101,
+              "edge": 0.0306,
+              "edge_at_price": 0.0103,
+              "ev": 0.0211,
+              "tier": "Medium",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model under 2.5: 56.3% vs market 46.8%.",
+                "Projected total 2.4 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
+              ],
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Playable at +105 or better (current +105); re-check injuries/line 60 min before start.",
+              "proven": true
+            }
+          }
+        },
+        {
           "side": "over",
           "offers": {
             "draftkings": {
@@ -237,58 +299,27 @@
               "side": "over",
               "line": 2.5,
               "odds": -125.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.437,
+              "model_prob": 0.5019,
+              "market_prob": 0.5325,
+              "fair_odds": -101,
+              "edge": -0.0306,
+              "edge_at_price": -0.0536,
+              "ev": -0.0966,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 2.5: 43.7% vs market 53.2%.",
+                "Projected total 2.4 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "ARS L5 WWWDD (MOV 0.8), BRE L5 DWLWW (MOV 1.1)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "under",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Under 2.5",
-              "side": "under",
-              "line": 2.5,
-              "odds": -105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": true
             }
           }
         }
