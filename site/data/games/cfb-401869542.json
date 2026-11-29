@@ -13,7 +13,7 @@
   "home": {
     "abbr": "BOIS",
     "name": "Boise State Broncos",
-    "record": "9-2",
+    "record": "10-2",
     "id": "68"
   },
   "away": {
@@ -23,7 +23,7 @@
     "id": "21"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,26 +33,34 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -800.0,
-      "ml_away": 550.0,
-      "spread_home": -15.5,
+      "ml_home": -700.0,
+      "ml_away": 500.0,
+      "total": 57.5,
+      "over_odds": -115.0,
+      "under_odds": -105.0,
+      "spread_home": -14.5,
       "spread_home_odds": -112.0,
-      "spread_away": 15.5,
-      "spread_away_odds": -108.0,
-      "total": 58.5,
-      "over_odds": -102.0,
-      "under_odds": -118.0
+      "spread_away": 14.5,
+      "spread_away_odds": -108.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin BOIS +10.8 \u00b7 total 56.7",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: BOIS 90.8% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin BOIS +10.8, total 56.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WWWLW",
+    "away": "L5 WLWWW"
+  },
   "markets": [
     {
       "market": "ML",
@@ -65,27 +73,29 @@
               "selection": "BOIS ML",
               "side": "home",
               "line": null,
-              "odds": -800.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -700.0,
+              "model_raw": 0.757,
+              "model_prob": 0.84,
+              "market_prob": 0.84,
+              "fair_odds": -525,
+              "edge": 0.0,
+              "edge_at_price": -0.035,
+              "ev": -0.04,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BOIS win 75.7% vs market no-vig 84.0%.",
+                "v2 projected margin BOIS +10.8 (ratings BOIS -8.3, SDSU -15.8, home edge 3.33); raw model 75.7%.",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes BOIS 84%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -467 or better.",
+              "proven": false
             }
           }
         },
@@ -97,27 +107,29 @@
               "selection": "SDSU ML",
               "side": "away",
               "line": null,
-              "odds": 550.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 500.0,
+              "model_raw": 0.243,
+              "model_prob": 0.16,
+              "market_prob": 0.16,
+              "fair_odds": 525,
+              "edge": -0.0,
+              "edge_at_price": -0.0067,
+              "ev": -0.04,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SDSU win 24.3% vs market no-vig 16.0%.",
+                "v2 projected margin BOIS +10.8 (ratings BOIS -8.3, SDSU -15.8, home edge 3.33); raw model 24.3%.",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes SDSU 16%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +538 or better.",
+              "proven": false
             }
           }
         }
@@ -131,30 +143,32 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "BOIS -15.5",
+              "selection": "BOIS -14.5",
               "side": "home",
-              "line": -15.5,
+              "line": -14.5,
               "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4056,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BOIS -14.5 covers 40.6% vs market 50.4%.",
+                "Projected margin BOIS +10.8 vs line BOIS -14.5.",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
             }
           }
         },
@@ -163,30 +177,34 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "SDSU +15.5",
+              "selection": "SDSU +14.5",
               "side": "away",
-              "line": 15.5,
+              "line": 14.5,
               "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5944,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SDSU +14.5 covers 59.4% vs market 49.6%.",
+                "Projected margin BOIS +10.8 vs line BOIS -14.5.",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: spread moved against this side (+15.5 -> +14.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
             }
           }
         }
@@ -200,30 +218,32 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 58.5",
+              "selection": "Over 57.5",
               "side": "over",
-              "line": 58.5,
-              "odds": -102.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 57.5,
+              "odds": -115.0,
+              "model_raw": 0.4803,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 57.5: 48.0% vs market 51.1%.",
+                "Projected total 56.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -100 or better.",
+              "proven": false
             }
           }
         },
@@ -232,30 +252,32 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 58.5",
+              "selection": "Under 57.5",
               "side": "under",
-              "line": 58.5,
-              "odds": -118.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 57.5,
+              "odds": -105.0,
+              "model_raw": 0.5197,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 57.5: 52.0% vs market 48.9%.",
+                "Projected total 56.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
+                "SDSU L5 WLWWW (MOV -4.7), BOIS L5 WWWLW (MOV 12.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
             }
           }
         }
