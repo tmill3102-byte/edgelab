@@ -26,39 +26,39 @@
   "analyzed": true,
   "odds_feed": "oddsapi",
   "books": [
-    "betmgm",
+    "betonlineag",
     "betrivers",
     "draftkings",
-    "fanduel"
+    "fanduel",
+    "lowvig"
   ],
   "event_urls": {
     "draftkings": "https://sportsbook.draftkings.com/event/35102241",
     "fanduel": "https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-%40-atlanta-hawks-36372157",
-    "betrivers": "https://oh.betrivers.com/?page=sportsbook#event/1030024868",
-    "betmgm": "https://sports.oh.betmgm.com/en/sports/events/philadelphia-76ers-at-atlanta-hawks-20148841"
+    "betrivers": "https://oh.betrivers.com/?page=sportsbook#event/1030024868"
   },
   "lines": {
     "draftkings": {
-      "ml_home": -105.0,
-      "ml_away": -113.0,
+      "ml_home": 104.0,
+      "ml_away": -123.0,
       "total": 229.5,
-      "under_odds": -110.0,
-      "over_odds": -110.0,
+      "under_odds": -113.0,
+      "over_odds": -107.0,
       "spread_home": 1.5,
-      "spread_home_odds": -116.0,
+      "spread_home_odds": -106.0,
       "spread_away": -1.5,
-      "spread_away_odds": -104.0
+      "spread_away_odds": -114.0
     },
     "fanduel": {
-      "ml_home": -106.0,
-      "ml_away": -110.0,
+      "ml_home": -110.0,
+      "ml_away": -106.0,
       "total": 230.5,
       "under_odds": -110.0,
       "over_odds": -110.0,
       "spread_home": -1.5,
-      "spread_home_odds": -105.0,
+      "spread_home_odds": -104.0,
       "spread_away": 1.5,
-      "spread_away_odds": -115.0
+      "spread_away_odds": -118.0
     },
     "betrivers": {
       "ml_home": -104.0,
@@ -71,24 +71,31 @@
       "spread_away": -0.5,
       "spread_away_odds": -120.0
     },
-    "betmgm": {
-      "ml_home": 100.0,
-      "ml_away": -120.0,
-      "total": 229.5,
-      "under_odds": -105.0,
-      "over_odds": -115.0,
-      "spread_home": 1.5,
-      "spread_home_odds": -125.0,
-      "spread_away": -1.5,
-      "spread_away_odds": 105.0
+    "lowvig": {
+      "total": 228.0,
+      "under_odds": -107.0,
+      "over_odds": -107.0,
+      "spread_home": 2.5,
+      "spread_home_odds": -101.0,
+      "spread_away": -2.5,
+      "spread_away_odds": -111.0
+    },
+    "betonlineag": {
+      "total": 228.0,
+      "under_odds": -110.0,
+      "over_odds": -110.0,
+      "spread_home": 2.5,
+      "spread_home_odds": -105.0,
+      "spread_away": -2.5,
+      "spread_away_odds": -115.0
     }
   },
   "badge": null,
-  "model_summary": "Margin ATL +3.3 \u00b7 total 228.3",
+  "model_summary": "Margin ATL +3.3 \u00b7 total 228.6",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: ATL 59.7% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin ATL +3.3, total 228.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "ESPN matchup predictor: ATL 58.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin ATL +3.3, total 228.6; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -126,32 +133,26 @@
     "away": [
       {
         "name": "Dean Wade",
-        "status": "Day-To-Day",
+        "status": "Out",
         "pos": "F",
-        "key": false
-      },
-      {
-        "name": "LeBron James",
-        "status": "Day-To-Day",
-        "pos": "F",
-        "key": true
-      },
-      {
-        "name": "Joel Embiid",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "key": true
-      },
-      {
-        "name": "Jaylen Brown",
-        "status": "Day-To-Day",
-        "pos": "G",
         "key": false
       },
       {
         "name": "Dominick Barlow",
         "status": "Day-To-Day",
         "pos": "F",
+        "key": false
+      },
+      {
+        "name": "Jaylen Brown",
+        "status": "Out",
+        "pos": "G",
+        "key": false
+      },
+      {
+        "name": "Ariel Hukporti",
+        "status": "Out",
+        "pos": "C",
         "key": false
       }
     ]
@@ -172,25 +173,26 @@
               "selection": "ATL ML",
               "side": "home",
               "line": null,
-              "odds": -105.0,
+              "odds": 104.0,
               "model_raw": 0.6038,
-              "model_prob": 0.5072,
-              "market_prob": 0.4912,
-              "fair_odds": -103,
-              "edge": 0.016,
-              "edge_at_price": -0.005,
-              "ev": -0.0098,
+              "model_prob": 0.4894,
+              "market_prob": 0.4705,
+              "fair_odds": 104,
+              "edge": 0.0188,
+              "edge_at_price": -0.0008,
+              "ev": -0.0017,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model ATL ML: 60.4%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (60% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +101 or better.",
+              "next_step": "Pass. Only interesting at +108 or better.",
               "proven": true
             },
             "fanduel": {
@@ -198,25 +200,25 @@
               "selection": "ATL ML",
               "side": "home",
               "line": null,
-              "odds": -106.0,
+              "odds": -110.0,
               "model_raw": 0.6038,
-              "model_prob": 0.5109,
-              "market_prob": 0.4955,
-              "fair_odds": -104,
-              "edge": 0.0154,
-              "edge_at_price": -0.0036,
-              "ev": -0.0071,
+              "model_prob": 0.5186,
+              "market_prob": 0.5045,
+              "fair_odds": -108,
+              "edge": 0.0141,
+              "edge_at_price": -0.0052,
+              "ev": -0.01,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model ATL ML: 60.4%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -100 or better.",
+              "next_step": "Pass. Only interesting at -103 or better.",
               "proven": true
             },
             "betrivers": {
@@ -237,40 +239,13 @@
               "reasons": [
                 "Raw model ATL ML: 60.4%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32.",
+                "v2 margin ATL +3.3, total 228.58.",
                 "Note: model far from market (60% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
               "next_step": "Pass. Only interesting at +104 or better.",
-              "proven": true
-            },
-            "betmgm": {
-              "market": "ML",
-              "selection": "ATL ML",
-              "side": "home",
-              "line": null,
-              "odds": 100.0,
-              "model_raw": 0.6038,
-              "model_prob": 0.496,
-              "market_prob": 0.4783,
-              "fair_odds": 102,
-              "edge": 0.0178,
-              "edge_at_price": -0.004,
-              "ev": -0.0079,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model ATL ML: 60.4%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32.",
-                "Note: model far from market (60% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": true
             }
           }
@@ -283,25 +258,26 @@
               "selection": "PHI ML",
               "side": "away",
               "line": null,
-              "odds": -113.0,
+              "odds": -123.0,
               "model_raw": 0.3962,
-              "model_prob": 0.4928,
-              "market_prob": 0.5088,
-              "fair_odds": 103,
-              "edge": -0.016,
-              "edge_at_price": -0.0377,
-              "ev": -0.0711,
+              "model_prob": 0.5106,
+              "market_prob": 0.5295,
+              "fair_odds": -104,
+              "edge": -0.0188,
+              "edge_at_price": -0.041,
+              "ev": -0.0743,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model PHI ML: 39.6%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (40% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +107 or better.",
+              "next_step": "Pass. Only interesting at -100 or better.",
               "proven": true
             },
             "fanduel": {
@@ -309,25 +285,25 @@
               "selection": "PHI ML",
               "side": "away",
               "line": null,
-              "odds": -110.0,
+              "odds": -106.0,
               "model_raw": 0.3962,
-              "model_prob": 0.4891,
-              "market_prob": 0.5045,
-              "fair_odds": 104,
-              "edge": -0.0154,
-              "edge_at_price": -0.0347,
-              "ev": -0.0663,
+              "model_prob": 0.4814,
+              "market_prob": 0.4955,
+              "fair_odds": 108,
+              "edge": -0.0141,
+              "edge_at_price": -0.0331,
+              "ev": -0.0644,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model PHI ML: 39.6%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +109 or better.",
+              "next_step": "Pass. Only interesting at +112 or better.",
               "proven": true
             },
             "betrivers": {
@@ -348,40 +324,13 @@
               "reasons": [
                 "Raw model PHI ML: 39.6%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32.",
+                "v2 margin ATL +3.3, total 228.58.",
                 "Note: model far from market (40% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
               "next_step": "Pass. Only interesting at +104 or better.",
-              "proven": true
-            },
-            "betmgm": {
-              "market": "ML",
-              "selection": "PHI ML",
-              "side": "away",
-              "line": null,
-              "odds": -120.0,
-              "model_raw": 0.3962,
-              "model_prob": 0.504,
-              "market_prob": 0.5217,
-              "fair_odds": -102,
-              "edge": -0.0178,
-              "edge_at_price": -0.0415,
-              "ev": -0.0761,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model PHI ML: 39.6%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin ATL +3.3, total 228.32.",
-                "Note: model far from market (40% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": true
             }
           }
@@ -399,26 +348,26 @@
               "selection": "ATL +1.5",
               "side": "home",
               "line": 1.5,
-              "odds": -116.0,
+              "odds": -106.0,
               "model_raw": 0.6492,
-              "model_prob": 0.513,
-              "market_prob": 0.513,
-              "fair_odds": -105,
+              "model_prob": 0.4913,
+              "market_prob": 0.4913,
+              "fair_odds": 104,
               "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.0447,
+              "edge_at_price": -0.0232,
+              "ev": -0.0451,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model ATL +1.5: 64.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32.",
-                "Note: model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (65% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -101 or better.",
+              "next_step": "Pass. Only interesting at +108 or better.",
               "proven": false
             },
             "fanduel": {
@@ -426,25 +375,25 @@
               "selection": "ATL -1.5",
               "side": "home",
               "line": -1.5,
-              "odds": -105.0,
+              "odds": -104.0,
               "model_raw": 0.5569,
-              "model_prob": 0.4892,
-              "market_prob": 0.4892,
-              "fair_odds": 104,
+              "model_prob": 0.485,
+              "market_prob": 0.485,
+              "fair_odds": 106,
               "edge": 0.0,
-              "edge_at_price": -0.023,
-              "ev": -0.045,
+              "edge_at_price": -0.0248,
+              "ev": -0.0486,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model ATL -1.5: 55.7%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +109 or better.",
+              "next_step": "Pass. Only interesting at +110 or better.",
               "proven": false
             },
             "betrivers": {
@@ -465,7 +414,7 @@
               "reasons": [
                 "Raw model ATL +0.5: 61.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32.",
+                "v2 margin ATL +3.3, total 228.58.",
                 "Note: model far from market (62% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
@@ -474,30 +423,58 @@
               "next_step": "Pass. Only interesting at +111 or better.",
               "proven": false
             },
-            "betmgm": {
+            "lowvig": {
               "market": "Spread",
-              "selection": "ATL +1.5",
+              "selection": "ATL +2.5",
               "side": "home",
-              "line": 1.5,
-              "odds": -125.0,
-              "model_raw": 0.6492,
-              "model_prob": 0.5325,
-              "market_prob": 0.5325,
-              "fair_odds": -114,
+              "line": 2.5,
+              "odds": -101.0,
+              "model_raw": 0.6784,
+              "model_prob": 0.4885,
+              "market_prob": 0.4885,
+              "fair_odds": 105,
               "edge": 0.0,
-              "edge_at_price": -0.0231,
-              "ev": -0.0416,
+              "edge_at_price": -0.0139,
+              "ev": -0.0278,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model ATL +1.5: 64.9%.",
+                "Raw model ATL +2.5: 67.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (68% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -109 or better.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Spread",
+              "selection": "ATL +2.5",
+              "side": "home",
+              "line": 2.5,
+              "odds": -105.0,
+              "model_raw": 0.6784,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model ATL +2.5: 67.8%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (68% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +109 or better.",
               "proven": false
             }
           }
@@ -510,26 +487,26 @@
               "selection": "PHI -1.5",
               "side": "away",
               "line": -1.5,
-              "odds": -104.0,
+              "odds": -114.0,
               "model_raw": 0.3508,
-              "model_prob": 0.487,
-              "market_prob": 0.487,
-              "fair_odds": 105,
+              "model_prob": 0.5087,
+              "market_prob": 0.5087,
+              "fair_odds": -104,
               "edge": 0.0,
-              "edge_at_price": -0.0228,
-              "ev": -0.0447,
+              "edge_at_price": -0.024,
+              "ev": -0.0451,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model PHI -1.5: 35.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32.",
-                "Note: model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (35% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +109 or better.",
+              "next_step": "Pass. Only interesting at +101 or better.",
               "proven": false
             },
             "fanduel": {
@@ -537,25 +514,25 @@
               "selection": "PHI +1.5",
               "side": "away",
               "line": 1.5,
-              "odds": -115.0,
+              "odds": -118.0,
               "model_raw": 0.4431,
-              "model_prob": 0.5108,
-              "market_prob": 0.5108,
-              "fair_odds": -104,
+              "model_prob": 0.515,
+              "market_prob": 0.515,
+              "fair_odds": -106,
               "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.045,
+              "edge_at_price": -0.0263,
+              "ev": -0.0486,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
                 "Raw model PHI +1.5: 44.3%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -100 or better.",
+              "next_step": "Pass. Only interesting at -102 or better.",
               "proven": false
             },
             "betrivers": {
@@ -576,7 +553,7 @@
               "reasons": [
                 "Raw model PHI -0.5: 38.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32.",
+                "v2 margin ATL +3.3, total 228.58.",
                 "Note: model far from market (38% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
@@ -585,30 +562,58 @@
               "next_step": "Pass. Only interesting at -103 or better.",
               "proven": false
             },
-            "betmgm": {
+            "lowvig": {
               "market": "Spread",
-              "selection": "PHI -1.5",
+              "selection": "PHI -2.5",
               "side": "away",
-              "line": -1.5,
-              "odds": 105.0,
-              "model_raw": 0.3508,
-              "model_prob": 0.4675,
-              "market_prob": 0.4675,
-              "fair_odds": 114,
-              "edge": -0.0,
-              "edge_at_price": -0.0203,
-              "ev": -0.0416,
+              "line": -2.5,
+              "odds": -111.0,
+              "model_raw": 0.3216,
+              "model_prob": 0.5115,
+              "market_prob": 0.5115,
+              "fair_odds": -105,
+              "edge": 0.0,
+              "edge_at_price": -0.0146,
+              "ev": -0.0278,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model PHI -1.5: 35.1%.",
+                "Raw model PHI -2.5: 32.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (32% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +118 or better.",
+              "next_step": "Pass. Only interesting at -101 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Spread",
+              "selection": "PHI -2.5",
+              "side": "away",
+              "line": -2.5,
+              "odds": -115.0,
+              "model_raw": 0.3216,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model PHI -2.5: 32.2%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin ATL +3.3, total 228.58.",
+                "Note: model far from market (32% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -100 or better.",
               "proven": false
             }
           }
@@ -626,25 +631,25 @@
               "selection": "Under 229.5",
               "side": "under",
               "line": 229.5,
-              "odds": -110.0,
-              "model_raw": 0.5244,
-              "model_prob": 0.5042,
-              "market_prob": 0.5,
-              "fair_odds": -102,
-              "edge": 0.0042,
-              "edge_at_price": -0.0197,
-              "ev": -0.0375,
+              "odds": -113.0,
+              "model_raw": 0.5191,
+              "model_prob": 0.5086,
+              "market_prob": 0.5065,
+              "fair_odds": -104,
+              "edge": 0.0021,
+              "edge_at_price": -0.0219,
+              "ev": -0.0412,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 229.5: 52.4%.",
+                "Raw model Under 229.5: 51.9%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at +101 or better.",
               "proven": true
             },
             "fanduel": {
@@ -653,19 +658,19 @@
               "side": "under",
               "line": 230.5,
               "odds": -110.0,
-              "model_raw": 0.545,
-              "model_prob": 0.5077,
+              "model_raw": 0.5397,
+              "model_prob": 0.5068,
               "market_prob": 0.5,
               "fair_odds": -103,
-              "edge": 0.0077,
-              "edge_at_price": -0.0161,
-              "ev": -0.0308,
+              "edge": 0.0068,
+              "edge_at_price": -0.0171,
+              "ev": -0.0326,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 230.5: 54.5%.",
+                "Raw model Under 230.5: 54.0%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
@@ -679,50 +684,76 @@
               "side": "under",
               "line": 230.5,
               "odds": -113.0,
-              "model_raw": 0.545,
-              "model_prob": 0.5103,
+              "model_raw": 0.5397,
+              "model_prob": 0.5094,
               "market_prob": 0.5032,
               "fair_odds": -104,
-              "edge": 0.0071,
-              "edge_at_price": -0.0202,
-              "ev": -0.0381,
+              "edge": 0.0062,
+              "edge_at_price": -0.0211,
+              "ev": -0.0398,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 230.5: 54.5%.",
+                "Raw model Under 230.5: 54.0%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -100 or better.",
+              "next_step": "Pass. Only interesting at +100 or better.",
               "proven": true
             },
-            "betmgm": {
+            "lowvig": {
               "market": "Total",
-              "selection": "Under 229.5",
+              "selection": "Under 228",
               "side": "under",
-              "line": 229.5,
-              "odds": -105.0,
-              "model_raw": 0.5244,
-              "model_prob": 0.4952,
-              "market_prob": 0.4892,
-              "fair_odds": 102,
-              "edge": 0.006,
-              "edge_at_price": -0.017,
-              "ev": -0.0333,
+              "line": 228.0,
+              "odds": -107.0,
+              "model_raw": 0.4881,
+              "model_prob": 0.498,
+              "market_prob": 0.5,
+              "fair_odds": 101,
+              "edge": -0.002,
+              "edge_at_price": -0.0189,
+              "ev": -0.0366,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 229.5: 52.4%.",
+                "Raw model Under 228: 48.8%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +106 or better.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Under 228",
+              "side": "under",
+              "line": 228.0,
+              "odds": -110.0,
+              "model_raw": 0.4881,
+              "model_prob": 0.498,
+              "market_prob": 0.5,
+              "fair_odds": 101,
+              "edge": -0.002,
+              "edge_at_price": -0.0258,
+              "ev": -0.0493,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 228: 48.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin ATL +3.3, total 228.58."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
               "proven": true
             }
           }
@@ -735,25 +766,25 @@
               "selection": "Over 229.5",
               "side": "over",
               "line": 229.5,
-              "odds": -110.0,
-              "model_raw": 0.4756,
-              "model_prob": 0.4958,
-              "market_prob": 0.5,
-              "fair_odds": 102,
-              "edge": -0.0042,
-              "edge_at_price": -0.028,
-              "ev": -0.0534,
+              "odds": -107.0,
+              "model_raw": 0.4809,
+              "model_prob": 0.4914,
+              "market_prob": 0.4935,
+              "fair_odds": 104,
+              "edge": -0.0021,
+              "edge_at_price": -0.0255,
+              "ev": -0.0494,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 229.5: 47.6%.",
+                "Raw model Over 229.5: 48.1%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +106 or better.",
+              "next_step": "Pass. Only interesting at +108 or better.",
               "proven": true
             },
             "fanduel": {
@@ -762,19 +793,19 @@
               "side": "over",
               "line": 230.5,
               "odds": -110.0,
-              "model_raw": 0.455,
-              "model_prob": 0.4923,
+              "model_raw": 0.4603,
+              "model_prob": 0.4932,
               "market_prob": 0.5,
               "fair_odds": 103,
-              "edge": -0.0077,
-              "edge_at_price": -0.0315,
-              "ev": -0.0601,
+              "edge": -0.0068,
+              "edge_at_price": -0.0306,
+              "ev": -0.0584,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 230.5: 45.5%.",
+                "Raw model Over 230.5: 46.0%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
@@ -788,19 +819,19 @@
               "side": "over",
               "line": 230.5,
               "odds": -110.0,
-              "model_raw": 0.455,
-              "model_prob": 0.4897,
+              "model_raw": 0.4603,
+              "model_prob": 0.4906,
               "market_prob": 0.4968,
               "fair_odds": 104,
-              "edge": -0.0071,
-              "edge_at_price": -0.0341,
-              "ev": -0.0651,
+              "edge": -0.0062,
+              "edge_at_price": -0.0332,
+              "ev": -0.0634,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 230.5: 45.5%.",
+                "Raw model Over 230.5: 46.0%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
@@ -808,30 +839,56 @@
               "next_step": "Pass. Only interesting at +108 or better.",
               "proven": true
             },
-            "betmgm": {
+            "lowvig": {
               "market": "Total",
-              "selection": "Over 229.5",
+              "selection": "Over 228",
               "side": "over",
-              "line": 229.5,
-              "odds": -115.0,
-              "model_raw": 0.4756,
-              "model_prob": 0.5048,
-              "market_prob": 0.5108,
-              "fair_odds": -102,
-              "edge": -0.006,
-              "edge_at_price": -0.03,
-              "ev": -0.0562,
+              "line": 228.0,
+              "odds": -107.0,
+              "model_raw": 0.5119,
+              "model_prob": 0.502,
+              "market_prob": 0.5,
+              "fair_odds": -101,
+              "edge": 0.002,
+              "edge_at_price": -0.0149,
+              "ev": -0.0288,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 229.5: 47.6%.",
+                "Raw model Over 228: 51.2%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin ATL +3.3, total 228.32."
+                "v2 margin ATL +3.3, total 228.58."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Over 228",
+              "side": "over",
+              "line": 228.0,
+              "odds": -110.0,
+              "model_raw": 0.5119,
+              "model_prob": 0.502,
+              "market_prob": 0.5,
+              "fair_odds": -101,
+              "edge": 0.002,
+              "edge_at_price": -0.0218,
+              "ev": -0.0416,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 228: 51.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin ATL +3.3, total 228.58."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +103 or better.",
               "proven": true
             }
           }
