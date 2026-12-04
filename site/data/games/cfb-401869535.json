@@ -23,7 +23,7 @@
     "id": "55"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,26 +33,34 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -550.0,
-      "ml_away": 410.0,
-      "spread_home": -13.5,
-      "spread_home_odds": -105.0,
-      "spread_away": 13.5,
-      "spread_away_odds": -115.0,
+      "ml_home": -500.0,
+      "ml_away": 380.0,
       "total": 50.5,
-      "over_odds": -118.0,
-      "under_odds": -102.0
+      "over_odds": -120.0,
+      "under_odds": 100.0,
+      "spread_home": -12.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 12.5,
+      "spread_away_odds": -110.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin LIB +14.7 \u00b7 total 49.9",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: LIB 81.3% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin LIB +14.7, total 49.9; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WWWWW",
+    "away": "L5 WWLWW"
+  },
   "markets": [
     {
       "market": "ML",
@@ -65,27 +73,29 @@
               "selection": "LIB ML",
               "side": "home",
               "line": null,
-              "odds": -550.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -500.0,
+              "model_raw": 0.828,
+              "model_prob": 0.8,
+              "market_prob": 0.8,
+              "fair_odds": -400,
+              "edge": 0.0,
+              "edge_at_price": -0.0333,
+              "ev": -0.04,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model LIB win 82.8% vs market no-vig 80.0%.",
+                "v2 projected margin LIB +14.7 (ratings LIB -6.3, JXST -17.6, home edge 3.33); raw model 82.8%.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes LIB 80%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -364 or better.",
+              "proven": false
             }
           }
         },
@@ -97,27 +107,29 @@
               "selection": "JXST ML",
               "side": "away",
               "line": null,
-              "odds": 410.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 380.0,
+              "model_raw": 0.172,
+              "model_prob": 0.2,
+              "market_prob": 0.2,
+              "fair_odds": 400,
+              "edge": -0.0,
+              "edge_at_price": -0.0083,
+              "ev": -0.04,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model JXST win 17.2% vs market no-vig 20.0%.",
+                "v2 projected margin LIB +14.7 (ratings LIB -6.3, JXST -17.6, home edge 3.33); raw model 17.2%.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes JXST 20%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +410 or better.",
+              "proven": false
             }
           }
         }
@@ -131,30 +143,32 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "LIB -13.5",
+              "selection": "LIB -12.5",
               "side": "home",
-              "line": -13.5,
-              "odds": -105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": -12.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model LIB -12.5 covers 55.6% vs market 50.0%.",
+                "Projected margin LIB +14.7 vs line LIB -12.5.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         },
@@ -163,30 +177,32 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "JXST +13.5",
+              "selection": "JXST +12.5",
               "side": "away",
-              "line": 13.5,
-              "odds": -115.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 12.5,
+              "odds": -110.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model JXST +12.5 covers 44.4% vs market 50.0%.",
+                "Projected margin LIB +14.7 vs line LIB -12.5.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         }
@@ -203,27 +219,31 @@
               "selection": "Over 50.5",
               "side": "over",
               "line": 50.5,
-              "odds": -118.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -120.0,
+              "model_raw": 0.4861,
+              "model_prob": 0.5217,
+              "market_prob": 0.5217,
+              "fair_odds": -109,
+              "edge": 0.0,
+              "edge_at_price": -0.0237,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 50.5: 48.6% vs market 52.2%.",
+                "Projected total 49.9 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 52.5 -> 50.5.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: market moved against the over (52.5 -> 50.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -105 or better.",
+              "proven": false
             }
           }
         },
@@ -235,27 +255,31 @@
               "selection": "Under 50.5",
               "side": "under",
               "line": 50.5,
-              "odds": -102.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 100.0,
+              "model_raw": 0.5139,
+              "model_prob": 0.4783,
+              "market_prob": 0.4783,
+              "fair_odds": 109,
+              "edge": 0.0,
+              "edge_at_price": -0.0217,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 50.5: 51.4% vs market 47.8%.",
+                "Projected total 49.9 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 52.5 -> 50.5.",
+                "JXST L5 WWLWW (MOV 8.2), LIB L5 WWWWW (MOV 19.8)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: total already moved toward under (52.5 -> 50.5); value may be gone"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +113 or better.",
+              "proven": false
             }
           }
         }
