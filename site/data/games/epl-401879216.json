@@ -23,7 +23,7 @@
     "id": "306"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,44 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -270.0,
-      "ml_away": 700.0,
+      "ml_away": 750.0,
       "ml_draw": 400.0,
-      "spread_home": -1.5,
-      "spread_home_odds": 100.0,
+      "ml_home": -275.0,
       "spread_away": 1.5,
       "spread_away_odds": -135.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -105.0,
       "total": 2.5,
-      "over_odds": -155.0,
-      "under_odds": 125.0
+      "under_odds": 120.0,
+      "over_odds": -150.0
     }
   },
-  "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "badge": {
+    "tier": "Medium",
+    "edge": 0.0318,
+    "selection": "Draw",
+    "market": "1X2",
+    "book": "draftkings"
+  },
+  "model_summary": "Expected goals BOU 1.36 \u2013 HUL 1.10 \u00b7 total 2.46",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.38 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WWWWD",
+    "away": "L5 DLWWD"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "BOU ML",
-              "side": "home",
-              "line": null,
-              "odds": -270.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -98,27 +79,32 @@
               "selection": "HUL ML",
               "side": "away",
               "line": null,
-              "odds": 700.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 750.0,
+              "model_raw": 0.304,
+              "model_prob": 0.1888,
+              "market_prob": 0.1119,
+              "fair_odds": 430,
+              "edge": 0.0768,
+              "edge_at_price": 0.0711,
+              "ev": 0.6045,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model HUL win 30.4% vs market no-vig 11.2%.",
+                "Expected goals BOU 1.36 - HUL 1.10 (Poisson).",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: price drifted against this side (+550 -> +750)",
+                "model far from market (30% vs 11%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes HUL 11%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +440 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +117,62 @@
               "side": "draw",
               "line": null,
               "odds": 400.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2699,
+              "model_prob": 0.2221,
+              "market_prob": 0.1903,
+              "fair_odds": 350,
+              "edge": 0.0318,
+              "edge_at_price": 0.0221,
+              "ev": 0.1107,
+              "tier": "Medium",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 27.0% vs market no-vig 19.0%.",
+                "Expected goals BOU 1.36 - HUL 1.10 (Poisson).",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes Draw 19%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Playable at +359 or better (current +400); re-check injuries/line 60 min before start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "BOU ML",
+              "side": "home",
+              "line": null,
+              "odds": -275.0,
+              "model_raw": 0.4261,
+              "model_prob": 0.5891,
+              "market_prob": 0.6978,
+              "fair_odds": -143,
+              "edge": -0.1087,
+              "edge_at_price": -0.1442,
+              "ev": -0.1967,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model BOU win 42.6% vs market no-vig 69.8%.",
+                "Expected goals BOU 1.36 - HUL 1.10 (Poisson).",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
+              ],
+              "flags": [
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (43% vs 70%): usually means the model is missing info (lineups, motivation, SOS)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes BOU 70%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -137 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +182,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "BOU -1.5",
-              "side": "home",
-              "line": -1.5,
-              "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -200,26 +190,65 @@
               "side": "away",
               "line": 1.5,
               "odds": -135.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.8013,
+              "model_prob": 0.6377,
+              "market_prob": 0.5287,
+              "fair_odds": -176,
+              "edge": 0.109,
+              "edge_at_price": 0.0632,
+              "ev": 0.1101,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model HUL +1.5 covers 80.1% vs market 52.9%.",
+                "Poisson xG BOU 1.36-1.10 HUL.",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (80% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -167 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "BOU -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -105.0,
+              "model_raw": 0.1987,
+              "model_prob": 0.3623,
+              "market_prob": 0.4713,
+              "fair_odds": 176,
+              "edge": -0.109,
+              "edge_at_price": -0.1499,
+              "ev": -0.2927,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model BOU -1.5 covers 19.9% vs market 47.1%.",
+                "Poisson xG BOU 1.36-1.10 HUL.",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
+              ],
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "model far from market (20% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +182 or better.",
+              "proven": true
             }
           }
         }
@@ -229,38 +258,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "over",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 2.5",
-              "side": "over",
-              "line": 2.5,
-              "odds": -155.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "under",
           "offers": {
             "draftkings": {
@@ -268,27 +265,66 @@
               "selection": "Under 2.5",
               "side": "under",
               "line": 2.5,
-              "odds": 125.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 120.0,
+              "model_raw": 0.5542,
+              "model_prob": 0.4704,
+              "market_prob": 0.431,
+              "fair_odds": 113,
+              "edge": 0.0394,
+              "edge_at_price": 0.0159,
+              "ev": 0.035,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 2.5: 55.4% vs market 43.1%.",
+                "Projected total 2.5 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "model far from market (55% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Monitor only; if anything, wait for +117 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 2.5",
+              "side": "over",
+              "line": 2.5,
+              "odds": -150.0,
+              "model_raw": 0.4458,
+              "model_prob": 0.5296,
+              "market_prob": 0.569,
+              "fair_odds": -113,
+              "edge": -0.0394,
+              "edge_at_price": -0.0704,
+              "ev": -0.1174,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model over 2.5: 44.6% vs market 56.9%.",
+                "Projected total 2.5 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "HUL L5 DLWWD (MOV 0.2), BOU L5 WWWWD (MOV 0.4)"
+              ],
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "model far from market (45% vs 57%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -108 or better.",
+              "proven": true
             }
           }
         }
