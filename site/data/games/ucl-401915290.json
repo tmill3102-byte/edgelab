@@ -23,7 +23,7 @@
     "id": "142"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -34,26 +34,34 @@
   "lines": {
     "draftkings": {
       "ml_home": 160.0,
-      "ml_away": 145.0,
       "ml_draw": 290.0,
+      "ml_away": 145.0,
       "spread_home": 0.5,
       "spread_home_odds": -185.0,
       "spread_away": -0.5,
       "spread_away_odds": 130.0,
       "total": 3.5,
-      "over_odds": -110.0,
-      "under_odds": -115.0
+      "under_odds": -115.0,
+      "over_odds": -110.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals VFK 2.24 \u2013 FEY 1.40 \u00b7 total 3.64",
+  "flags": [
+    "thin sample (min 5 games played)",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.88 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 LDLWL",
+    "away": "L5 LWLLL"
+  },
   "markets": [
     {
       "market": "1X2",
@@ -67,58 +75,32 @@
               "side": "home",
               "line": null,
               "odds": 160.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5662,
+              "model_prob": 0.4464,
+              "market_prob": 0.3666,
+              "fair_odds": 124,
+              "edge": 0.0798,
+              "edge_at_price": 0.0618,
+              "ev": 0.1607,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model VFK win 56.6% vs market no-vig 36.7%.",
+                "Expected goals VFK 2.24 - FEY 1.40 (Poisson).",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (57% vs 37%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "FEY ML",
-              "side": "away",
-              "line": null,
-              "odds": 145.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes VFK 37%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +128 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +113,67 @@
               "side": "draw",
               "line": null,
               "odds": 290.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2005,
+              "model_prob": 0.2268,
+              "market_prob": 0.2444,
+              "fair_odds": 341,
+              "edge": -0.0176,
+              "edge_at_price": -0.0296,
+              "ev": -0.1153,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 20.1% vs market no-vig 24.4%.",
+                "Expected goals VFK 2.24 - FEY 1.40 (Poisson).",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes Draw 24%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +350 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "FEY ML",
+              "side": "away",
+              "line": null,
+              "odds": 145.0,
+              "model_raw": 0.2333,
+              "model_prob": 0.3267,
+              "market_prob": 0.389,
+              "fair_odds": 206,
+              "edge": -0.0623,
+              "edge_at_price": -0.0814,
+              "ev": -0.1995,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model FEY win 23.3% vs market no-vig 38.9%.",
+                "Expected goals VFK 2.24 - FEY 1.40 (Poisson).",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (23% vs 39%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "Market makes FEY 39%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +212 or better.",
+              "proven": true
             }
           }
         }
@@ -168,26 +191,32 @@
               "side": "home",
               "line": 0.5,
               "odds": -185.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.7667,
+              "model_prob": 0.666,
+              "market_prob": 0.5989,
+              "fair_odds": -199,
+              "edge": 0.0671,
+              "edge_at_price": 0.0169,
+              "ev": 0.026,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model VFK +0.5 covers 76.7% vs market 59.9%.",
+                "Poisson xG VFK 2.24-1.40 FEY.",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (77% vs 60%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -188 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -200,26 +229,31 @@
               "side": "away",
               "line": -0.5,
               "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2333,
+              "model_prob": 0.334,
+              "market_prob": 0.4011,
+              "fair_odds": 199,
+              "edge": -0.0671,
+              "edge_at_price": -0.1008,
+              "ev": -0.2318,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model FEY -0.5 covers 23.3% vs market 40.1%.",
+                "Poisson xG VFK 2.24-1.40 FEY.",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (23% vs 40%): usually means the model is missing info (lineups, motivation, SOS)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +205 or better.",
+              "proven": true
             }
           }
         }
@@ -229,38 +263,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "over",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 3.5",
-              "side": "over",
-              "line": 3.5,
-              "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "under",
           "offers": {
             "draftkings": {
@@ -269,26 +271,66 @@
               "side": "under",
               "line": 3.5,
               "odds": -115.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5074,
+              "model_prob": 0.5059,
+              "market_prob": 0.5052,
+              "fair_odds": -102,
+              "edge": 0.0007,
+              "edge_at_price": -0.029,
+              "ev": -0.0541,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 50.7% vs market 50.5%.",
+                "Projected total 3.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 3.5",
+              "side": "over",
+              "line": 3.5,
+              "odds": -110.0,
+              "model_raw": 0.4926,
+              "model_prob": 0.4941,
+              "market_prob": 0.4948,
+              "fair_odds": 102,
+              "edge": -0.0007,
+              "edge_at_price": -0.0297,
+              "ev": -0.0568,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model over 3.5: 49.3% vs market 49.5%.",
+                "Projected total 3.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "FEY L5 LWLLL (MOV -1.6), VFK L5 LDLWL (MOV -0.6)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": true
             }
           }
         }

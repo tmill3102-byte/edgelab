@@ -23,7 +23,7 @@
     "id": "2250"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,39 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -175.0,
       "ml_away": 425.0,
       "ml_draw": 360.0,
-      "spread_home": -1.5,
-      "spread_home_odds": 140.0,
+      "ml_home": -175.0,
       "spread_away": 1.5,
       "spread_away_odds": -195.0,
+      "spread_home": -1.5,
+      "spread_home_odds": 140.0,
       "total": 3.5,
       "over_odds": 115.0,
       "under_odds": -140.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals ROMA 1.83 \u2013 SCP 1.91 \u00b7 total 3.74",
+  "flags": [
+    "thin sample (min 5 games played)",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.88 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 DLWLD",
+    "away": "L5 WWLWD"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "ROMA ML",
-              "side": "home",
-              "line": null,
-              "odds": -175.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -99,26 +75,32 @@
               "side": "away",
               "line": null,
               "odds": 425.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4067,
+              "model_prob": 0.2721,
+              "market_prob": 0.1824,
+              "fair_odds": 267,
+              "edge": 0.0897,
+              "edge_at_price": 0.0816,
+              "ev": 0.4287,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SCP win 40.7% vs market no-vig 18.2%.",
+                "Expected goals ROMA 1.83 - SCP 1.91 (Poisson).",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (41% vs 18%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes SCP 18%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +275 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +113,67 @@
               "side": "draw",
               "line": null,
               "odds": 360.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2147,
+              "model_prob": 0.2108,
+              "market_prob": 0.2082,
+              "fair_odds": 374,
+              "edge": 0.0026,
+              "edge_at_price": -0.0066,
+              "ev": -0.0304,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 21.5% vs market no-vig 20.8%.",
+                "Expected goals ROMA 1.83 - SCP 1.91 (Poisson).",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes Draw 21%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +384 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "ROMA ML",
+              "side": "home",
+              "line": null,
+              "odds": -175.0,
+              "model_raw": 0.3786,
+              "model_prob": 0.5171,
+              "market_prob": 0.6094,
+              "fair_odds": -107,
+              "edge": -0.0923,
+              "edge_at_price": -0.1193,
+              "ev": -0.1874,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model ROMA win 37.9% vs market no-vig 60.9%.",
+                "Expected goals ROMA 1.83 - SCP 1.91 (Poisson).",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (38% vs 61%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "Market makes ROMA 61%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -103 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +183,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "ROMA -1.5",
-              "side": "home",
-              "line": -1.5,
-              "odds": 140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -200,26 +191,70 @@
               "side": "away",
               "line": 1.5,
               "odds": -195.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.801,
+              "model_prob": 0.6884,
+              "market_prob": 0.6134,
+              "fair_odds": -221,
+              "edge": 0.0751,
+              "edge_at_price": 0.0274,
+              "ev": 0.0415,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SCP +1.5 covers 80.1% vs market 61.3%.",
+                "Poisson xG ROMA 1.83-1.91 SCP.",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (80% vs 61%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -208 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "ROMA -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": 140.0,
+              "model_raw": 0.199,
+              "model_prob": 0.3116,
+              "market_prob": 0.3866,
+              "fair_odds": 221,
+              "edge": -0.0751,
+              "edge_at_price": -0.1051,
+              "ev": -0.2522,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model ROMA -1.5 covers 19.9% vs market 38.7%.",
+                "Poisson xG ROMA 1.83-1.91 SCP.",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "line move: spread moved against this side (-0.5 -> -1.5)",
+                "model far from market (20% vs 39%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +227 or better.",
+              "proven": true
             }
           }
         }
@@ -237,26 +272,30 @@
               "side": "over",
               "line": 3.5,
               "odds": 115.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.514,
+              "model_prob": 0.4661,
+              "market_prob": 0.4436,
+              "fair_odds": 115,
+              "edge": 0.0225,
+              "edge_at_price": 0.001,
+              "ev": 0.0022,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 3.5: 51.4% vs market 44.4%.",
+                "Projected total 3.7 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Monitor only; if anything, wait for +119 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -269,26 +308,30 @@
               "side": "under",
               "line": 3.5,
               "odds": -140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.486,
+              "model_prob": 0.5339,
+              "market_prob": 0.5564,
+              "fair_odds": -115,
+              "edge": -0.0225,
+              "edge_at_price": -0.0495,
+              "ev": -0.0848,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 48.6% vs market 55.6%.",
+                "Projected total 3.7 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "SCP L5 WWLWD (MOV 0.8), ROMA L5 DLWLD (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -110 or better.",
+              "proven": true
             }
           }
         }

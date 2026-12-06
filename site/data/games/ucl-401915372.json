@@ -23,7 +23,7 @@
     "id": "21922"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,39 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -550.0,
       "ml_away": 1100.0,
       "ml_draw": 700.0,
-      "spread_home": -2.5,
-      "spread_home_odds": 105.0,
+      "ml_home": -550.0,
       "spread_away": 2.5,
       "spread_away_odds": -150.0,
+      "spread_home": -2.5,
+      "spread_home_odds": 105.0,
       "total": 3.5,
       "over_odds": -160.0,
       "under_odds": 130.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals VIL 2.47 \u2013 SAB 1.67 \u00b7 total 4.14",
+  "flags": [
+    "thin sample (min 5 games played)",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.88 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 LWLLW",
+    "away": "L5 LWLLL"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "VIL ML",
-              "side": "home",
-              "line": null,
-              "odds": -550.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -99,26 +75,32 @@
               "side": "away",
               "line": null,
               "odds": 1100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2564,
+              "model_prob": 0.15,
+              "market_prob": 0.079,
+              "fair_odds": 567,
+              "edge": 0.0709,
+              "edge_at_price": 0.0666,
+              "ev": 0.7997,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SAB win 25.6% vs market no-vig 7.9%.",
+                "Expected goals VIL 2.47 - SAB 1.67 (Poisson).",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (26% vs 8%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes SAB 8%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +580 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +113,68 @@
               "side": "draw",
               "line": null,
               "odds": 700.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.1898,
+              "model_prob": 0.147,
+              "market_prob": 0.1185,
+              "fair_odds": 580,
+              "edge": 0.0285,
+              "edge_at_price": 0.022,
+              "ev": 0.1764,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 19.0% vs market no-vig 11.9%.",
+                "Expected goals VIL 2.47 - SAB 1.67 (Poisson).",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes Draw 12%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +594 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "VIL ML",
+              "side": "home",
+              "line": null,
+              "odds": -550.0,
+              "model_raw": 0.5538,
+              "model_prob": 0.703,
+              "market_prob": 0.8024,
+              "fair_odds": -237,
+              "edge": -0.0995,
+              "edge_at_price": -0.1432,
+              "ev": -0.1692,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model VIL win 55.4% vs market no-vig 80.2%.",
+                "Expected goals VIL 2.47 - SAB 1.67 (Poisson).",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (55% vs 80%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "Market makes VIL 80%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -222 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +184,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "VIL -2.5",
-              "side": "home",
-              "line": -2.5,
-              "odds": 105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -200,26 +192,69 @@
               "side": "away",
               "line": 2.5,
               "odds": -150.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.8071,
+              "model_prob": 0.6538,
+              "market_prob": 0.5516,
+              "fair_odds": -189,
+              "edge": 0.1022,
+              "edge_at_price": 0.0538,
+              "ev": 0.0896,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SAB +2.5 covers 80.7% vs market 55.2%.",
+                "Poisson xG VIL 2.47-1.67 SAB.",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (81% vs 55%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -179 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "VIL -2.5",
+              "side": "home",
+              "line": -2.5,
+              "odds": 105.0,
+              "model_raw": 0.1929,
+              "model_prob": 0.3462,
+              "market_prob": 0.4484,
+              "fair_odds": 189,
+              "edge": -0.1022,
+              "edge_at_price": -0.1416,
+              "ev": -0.2903,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model VIL -2.5 covers 19.3% vs market 44.8%.",
+                "Poisson xG VIL 2.47-1.67 SAB.",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (19% vs 45%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +195 or better.",
+              "proven": true
             }
           }
         }
@@ -237,26 +272,30 @@
               "side": "over",
               "line": 3.5,
               "odds": -160.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.594,
+              "model_prob": 0.5885,
+              "market_prob": 0.586,
+              "fair_odds": -143,
+              "edge": 0.0026,
+              "edge_at_price": -0.0268,
+              "ev": -0.0436,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 3.5: 59.4% vs market 58.6%.",
+                "Projected total 4.1 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -136 or better.",
+              "proven": true
             }
           }
         },
@@ -269,26 +308,30 @@
               "side": "under",
               "line": 3.5,
               "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.406,
+              "model_prob": 0.4115,
+              "market_prob": 0.414,
+              "fair_odds": 143,
+              "edge": -0.0026,
+              "edge_at_price": -0.0233,
+              "ev": -0.0537,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 40.6% vs market 41.4%.",
+                "Projected total 4.1 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "SAB L5 LWLLL (MOV -1.8), VIL L5 LWLLW (MOV -1.0)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +148 or better.",
+              "proven": true
             }
           }
         }

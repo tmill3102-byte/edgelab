@@ -23,7 +23,7 @@
     "id": "432"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,39 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": 155.0,
       "ml_away": 160.0,
       "ml_draw": 265.0,
-      "spread_home": -0.5,
-      "spread_home_odds": 135.0,
+      "ml_home": 155.0,
       "spread_away": 0.5,
       "spread_away_odds": -195.0,
+      "spread_home": -0.5,
+      "spread_home_odds": 135.0,
       "total": 3.5,
       "over_odds": 130.0,
       "under_odds": -160.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals AEK 1.44 \u2013 GAL 2.00 \u00b7 total 3.44",
+  "flags": [
+    "thin sample (min 5 games played)",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.88 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WLLLL",
+    "away": "L5 LLWWW"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "AEK ML",
-              "side": "home",
-              "line": null,
-              "odds": 155.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -99,26 +75,32 @@
               "side": "away",
               "line": null,
               "odds": 160.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5071,
+              "model_prob": 0.4225,
+              "market_prob": 0.366,
+              "fair_odds": 137,
+              "edge": 0.0564,
+              "edge_at_price": 0.0378,
+              "ev": 0.0984,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model GAL win 50.7% vs market no-vig 36.6%.",
+                "Expected goals AEK 1.44 - GAL 2.00 (Poisson).",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (51% vs 37%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes GAL 37%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +141 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +113,66 @@
               "side": "draw",
               "line": null,
               "odds": 265.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2164,
+              "model_prob": 0.243,
+              "market_prob": 0.2607,
+              "fair_odds": 312,
+              "edge": -0.0177,
+              "edge_at_price": -0.031,
+              "ev": -0.113,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 21.6% vs market no-vig 26.1%.",
+                "Expected goals AEK 1.44 - GAL 2.00 (Poisson).",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes Draw 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +320 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "AEK ML",
+              "side": "home",
+              "line": null,
+              "odds": 155.0,
+              "model_raw": 0.2765,
+              "model_prob": 0.3345,
+              "market_prob": 0.3732,
+              "fair_odds": 199,
+              "edge": -0.0387,
+              "edge_at_price": -0.0576,
+              "ev": -0.1469,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model AEK win 27.7% vs market no-vig 37.3%.",
+                "Expected goals AEK 1.44 - GAL 2.00 (Poisson).",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
+              ],
+              "case_against": "Market makes AEK 37%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +205 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +182,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "AEK -0.5",
-              "side": "home",
-              "line": -0.5,
-              "odds": 135.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -200,26 +190,66 @@
               "side": "away",
               "line": 0.5,
               "odds": -195.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.7235,
+              "model_prob": 0.6544,
+              "market_prob": 0.6084,
+              "fair_odds": -189,
+              "edge": 0.0461,
+              "edge_at_price": -0.0066,
+              "ev": -0.01,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model GAL +0.5 covers 72.4% vs market 60.8%.",
+                "Poisson xG AEK 1.44-2.00 GAL.",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -179 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "AEK -0.5",
+              "side": "home",
+              "line": -0.5,
+              "odds": 135.0,
+              "model_raw": 0.2765,
+              "model_prob": 0.3456,
+              "market_prob": 0.3916,
+              "fair_odds": 189,
+              "edge": -0.0461,
+              "edge_at_price": -0.08,
+              "ev": -0.1879,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model AEK -0.5 covers 27.6% vs market 39.2%.",
+                "Poisson xG AEK 1.44-2.00 GAL.",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
+              ],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +195 or better.",
+              "proven": true
             }
           }
         }
@@ -237,26 +267,30 @@
               "side": "over",
               "line": 3.5,
               "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4501,
+              "model_prob": 0.4256,
+              "market_prob": 0.414,
+              "fair_odds": 135,
+              "edge": 0.0115,
+              "edge_at_price": -0.0092,
+              "ev": -0.0212,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 3.5: 45.0% vs market 41.4%.",
+                "Projected total 3.4 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +140 or better.",
+              "proven": true
             }
           }
         },
@@ -269,26 +303,30 @@
               "side": "under",
               "line": 3.5,
               "odds": -160.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5499,
+              "model_prob": 0.5744,
+              "market_prob": 0.586,
+              "fair_odds": -135,
+              "edge": -0.0115,
+              "edge_at_price": -0.0409,
+              "ev": -0.0665,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 55.0% vs market 58.6%.",
+                "Projected total 3.4 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "GAL L5 LLWWW (MOV 0.0), AEK L5 WLLLL (MOV -1.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -129 or better.",
+              "proven": true
             }
           }
         }

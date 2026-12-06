@@ -40,51 +40,51 @@
   },
   "lines": {
     "draftkings": {
+      "ml_away": 412.0,
+      "ml_home": -546.0,
       "total": 215.5,
       "over_odds": -110.0,
       "under_odds": -110.0,
-      "ml_home": -546.0,
-      "ml_away": 412.0,
       "spread_home": -12.5,
       "spread_home_odds": -110.0,
       "spread_away": 12.5,
       "spread_away_odds": -110.0
     },
     "fanduel": {
+      "ml_away": 400.0,
+      "ml_home": -520.0,
       "total": 215.5,
       "over_odds": -110.0,
       "under_odds": -110.0,
-      "ml_home": -520.0,
-      "ml_away": 400.0,
       "spread_home": -11.5,
       "spread_home_odds": -114.0,
       "spread_away": 11.5,
       "spread_away_odds": -106.0
     },
     "betmgm": {
+      "ml_away": 475.0,
+      "ml_home": -625.0,
       "total": 215.5,
       "over_odds": -110.0,
-      "under_odds": -108.0,
-      "ml_home": -625.0,
-      "ml_away": 475.0
+      "under_odds": -108.0
     },
     "betrivers": {
+      "ml_away": 400.0,
+      "ml_home": -590.0,
       "total": 215.5,
       "over_odds": -113.0,
       "under_odds": -110.0,
-      "ml_home": -590.0,
-      "ml_away": 400.0,
       "spread_home": -11.5,
       "spread_home_odds": -113.0,
       "spread_away": 11.5,
       "spread_away_odds": -110.0
     },
     "bovada": {
+      "ml_away": 460.0,
+      "ml_home": -675.0,
       "total": 215.5,
       "over_odds": -110.0,
       "under_odds": -110.0,
-      "ml_home": -675.0,
-      "ml_away": 460.0,
       "spread_home": -12.5,
       "spread_home_odds": -110.0,
       "spread_away": 12.5,
@@ -95,27 +95,21 @@
   "model_summary": "Margin NY +10.5 \u00b7 total 218.3",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: NY 79.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: NY 84.0% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin NY +10.5, total 218.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
       {
         "name": "Jordan Clarkson",
-        "status": "Day-To-Day",
+        "status": "Out",
         "pos": "G",
         "key": false
       },
       {
-        "name": "Karl-Anthony Towns",
+        "name": "OG Anunoby",
         "status": "Day-To-Day",
-        "pos": "C",
-        "key": true
-      },
-      {
-        "name": "Andre Drummond",
-        "status": "Out",
-        "pos": "C",
+        "pos": "F",
         "key": false
       },
       {
@@ -126,6 +120,12 @@
       }
     ],
     "away": [
+      {
+        "name": "Deandre Ayton",
+        "status": "Day-To-Day",
+        "pos": "C",
+        "key": false
+      },
       {
         "name": "Tristan Vukcevic",
         "status": "Out",
@@ -160,141 +160,6 @@
     {
       "market": "ML",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "ML",
-              "selection": "NY ML",
-              "side": "home",
-              "line": null,
-              "odds": -546.0,
-              "model_raw": 0.799,
-              "model_prob": 0.8105,
-              "market_prob": 0.8123,
-              "fair_odds": -428,
-              "edge": -0.0018,
-              "edge_at_price": -0.0347,
-              "ev": -0.0411,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model NY ML: 79.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin NY +10.5, total 218.31."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -387 or better.",
-              "proven": true
-            },
-            "fanduel": {
-              "market": "ML",
-              "selection": "NY ML",
-              "side": "home",
-              "line": null,
-              "odds": -520.0,
-              "model_raw": 0.799,
-              "model_prob": 0.8063,
-              "market_prob": 0.8075,
-              "fair_odds": -416,
-              "edge": -0.0012,
-              "edge_at_price": -0.0324,
-              "ev": -0.0387,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model NY ML: 79.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin NY +10.5, total 218.31."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -377 or better.",
-              "proven": true
-            },
-            "betmgm": {
-              "market": "ML",
-              "selection": "NY ML",
-              "side": "home",
-              "line": null,
-              "odds": -625.0,
-              "model_raw": 0.799,
-              "model_prob": 0.8278,
-              "market_prob": 0.8321,
-              "fair_odds": -481,
-              "edge": -0.0044,
-              "edge_at_price": -0.0343,
-              "ev": -0.0398,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model NY ML: 79.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin NY +10.5, total 218.31."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -431 or better.",
-              "proven": true
-            },
-            "betrivers": {
-              "market": "ML",
-              "selection": "NY ML",
-              "side": "home",
-              "line": null,
-              "odds": -590.0,
-              "model_raw": 0.799,
-              "model_prob": 0.8089,
-              "market_prob": 0.8104,
-              "fair_odds": -423,
-              "edge": -0.0016,
-              "edge_at_price": -0.0462,
-              "ev": -0.054,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model NY ML: 79.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin NY +10.5, total 218.31."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -383 or better.",
-              "proven": true
-            },
-            "bovada": {
-              "market": "ML",
-              "selection": "NY ML",
-              "side": "home",
-              "line": null,
-              "odds": -675.0,
-              "model_raw": 0.799,
-              "model_prob": 0.8258,
-              "market_prob": 0.8299,
-              "fair_odds": -474,
-              "edge": -0.0041,
-              "edge_at_price": -0.0452,
-              "ev": -0.0519,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model NY ML: 79.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "v2 margin NY +10.5, total 218.31."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -425 or better.",
-              "proven": true
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -426,6 +291,141 @@
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
               "next_step": "Pass. Only interesting at +486 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "home",
+              "line": null,
+              "odds": -546.0,
+              "model_raw": 0.799,
+              "model_prob": 0.8105,
+              "market_prob": 0.8123,
+              "fair_odds": -428,
+              "edge": -0.0018,
+              "edge_at_price": -0.0347,
+              "ev": -0.0411,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 79.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin NY +10.5, total 218.31."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -387 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "home",
+              "line": null,
+              "odds": -520.0,
+              "model_raw": 0.799,
+              "model_prob": 0.8063,
+              "market_prob": 0.8075,
+              "fair_odds": -416,
+              "edge": -0.0012,
+              "edge_at_price": -0.0324,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 79.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin NY +10.5, total 218.31."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -377 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "home",
+              "line": null,
+              "odds": -625.0,
+              "model_raw": 0.799,
+              "model_prob": 0.8278,
+              "market_prob": 0.8321,
+              "fair_odds": -481,
+              "edge": -0.0044,
+              "edge_at_price": -0.0343,
+              "ev": -0.0398,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 79.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin NY +10.5, total 218.31."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -431 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "home",
+              "line": null,
+              "odds": -590.0,
+              "model_raw": 0.799,
+              "model_prob": 0.8089,
+              "market_prob": 0.8104,
+              "fair_odds": -423,
+              "edge": -0.0016,
+              "edge_at_price": -0.0462,
+              "ev": -0.054,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 79.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin NY +10.5, total 218.31."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -383 or better.",
+              "proven": true
+            },
+            "bovada": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "home",
+              "line": null,
+              "odds": -675.0,
+              "model_raw": 0.799,
+              "model_prob": 0.8258,
+              "market_prob": 0.8299,
+              "fair_odds": -474,
+              "edge": -0.0041,
+              "edge_at_price": -0.0452,
+              "ev": -0.0519,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 79.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin NY +10.5, total 218.31."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -425 or better.",
               "proven": true
             }
           }

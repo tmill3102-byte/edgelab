@@ -19,7 +19,7 @@
   "away": {
     "abbr": "NSH",
     "name": "Nashville Predators",
-    "record": "15-7-6",
+    "record": "15-8-6",
     "id": "27"
   },
   "score": null,
@@ -33,22 +33,22 @@
   },
   "lines": {
     "draftkings": {
-      "spread_away": 1.5,
-      "spread_away_odds": -192.0,
       "spread_home": -1.5,
       "spread_home_odds": 160.0,
-      "total": 6.5,
-      "over_odds": 110.0,
-      "under_odds": -130.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -192.0,
+      "total": 5.5,
+      "over_odds": -135.0,
+      "under_odds": 114.0,
       "ml_home": -155.0,
       "ml_away": 130.0
     }
   },
   "badge": null,
-  "model_summary": "Margin STL +0.5 \u00b7 total 6.3",
+  "model_summary": "Margin STL +0.8 \u00b7 total 6.3",
   "flags": [],
   "notes": [
-    "v2 ratings: margin STL +0.5, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin STL +0.9, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -81,7 +81,7 @@
   },
   "form": {
     "home": "L5 LWLLW",
-    "away": "L5 WLWLW"
+    "away": "L5 LWLWL"
   },
   "markets": [
     {
@@ -96,7 +96,7 @@
               "side": "home",
               "line": null,
               "odds": -155.0,
-              "model_raw": 0.5751,
+              "model_raw": 0.6312,
               "model_prob": 0.583,
               "market_prob": 0.583,
               "fair_odds": -140,
@@ -106,9 +106,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model STL win 57.5% vs market no-vig 58.3%.",
-                "v2 projected margin STL +0.5 (ratings STL +0.1, NSH +0.0, home edge 0.4); raw model 57.5%.",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "Model STL win 63.1% vs market no-vig 58.3%.",
+                "v2 projected margin STL +0.8 (ratings STL +0.1, NSH -0.0, home edge 0.4); raw model 63.1%.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "rest/back-to-back adjustment +0.35 to STL's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -128,7 +129,7 @@
               "side": "away",
               "line": null,
               "odds": 130.0,
-              "model_raw": 0.4249,
+              "model_raw": 0.3688,
               "model_prob": 0.417,
               "market_prob": 0.417,
               "fair_odds": 140,
@@ -138,9 +139,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NSH win 42.5% vs market no-vig 41.7%.",
-                "v2 projected margin STL +0.5 (ratings STL +0.1, NSH +0.0, home edge 0.4); raw model 42.5%.",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "Model NSH win 36.9% vs market no-vig 41.7%.",
+                "v2 projected margin STL +0.8 (ratings STL +0.1, NSH -0.0, home edge 0.4); raw model 36.9%.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "rest/back-to-back adjustment +0.35 to STL's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -157,38 +159,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "NSH +1.5",
-              "side": "away",
-              "line": 1.5,
-              "odds": -192.0,
-              "model_raw": 0.6633,
-              "model_prob": 0.6398,
-              "market_prob": 0.6309,
-              "fair_odds": -178,
-              "edge": 0.0089,
-              "edge_at_price": -0.0177,
-              "ev": -0.027,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model NSH +1.5 covers 66.3% vs market 63.1%.",
-                "Projected margin STL +0.5 vs line STL -1.5.",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -168 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "home",
           "offers": {
             "draftkings": {
@@ -197,25 +167,59 @@
               "side": "home",
               "line": -1.5,
               "odds": 160.0,
-              "model_raw": 0.3367,
-              "model_prob": 0.3602,
+              "model_raw": 0.392,
+              "model_prob": 0.3752,
               "market_prob": 0.3691,
-              "fair_odds": 178,
-              "edge": -0.0089,
-              "edge_at_price": -0.0244,
-              "ev": -0.0635,
+              "fair_odds": 167,
+              "edge": 0.0061,
+              "edge_at_price": -0.0094,
+              "ev": -0.0245,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model STL -1.5 covers 33.7% vs market 36.9%.",
-                "Projected margin STL +0.5 vs line STL -1.5.",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "Model STL -1.5 covers 39.2% vs market 36.9%.",
+                "Projected margin STL +0.8 vs line STL -1.5.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "rest/back-to-back adjustment +0.35 to STL's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +183 or better.",
+              "next_step": "Pass. Only interesting at +172 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "NSH +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -192.0,
+              "model_raw": 0.608,
+              "model_prob": 0.6248,
+              "market_prob": 0.6309,
+              "fair_odds": -167,
+              "edge": -0.0061,
+              "edge_at_price": -0.0327,
+              "ev": -0.0498,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model NSH +1.5 covers 60.8% vs market 63.1%.",
+                "Projected margin STL +0.8 vs line STL -1.5.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "rest/back-to-back adjustment +0.35 to STL's margin (away b2b)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -158 or better.",
               "proven": true
             }
           }
@@ -230,29 +234,29 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 6.5",
+              "selection": "Over 5.5",
               "side": "over",
-              "line": 6.5,
-              "odds": 110.0,
-              "model_raw": 0.4375,
-              "model_prob": 0.4573,
-              "market_prob": 0.4573,
-              "fair_odds": 119,
+              "line": 5.5,
+              "odds": -135.0,
+              "model_raw": 0.5974,
+              "model_prob": 0.5514,
+              "market_prob": 0.5514,
+              "fair_odds": -123,
               "edge": 0.0,
-              "edge_at_price": -0.0189,
-              "ev": -0.0398,
+              "edge_at_price": -0.023,
+              "ev": -0.0401,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 6.5: 43.8% vs market 45.7%.",
-                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "Model over 5.5: 59.7% vs market 55.1%.",
+                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 6.5 -> 5.5.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +123 or better.",
+              "next_step": "Pass. Only interesting at -118 or better.",
               "proven": false
             }
           }
@@ -262,29 +266,29 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 6.5",
+              "selection": "Under 5.5",
               "side": "under",
-              "line": 6.5,
-              "odds": -130.0,
-              "model_raw": 0.5625,
-              "model_prob": 0.5427,
-              "market_prob": 0.5427,
-              "fair_odds": -119,
-              "edge": 0.0,
-              "edge_at_price": -0.0225,
-              "ev": -0.0398,
+              "line": 5.5,
+              "odds": 114.0,
+              "model_raw": 0.4026,
+              "model_prob": 0.4486,
+              "market_prob": 0.4486,
+              "fair_odds": 123,
+              "edge": -0.0,
+              "edge_at_price": -0.0187,
+              "ev": -0.0401,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 6.5: 56.2% vs market 54.3%.",
-                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NSH L5 WLWLW (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
+                "Model under 5.5: 40.3% vs market 44.9%.",
+                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 6.5 -> 5.5.",
+                "NSH L5 LWLWL (MOV 0.3), STL L5 LWLLW (MOV 0.2)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
               "caution": [],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at -114 or better.",
+              "next_step": "Pass. Only interesting at +127 or better.",
               "proven": false
             }
           }
