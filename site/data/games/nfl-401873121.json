@@ -13,7 +13,7 @@
   "home": {
     "abbr": "SEA",
     "name": "Seattle Seahawks",
-    "record": "6-5",
+    "record": "7-5",
     "id": "26"
   },
   "away": {
@@ -24,37 +24,45 @@
   },
   "score": null,
   "analyzed": true,
-  "odds_feed": "none",
-  "books": [],
+  "odds_feed": "espn",
+  "books": [
+    "draftkings"
+  ],
   "event_urls": {
     "draftkings": "https://sportsbook.draftkings.com/event/34118025"
   },
-  "lines": {},
+  "lines": {
+    "draftkings": {
+      "ml_home": -343.0,
+      "ml_away": 276.0,
+      "spread_home": -7.0,
+      "spread_home_odds": -115.0,
+      "spread_away": 7.0,
+      "spread_away_odds": -104.0,
+      "total": 40.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0
+    }
+  },
   "badge": null,
-  "model_summary": "Margin SEA +8.3 \u00b7 total 40.9",
+  "model_summary": "Margin SEA +9.6 \u00b7 total 40.4",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: SEA 74.8% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin SEA +8.3, total 40.9; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "ESPN matchup predictor: SEA 78.1% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin SEA +9.6, total 40.4; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
       {
-        "name": "Nick Mullens",
-        "status": "Out",
-        "pos": "QB",
-        "key": true
-      },
-      {
         "name": "Abraham Lucas",
-        "status": "Out",
+        "status": "Questionable",
         "pos": "OT",
         "key": false
       },
       {
-        "name": "Chase Lundt",
-        "status": "Out",
-        "pos": "OT",
+        "name": "Jarran Reed",
+        "status": "Questionable",
+        "pos": "DT",
         "key": false
       },
       {
@@ -64,13 +72,37 @@
         "key": false
       },
       {
-        "name": "Jarran Reed",
+        "name": "Anthony Bradford",
         "status": "Out",
-        "pos": "DT",
+        "pos": "G",
+        "key": false
+      },
+      {
+        "name": "Drew Lock",
+        "status": "Injured Reserve",
+        "pos": "QB",
         "key": false
       }
     ],
     "away": [
+      {
+        "name": "Tavierre Thomas",
+        "status": "Questionable",
+        "pos": "S",
+        "key": false
+      },
+      {
+        "name": "Francis Mauigoa",
+        "status": "Questionable",
+        "pos": "OT",
+        "key": false
+      },
+      {
+        "name": "Abdul Carter",
+        "status": "Questionable",
+        "pos": "LB",
+        "key": false
+      },
       {
         "name": "Tyrone Tracy Jr.",
         "status": "Injured Reserve",
@@ -79,34 +111,232 @@
       },
       {
         "name": "Cam Skattebo",
-        "status": "Out",
+        "status": "Questionable",
         "pos": "RB",
         "key": true
-      },
-      {
-        "name": "Tavierre Thomas",
-        "status": "Out",
-        "pos": "S",
-        "key": false
-      },
-      {
-        "name": "Francis Mauigoa",
-        "status": "Out",
-        "pos": "OT",
-        "key": false
-      },
-      {
-        "name": "Abdul Carter",
-        "status": "Out",
-        "pos": "LB",
-        "key": false
       }
     ]
   },
   "form": {
-    "home": "L5 WLWWL",
+    "home": "L5 LWWLW",
     "away": "L5 WLWWL"
   },
-  "markets": [],
+  "markets": [
+    {
+      "market": "ML",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "SEA ML",
+              "side": "home",
+              "line": null,
+              "odds": -343.0,
+              "model_raw": 0.7615,
+              "model_prob": 0.7443,
+              "market_prob": 0.7443,
+              "fair_odds": -291,
+              "edge": 0.0,
+              "edge_at_price": -0.0299,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model SEA win 76.1% vs market no-vig 74.4%.",
+                "v2 projected margin SEA +9.6 (ratings SEA +7.5, NYG -0.6, home edge 1.5); raw model 76.1%.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Market makes SEA 74%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -270 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "NYG ML",
+              "side": "away",
+              "line": null,
+              "odds": 276.0,
+              "model_raw": 0.2385,
+              "model_prob": 0.2557,
+              "market_prob": 0.2557,
+              "fair_odds": 291,
+              "edge": 0.0,
+              "edge_at_price": -0.0103,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model NYG win 23.9% vs market no-vig 25.6%.",
+                "v2 projected margin SEA +9.6 (ratings SEA +7.5, NYG -0.6, home edge 1.5); raw model 23.9%.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Cam Skattebo (Questionable)"
+              ],
+              "case_against": "Market makes NYG 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +299 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Spread",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "SEA -7",
+              "side": "home",
+              "line": -7.0,
+              "odds": -115.0,
+              "model_raw": 0.5763,
+              "model_prob": 0.512,
+              "market_prob": 0.512,
+              "fair_odds": -105,
+              "edge": 0.0,
+              "edge_at_price": -0.0229,
+              "ev": -0.0428,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model SEA -7 covers 57.6% vs market 51.2%.",
+                "Projected margin SEA +9.6 vs line SEA -7.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -101 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "NYG +7",
+              "side": "away",
+              "line": 7.0,
+              "odds": -104.0,
+              "model_raw": 0.4237,
+              "model_prob": 0.488,
+              "market_prob": 0.488,
+              "fair_odds": 105,
+              "edge": 0.0,
+              "edge_at_price": -0.0218,
+              "ev": -0.0428,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model NYG +7 covers 42.4% vs market 48.8%.",
+                "Projected margin SEA +9.6 vs line SEA -7.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Cam Skattebo (Questionable)"
+              ],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Total",
+      "sides": [
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 40.5",
+              "side": "over",
+              "line": 40.5,
+              "odds": -110.0,
+              "model_raw": 0.4973,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model over 40.5: 49.7% vs market 50.0%.",
+                "Projected total 40.4 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 45.5 -> 40.5.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: market moved against the over (45.5 -> 40.5)"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 40.5",
+              "side": "under",
+              "line": 40.5,
+              "odds": -110.0,
+              "model_raw": 0.5027,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model under 40.5: 50.3% vs market 50.0%.",
+                "Projected total 40.4 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 45.5 -> 40.5.",
+                "NYG L5 WLWWL (MOV 0.5), SEA L5 LWWLW (MOV 5.9)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: total already moved toward under (45.5 -> 40.5); value may be gone"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    }
+  ],
   "props": []
 }
