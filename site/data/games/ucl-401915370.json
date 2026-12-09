@@ -23,7 +23,7 @@
     "id": "2980"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,39 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": 130.0,
-      "ml_away": 175.0,
-      "ml_draw": 295.0,
-      "spread_home": -0.5,
-      "spread_home_odds": 120.0,
+      "ml_away": 165.0,
+      "ml_draw": 290.0,
+      "ml_home": 140.0,
       "spread_away": 0.5,
-      "spread_away_odds": -165.0,
+      "spread_away_odds": -180.0,
+      "spread_home": -0.5,
+      "spread_home_odds": 130.0,
       "total": 3.5,
-      "over_odds": 100.0,
-      "under_odds": -120.0
+      "under_odds": -130.0,
+      "over_odds": 105.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals RCL 1.44 \u2013 BODO 2.06 \u00b7 total 3.50",
+  "flags": [
+    "thin sample (min 5 games played)",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.88 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WLLLL",
+    "away": "L5 LWLDW"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "RCL ML",
-              "side": "home",
-              "line": null,
-              "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -98,27 +74,33 @@
               "selection": "BODO ML",
               "side": "away",
               "line": null,
-              "odds": 175.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 165.0,
+              "model_raw": 0.5196,
+              "model_prob": 0.4234,
+              "market_prob": 0.3592,
+              "fair_odds": 136,
+              "edge": 0.0641,
+              "edge_at_price": 0.046,
+              "ev": 0.122,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BODO win 52.0% vs market no-vig 35.9%.",
+                "Expected goals RCL 1.44 - BODO 2.06 (Poisson).",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (52% vs 36%): usually means the model is missing info (lineups, motivation, SOS)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes BODO 36%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +141 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -130,27 +112,68 @@
               "selection": "Draw",
               "side": "draw",
               "line": null,
-              "odds": 295.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 290.0,
+              "model_raw": 0.2127,
+              "model_prob": 0.2315,
+              "market_prob": 0.2441,
+              "fair_odds": 332,
+              "edge": -0.0126,
+              "edge_at_price": -0.0249,
+              "ev": -0.097,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 21.3% vs market no-vig 24.4%.",
+                "Expected goals RCL 1.44 - BODO 2.06 (Poisson).",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes Draw 24%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +341 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "RCL ML",
+              "side": "home",
+              "line": null,
+              "odds": 140.0,
+              "model_raw": 0.2677,
+              "model_prob": 0.3451,
+              "market_prob": 0.3967,
+              "fair_odds": 190,
+              "edge": -0.0516,
+              "edge_at_price": -0.0716,
+              "ev": -0.1718,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model RCL win 26.8% vs market no-vig 39.7%.",
+                "Expected goals RCL 1.44 - BODO 2.06 (Poisson).",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (27% vs 40%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "Market makes RCL 40%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +196 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +183,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "RCL -0.5",
-              "side": "home",
-              "line": -0.5,
-              "odds": 120.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -199,27 +190,69 @@
               "selection": "BODO +0.5",
               "side": "away",
               "line": 0.5,
-              "odds": -165.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -180.0,
+              "model_raw": 0.7323,
+              "model_prob": 0.6508,
+              "market_prob": 0.5965,
+              "fair_odds": -186,
+              "edge": 0.0543,
+              "edge_at_price": 0.008,
+              "ev": 0.0124,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model BODO +0.5 covers 73.2% vs market 59.7%.",
+                "Poisson xG RCL 1.44-2.06 BODO.",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (73% vs 60%): usually means the model is missing info (lineups, motivation, SOS)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Monitor only; if anything, wait for -176 or better and re-check injuries near start.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "RCL -0.5",
+              "side": "home",
+              "line": -0.5,
+              "odds": 130.0,
+              "model_raw": 0.2677,
+              "model_prob": 0.3492,
+              "market_prob": 0.4035,
+              "fair_odds": 186,
+              "edge": -0.0543,
+              "edge_at_price": -0.0856,
+              "ev": -0.1969,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model RCL -0.5 covers 26.8% vs market 40.3%.",
+                "Poisson xG RCL 1.44-2.06 BODO.",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league",
+                "model far from market (27% vs 40%): usually means the model is missing info (lineups, motivation, SOS)"
+              ],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +192 or better.",
+              "proven": true
             }
           }
         }
@@ -229,38 +262,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "over",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 3.5",
-              "side": "over",
-              "line": 3.5,
-              "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "under",
           "offers": {
             "draftkings": {
@@ -268,27 +269,67 @@
               "selection": "Under 3.5",
               "side": "under",
               "line": 3.5,
-              "odds": -120.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -130.0,
+              "model_raw": 0.5372,
+              "model_prob": 0.5369,
+              "market_prob": 0.5368,
+              "fair_odds": -116,
+              "edge": 0.0001,
+              "edge_at_price": -0.0283,
+              "ev": -0.0501,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 53.7% vs market 53.7%.",
+                "Projected total 3.5 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -111 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 3.5",
+              "side": "over",
+              "line": 3.5,
+              "odds": 105.0,
+              "model_raw": 0.4628,
+              "model_prob": 0.4631,
+              "market_prob": 0.4632,
+              "fair_odds": 116,
+              "edge": -0.0001,
+              "edge_at_price": -0.0247,
+              "ev": -0.0506,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model over 3.5: 46.3% vs market 46.3%.",
+                "Projected total 3.5 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "BODO L5 LWLDW (MOV -0.8), RCL L5 WLLLL (MOV -2.8)"
+              ],
+              "flags": [
+                "thin sample (min 5 games played)",
+                "injury report not available for this league"
+              ],
+              "caution": [
+                "thin data: thin sample (min 5 games played); injury report not available for this league"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +120 or better.",
+              "proven": true
             }
           }
         }
