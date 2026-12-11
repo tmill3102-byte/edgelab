@@ -23,7 +23,7 @@
     "id": "393"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,27 +33,34 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": 215.0,
-      "ml_away": 140.0,
-      "ml_draw": 210.0,
-      "spread_home": 0.5,
-      "spread_home_odds": -185.0,
-      "spread_away": -0.5,
-      "spread_away_odds": 125.0,
+      "ml_home": 275.0,
+      "ml_draw": 215.0,
+      "ml_away": 115.0,
       "total": 2.5,
-      "over_odds": 130.0,
-      "under_odds": -170.0
+      "under_odds": -170.0,
+      "over_odds": 135.0,
+      "spread_home": 0.5,
+      "spread_home_odds": -145.0,
+      "spread_away": -0.5,
+      "spread_away_odds": 105.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals SUN 0.93 \u2013 NFO 1.05 \u00b7 total 1.99",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.38 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WDLLW",
+    "away": "L5 WLWDD"
+  },
   "markets": [
     {
       "market": "1X2",
@@ -66,59 +73,31 @@
               "selection": "SUN ML",
               "side": "home",
               "line": null,
-              "odds": 215.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 275.0,
+              "model_raw": 0.3141,
+              "model_prob": 0.2781,
+              "market_prob": 0.2542,
+              "fair_odds": 260,
+              "edge": 0.024,
+              "edge_at_price": 0.0115,
+              "ev": 0.043,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SUN win 31.4% vs market no-vig 25.4%.",
+                "Expected goals SUN 0.93 - NFO 1.05 (Poisson).",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "line move: price drifted against this side (+195 -> +275)",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "NFO ML",
-              "side": "away",
-              "line": null,
-              "odds": 140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes SUN 25%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +267 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -130,27 +109,61 @@
               "selection": "Draw",
               "side": "draw",
               "line": null,
-              "odds": 210.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 215.0,
+              "model_raw": 0.3089,
+              "model_prob": 0.3051,
+              "market_prob": 0.3026,
+              "fair_odds": 228,
+              "edge": 0.0025,
+              "edge_at_price": -0.0124,
+              "ev": -0.0389,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 30.9% vs market no-vig 30.3%.",
+                "Expected goals SUN 0.93 - NFO 1.05 (Poisson).",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Market makes Draw 30%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +234 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "NFO ML",
+              "side": "away",
+              "line": null,
+              "odds": 115.0,
+              "model_raw": 0.377,
+              "model_prob": 0.4168,
+              "market_prob": 0.4433,
+              "fair_odds": 140,
+              "edge": -0.0265,
+              "edge_at_price": -0.0483,
+              "ev": -0.1039,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model NFO win 37.7% vs market no-vig 44.3%.",
+                "Expected goals SUN 0.93 - NFO 1.05 (Poisson).",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes NFO 44%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +145 or better.",
+              "proven": true
             }
           }
         }
@@ -167,27 +180,28 @@
               "selection": "SUN +0.5",
               "side": "home",
               "line": 0.5,
-              "odds": -185.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -145.0,
+              "model_raw": 0.623,
+              "model_prob": 0.5781,
+              "market_prob": 0.5482,
+              "fair_odds": -137,
+              "edge": 0.0299,
+              "edge_at_price": -0.0137,
+              "ev": -0.0232,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SUN +0.5 covers 62.3% vs market 54.8%.",
+                "Poisson xG SUN 0.93-1.05 NFO.",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -131 or better.",
+              "proven": true
             }
           }
         },
@@ -199,27 +213,28 @@
               "selection": "NFO -0.5",
               "side": "away",
               "line": -0.5,
-              "odds": 125.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 105.0,
+              "model_raw": 0.377,
+              "model_prob": 0.4219,
+              "market_prob": 0.4518,
+              "fair_odds": 137,
+              "edge": -0.0299,
+              "edge_at_price": -0.0659,
+              "ev": -0.1351,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model NFO -0.5 covers 37.7% vs market 45.2%.",
+                "Poisson xG SUN 0.93-1.05 NFO.",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +142 or better.",
+              "proven": true
             }
           }
         }
@@ -229,38 +244,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "over",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 2.5",
-              "side": "over",
-              "line": 2.5,
-              "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "under",
           "offers": {
             "draftkings": {
@@ -269,26 +252,60 @@
               "side": "under",
               "line": 2.5,
               "odds": -170.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.68,
+              "model_prob": 0.6233,
+              "market_prob": 0.5967,
+              "fair_odds": -165,
+              "edge": 0.0266,
+              "edge_at_price": -0.0063,
+              "ev": -0.01,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 2.5: 68.0% vs market 59.7%.",
+                "Projected total 2.0 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -157 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 2.5",
+              "side": "over",
+              "line": 2.5,
+              "odds": 135.0,
+              "model_raw": 0.32,
+              "model_prob": 0.3767,
+              "market_prob": 0.4033,
+              "fair_odds": 165,
+              "edge": -0.0266,
+              "edge_at_price": -0.0489,
+              "ev": -0.1149,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model over 2.5: 32.0% vs market 40.3%.",
+                "Projected total 2.0 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "NFO L5 WLWDD (MOV -0.4), SUN L5 WDLLW (MOV -0.8)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +171 or better.",
+              "proven": true
             }
           }
         }
