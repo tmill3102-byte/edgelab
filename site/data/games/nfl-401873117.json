@@ -147,11 +147,29 @@
   "model_summary": "Margin DET +13.6 \u00b7 total 53.4",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: DET 85.9% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: DET 86.0% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin DET +13.6, total 53.4; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Tyler Lacy",
+        "status": "Out",
+        "pos": "DT",
+        "key": false
+      },
+      {
+        "name": "Joe Bachie",
+        "status": "Out",
+        "pos": "LB",
+        "key": false
+      },
+      {
+        "name": "Ennis Rakestraw Jr.",
+        "status": "Questionable",
+        "pos": "CB",
+        "key": false
+      },
       {
         "name": "Derrick Moore",
         "status": "Questionable",
@@ -163,39 +181,9 @@
         "status": "Injured Reserve",
         "pos": "RB",
         "key": false
-      },
-      {
-        "name": "Joe Bachie",
-        "status": "Questionable",
-        "pos": "LB",
-        "key": false
-      },
-      {
-        "name": "Jahmyr Gibbs",
-        "status": "Questionable",
-        "pos": "RB",
-        "key": true
-      },
-      {
-        "name": "Tyler Lacy",
-        "status": "Questionable",
-        "pos": "DT",
-        "key": false
       }
     ],
     "away": [
-      {
-        "name": "Cor'Dale Flott",
-        "status": "Questionable",
-        "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "John Franklin-Myers",
-        "status": "Questionable",
-        "pos": "DE",
-        "key": false
-      },
       {
         "name": "Chandler Zavala",
         "status": "Questionable",
@@ -203,13 +191,25 @@
         "key": false
       },
       {
-        "name": "Dan Moore Jr.",
+        "name": "Micah Robinson",
         "status": "Questionable",
-        "pos": "OT",
+        "pos": "CB",
         "key": false
       },
       {
         "name": "Truman Jones",
+        "status": "Out",
+        "pos": "DE",
+        "key": false
+      },
+      {
+        "name": "Dan Moore Jr.",
+        "status": "Out",
+        "pos": "OT",
+        "key": false
+      },
+      {
+        "name": "John Franklin-Myers",
         "status": "Questionable",
         "pos": "DE",
         "key": false
@@ -1671,5 +1671,1237 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Jahmyr Gibbs",
+      "player_id": "4429795",
+      "team": "Detroit Lions",
+      "stat": "anytime_td",
+      "stat_label": "Anytime TD",
+      "line": 0.5,
+      "projection": 1.49,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "9/10",
+        "L20": "15/20",
+        "all": "20/27"
+      },
+      "recent": [
+        1.0,
+        3.0,
+        2.0,
+        2.0,
+        1.0,
+        1.0,
+        0.0,
+        2.0,
+        1.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.968,
+          "fair_over": -3043,
+          "fair_under": 3043,
+          "L10": "9/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.796,
+          "fair_over": -389,
+          "fair_under": 389,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.693,
+          "fair_over": -226,
+          "fair_under": 226,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.461,
+          "fair_over": 117,
+          "fair_under": -117,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.281,
+          "fair_over": 256,
+          "fair_under": -256,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.211,
+          "fair_over": 375,
+          "fair_under": -375,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)",
+        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+      ],
+      "status": "Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jahmyr Gibbs Anytime TD",
+            "side": "over",
+            "line": 0.5,
+            "odds": -650.0,
+            "model_raw": 0.7957,
+            "model_prob": 0.8125,
+            "market_prob": 0.8293,
+            "fair_odds": -433,
+            "edge": -0.0168,
+            "edge_at_price": -0.0542,
+            "ev": -0.0625,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 79.6% before shrink, this book's no-vig 82.9%.",
+              "Projection 1.49 (Poisson).",
+              "Hit rate over L5 5/5, L10 9/10, L20 15/20, all 20/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)",
+              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+            ],
+            "caution": [
+              "injury news: listed Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -392 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "player_id": "4429795",
+      "team": "Detroit Lions",
+      "stat": "rec_yds",
+      "stat_label": "Rec yds",
+      "line": 30.5,
+      "projection": 43.61,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "15/27"
+      },
+      "recent": [
+        91.0,
+        47.0,
+        20.0,
+        99.0,
+        0.0,
+        15.0,
+        27.0,
+        56.0,
+        31.0,
+        65.0
+      ],
+      "ladder": [
+        {
+          "line": 22.5,
+          "p_over": 0.722,
+          "fair_over": -260,
+          "fair_under": 260,
+          "L10": "7/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.708,
+          "fair_over": -243,
+          "fair_under": 243,
+          "L10": "7/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.694,
+          "fair_over": -227,
+          "fair_under": 227,
+          "L10": "7/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.651,
+          "fair_over": -186,
+          "fair_under": 186,
+          "L10": "6/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.636,
+          "fair_over": -174,
+          "fair_under": 174,
+          "L10": "6/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.591,
+          "fair_over": -144,
+          "fair_under": 144,
+          "L10": "5/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.575,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "5/10"
+        },
+        {
+          "line": 36.5,
+          "p_over": 0.559,
+          "fair_over": -127,
+          "fair_under": 127,
+          "L10": "5/10"
+        },
+        {
+          "line": 38.5,
+          "p_over": 0.542,
+          "fair_over": -119,
+          "fair_under": 119,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": "Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jahmyr Gibbs Over 30.5 rec_yds",
+            "side": "over",
+            "line": 30.5,
+            "odds": -109.0,
+            "model_raw": 0.6355,
+            "model_prob": 0.5646,
+            "market_prob": 0.4937,
+            "fair_odds": -130,
+            "edge": 0.0709,
+            "edge_at_price": 0.0431,
+            "ev": 0.0826,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 30.5: 63.5% before shrink, this book's no-vig 49.4%.",
+              "Projection 43.61 (Normal(sd 31.0)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "injury news: listed Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -124 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jahmyr Gibbs Under 30.5 rec_yds",
+            "side": "under",
+            "line": 30.5,
+            "odds": -115.0,
+            "model_raw": 0.3645,
+            "model_prob": 0.4354,
+            "market_prob": 0.5063,
+            "fair_odds": 130,
+            "edge": -0.0709,
+            "edge_at_price": -0.0995,
+            "ev": -0.186,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 30.5: 36.4% before shrink, this book's no-vig 50.6%.",
+              "Projection 43.61 (Normal(sd 31.0)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "injury news: listed Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +134 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "player_id": "4429795",
+      "team": "Detroit Lions",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 90.5,
+      "projection": 103.99,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "9/20",
+        "all": "12/27"
+      },
+      "recent": [
+        34.0,
+        205.0,
+        98.0,
+        153.0,
+        74.0,
+        153.0,
+        116.0,
+        151.0,
+        46.0,
+        99.0
+      ],
+      "ladder": [
+        {
+          "line": 82.5,
+          "p_over": 0.665,
+          "fair_over": -198,
+          "fair_under": 198,
+          "L10": "7/10"
+        },
+        {
+          "line": 84.5,
+          "p_over": 0.655,
+          "fair_over": -190,
+          "fair_under": 190,
+          "L10": "7/10"
+        },
+        {
+          "line": 86.5,
+          "p_over": 0.646,
+          "fair_over": -182,
+          "fair_under": 182,
+          "L10": "7/10"
+        },
+        {
+          "line": 88.5,
+          "p_over": 0.636,
+          "fair_over": -175,
+          "fair_under": 175,
+          "L10": "7/10"
+        },
+        {
+          "line": 90.5,
+          "p_over": 0.626,
+          "fair_over": -168,
+          "fair_under": 168,
+          "L10": "7/10"
+        },
+        {
+          "line": 92.5,
+          "p_over": 0.617,
+          "fair_over": -161,
+          "fair_under": 161,
+          "L10": "7/10"
+        },
+        {
+          "line": 94.5,
+          "p_over": 0.607,
+          "fair_over": -154,
+          "fair_under": 154,
+          "L10": "7/10"
+        },
+        {
+          "line": 96.5,
+          "p_over": 0.596,
+          "fair_over": -148,
+          "fair_under": 148,
+          "L10": "7/10"
+        },
+        {
+          "line": 98.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "6/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": "Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jahmyr Gibbs Over 90.5 rush_yds",
+            "side": "over",
+            "line": 90.5,
+            "odds": -112.0,
+            "model_raw": 0.6264,
+            "model_prob": 0.5632,
+            "market_prob": 0.5,
+            "fair_odds": -129,
+            "edge": 0.0632,
+            "edge_at_price": 0.0349,
+            "ev": 0.0661,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 90.5: 62.6% before shrink, this book's no-vig 50.0%.",
+              "Projection 103.99 (Normal(sd 50.8)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 9/20, all 12/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "injury news: listed Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -123 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jahmyr Gibbs Under 90.5 rush_yds",
+            "side": "under",
+            "line": 90.5,
+            "odds": -112.0,
+            "model_raw": 0.3736,
+            "model_prob": 0.4368,
+            "market_prob": 0.5,
+            "fair_odds": 129,
+            "edge": -0.0632,
+            "edge_at_price": -0.0915,
+            "ev": -0.1732,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 90.5: 37.4% before shrink, this book's no-vig 50.0%.",
+              "Projection 103.99 (Normal(sd 50.8)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 9/20, all 12/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "injury news: listed Questionable: Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.",
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +134 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jared Goff",
+      "player_id": "3046779",
+      "team": "Detroit Lions",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 285.5,
+      "projection": 273.27,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "9/20",
+        "all": "10/27"
+      },
+      "recent": [
+        258.0,
+        313.0,
+        279.0,
+        303.0,
+        170.0,
+        176.0,
+        303.0,
+        271.0,
+        412.0,
+        269.0
+      ],
+      "ladder": [
+        {
+          "line": 277.5,
+          "p_over": 0.483,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "5/10"
+        },
+        {
+          "line": 279.5,
+          "p_over": 0.446,
+          "fair_over": 124,
+          "fair_under": -124,
+          "L10": "4/10"
+        },
+        {
+          "line": 281.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "4/10"
+        },
+        {
+          "line": 283.5,
+          "p_over": 0.431,
+          "fair_over": 132,
+          "fair_under": -132,
+          "L10": "4/10"
+        },
+        {
+          "line": 285.5,
+          "p_over": 0.423,
+          "fair_over": 137,
+          "fair_under": -137,
+          "L10": "4/10"
+        },
+        {
+          "line": 287.5,
+          "p_over": 0.415,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 289.5,
+          "p_over": 0.407,
+          "fair_over": 146,
+          "fair_under": -146,
+          "L10": "4/10"
+        },
+        {
+          "line": 291.5,
+          "p_over": 0.4,
+          "fair_over": 150,
+          "fair_under": -150,
+          "L10": "4/10"
+        },
+        {
+          "line": 293.5,
+          "p_over": 0.392,
+          "fair_over": 155,
+          "fair_under": -155,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jared Goff Over 285.5 pass_yds",
+            "side": "over",
+            "line": 285.5,
+            "odds": -111.0,
+            "model_raw": 0.4227,
+            "model_prob": 0.4603,
+            "market_prob": 0.4979,
+            "fair_odds": 117,
+            "edge": -0.0376,
+            "edge_at_price": -0.0658,
+            "ev": -0.125,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 285.5: 42.3% before shrink, this book's no-vig 49.8%.",
+              "Projection 273.27 (Normal(sd 65.5)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 9/20, all 10/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +122 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jared Goff Under 285.5 pass_yds",
+            "side": "under",
+            "line": 285.5,
+            "odds": -113.0,
+            "model_raw": 0.5773,
+            "model_prob": 0.5397,
+            "market_prob": 0.5021,
+            "fair_odds": -117,
+            "edge": 0.0376,
+            "edge_at_price": 0.0092,
+            "ev": 0.0173,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 285.5: 57.7% before shrink, this book's no-vig 50.2%.",
+              "Projection 273.27 (Normal(sd 65.5)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 9/20, all 10/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -112 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jared Goff",
+      "player_id": "3046779",
+      "team": "Detroit Lions",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 2.5,
+      "projection": 4.17,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "6/10",
+        "L20": "8/20",
+        "all": "11/27"
+      },
+      "recent": [
+        10.0,
+        10.0,
+        12.0,
+        3.0,
+        5.0,
+        0.0,
+        -1.0,
+        1.0,
+        0.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.873,
+          "fair_over": -689,
+          "fair_under": 689,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.862,
+          "fair_over": -624,
+          "fair_under": 624,
+          "L10": "6/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.802,
+          "fair_over": -405,
+          "fair_under": 405,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.794,
+          "fair_over": -386,
+          "fair_under": 386,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.715,
+          "fair_over": -250,
+          "fair_under": 250,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.669,
+          "fair_over": -202,
+          "fair_under": 202,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.564,
+          "fair_over": -129,
+          "fair_under": 129,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.501,
+          "fair_over": -100,
+          "fair_under": 100,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.437,
+          "fair_over": 129,
+          "fair_under": -129,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jared Goff Over 2.5 rush_yds",
+            "side": "over",
+            "line": 2.5,
+            "odds": -114.0,
+            "model_raw": 0.7147,
+            "model_prob": 0.6089,
+            "market_prob": 0.5031,
+            "fair_odds": -156,
+            "edge": 0.1058,
+            "edge_at_price": 0.0762,
+            "ev": 0.1431,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 2.5: 71.5% before shrink, this book's no-vig 50.3%.",
+              "Projection 4.17 (Poisson).",
+              "Hit rate over L5 5/5, L10 6/10, L20 8/20, all 11/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -148 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jared Goff Under 2.5 rush_yds",
+            "side": "under",
+            "line": 2.5,
+            "odds": -111.0,
+            "model_raw": 0.2853,
+            "model_prob": 0.3911,
+            "market_prob": 0.4969,
+            "fair_odds": 156,
+            "edge": -0.1058,
+            "edge_at_price": -0.135,
+            "ev": -0.2566,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 2.5: 28.5% before shrink, this book's no-vig 49.7%.",
+              "Projection 4.17 (Poisson).",
+              "Hit rate over L5 5/5, L10 6/10, L20 8/20, all 11/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +161 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Tony Pollard",
+      "player_id": "3916148",
+      "team": "Tennessee Titans",
+      "stat": "anytime_td",
+      "stat_label": "Anytime TD",
+      "line": 0.5,
+      "projection": 0.6,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "8/27"
+      },
+      "recent": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.942,
+          "fair_over": -1614,
+          "fair_under": 1614,
+          "L10": "4/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "4/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.222,
+          "fair_over": 350,
+          "fair_under": -350,
+          "L10": "2/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.166,
+          "fair_over": 501,
+          "fair_under": -501,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.08,
+          "fair_over": 1148,
+          "fair_under": -1148,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.073,
+          "fair_over": 1266,
+          "fair_under": -1266,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)",
+        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Tony Pollard Anytime TD",
+            "side": "over",
+            "line": 0.5,
+            "odds": -125.0,
+            "model_raw": 0.4383,
+            "model_prob": 0.4849,
+            "market_prob": 0.5316,
+            "fair_odds": 106,
+            "edge": -0.0466,
+            "edge_at_price": -0.0706,
+            "ev": -0.1271,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 43.8% before shrink, this book's no-vig 53.2%.",
+              "Projection 0.6 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 6/20, all 8/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)",
+              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +110 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Tony Pollard",
+      "player_id": "3916148",
+      "team": "Tennessee Titans",
+      "stat": "rec_yds",
+      "stat_label": "Rec yds",
+      "line": 17.5,
+      "projection": 14.22,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "5/20",
+        "all": "6/27"
+      },
+      "recent": [
+        2.0,
+        17.0,
+        0.0,
+        66.0,
+        20.0,
+        26.0,
+        0.0,
+        0.0,
+        2.0,
+        22.0
+      ],
+      "ladder": [
+        {
+          "line": 15.5,
+          "p_over": 0.483,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "5/10"
+        },
+        {
+          "line": 16.0,
+          "p_over": 0.476,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "5/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.47,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "5/10"
+        },
+        {
+          "line": 17.0,
+          "p_over": 0.447,
+          "fair_over": 124,
+          "fair_under": -124,
+          "L10": "4/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.427,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "4/10"
+        },
+        {
+          "line": 18.0,
+          "p_over": 0.42,
+          "fair_over": 138,
+          "fair_under": -138,
+          "L10": "4/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.414,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 19.0,
+          "p_over": 0.407,
+          "fair_over": 146,
+          "fair_under": -146,
+          "L10": "4/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.402,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Tony Pollard Over 17.5 rec_yds",
+            "side": "over",
+            "line": 17.5,
+            "odds": -110.0,
+            "model_raw": 0.4274,
+            "model_prob": 0.4616,
+            "market_prob": 0.4958,
+            "fair_odds": 117,
+            "edge": -0.0342,
+            "edge_at_price": -0.0622,
+            "ev": -0.1188,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 17.5: 42.7% before shrink, this book's no-vig 49.6%.",
+              "Projection 14.22 (Normal(sd 19.5)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 5/20, all 6/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +121 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Tony Pollard Under 17.5 rec_yds",
+            "side": "under",
+            "line": 17.5,
+            "odds": -114.0,
+            "model_raw": 0.5726,
+            "model_prob": 0.5384,
+            "market_prob": 0.5042,
+            "fair_odds": -117,
+            "edge": 0.0342,
+            "edge_at_price": 0.0057,
+            "ev": 0.0107,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 17.5: 57.3% before shrink, this book's no-vig 50.4%.",
+              "Projection 14.22 (Normal(sd 19.5)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 5/20, all 6/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -112 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Tony Pollard",
+      "player_id": "3916148",
+      "team": "Tennessee Titans",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 67.5,
+      "projection": 76.52,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "11/20",
+        "all": "11/27"
+      },
+      "recent": [
+        105.0,
+        75.0,
+        110.0,
+        33.0,
+        117.0,
+        129.0,
+        76.0,
+        52.0,
+        48.0,
+        74.0
+      ],
+      "ladder": [
+        {
+          "line": 59.5,
+          "p_over": 0.696,
+          "fair_over": -228,
+          "fair_under": 228,
+          "L10": "7/10"
+        },
+        {
+          "line": 61.5,
+          "p_over": 0.681,
+          "fair_over": -213,
+          "fair_under": 213,
+          "L10": "7/10"
+        },
+        {
+          "line": 63.5,
+          "p_over": 0.665,
+          "fair_over": -199,
+          "fair_under": 199,
+          "L10": "7/10"
+        },
+        {
+          "line": 65.5,
+          "p_over": 0.65,
+          "fair_over": -186,
+          "fair_under": 186,
+          "L10": "7/10"
+        },
+        {
+          "line": 67.5,
+          "p_over": 0.634,
+          "fair_over": -173,
+          "fair_under": 173,
+          "L10": "7/10"
+        },
+        {
+          "line": 69.5,
+          "p_over": 0.617,
+          "fair_over": -161,
+          "fair_under": 161,
+          "L10": "7/10"
+        },
+        {
+          "line": 71.5,
+          "p_over": 0.601,
+          "fair_over": -150,
+          "fair_under": 150,
+          "L10": "7/10"
+        },
+        {
+          "line": 73.5,
+          "p_over": 0.584,
+          "fair_over": -140,
+          "fair_under": 140,
+          "L10": "7/10"
+        },
+        {
+          "line": 75.5,
+          "p_over": 0.509,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Tony Pollard Over 67.5 rush_yds",
+            "side": "over",
+            "line": 67.5,
+            "odds": -111.0,
+            "model_raw": 0.6337,
+            "model_prob": 0.5658,
+            "market_prob": 0.4979,
+            "fair_odds": -130,
+            "edge": 0.0679,
+            "edge_at_price": 0.0397,
+            "ev": 0.0755,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 67.5: 63.4% before shrink, this book's no-vig 49.8%.",
+              "Projection 76.52 (Normal(sd 30.6)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 11/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Tony Pollard Under 67.5 rush_yds",
+            "side": "under",
+            "line": 67.5,
+            "odds": -113.0,
+            "model_raw": 0.3663,
+            "model_prob": 0.4342,
+            "market_prob": 0.5021,
+            "fair_odds": 130,
+            "edge": -0.0679,
+            "edge_at_price": -0.0963,
+            "ev": -0.1815,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 67.5: 36.6% before shrink, this book's no-vig 50.2%.",
+              "Projection 76.52 (Normal(sd 30.6)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 11/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +135 or better.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }

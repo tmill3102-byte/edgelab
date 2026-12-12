@@ -147,22 +147,22 @@
   "model_summary": "Margin LV +5.4 \u00b7 total 44.6",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: LV 37.6% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: LV 38.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin LV +5.4, total 44.6; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
       {
         "name": "JJ Pegues",
-        "status": "Questionable",
+        "status": "Out",
         "pos": "DT",
         "key": false
       },
       {
-        "name": "Maxx Crosby",
-        "status": "Questionable",
-        "pos": "DE",
-        "key": true
+        "name": "Darrell Luter Jr.",
+        "status": "Out",
+        "pos": "CB",
+        "key": false
       },
       {
         "name": "Brock Bowers",
@@ -171,28 +171,34 @@
         "key": true
       },
       {
-        "name": "Darrell Luter Jr.",
-        "status": "Questionable",
-        "pos": "CB",
-        "key": false
-      },
-      {
         "name": "Jackson Powers-Johnson",
         "status": "Injured Reserve",
         "pos": "G",
+        "key": false
+      },
+      {
+        "name": "Tim Keenan III",
+        "status": "Injured Reserve",
+        "pos": "DT",
         "key": false
       }
     ],
     "away": [
       {
-        "name": "Derius Davis",
+        "name": "Theo Wease Jr.",
         "status": "Questionable",
         "pos": "WR",
         "key": false
       },
       {
+        "name": "Daiyan Henley",
+        "status": "Out",
+        "pos": "LB",
+        "key": false
+      },
+      {
         "name": "Kimani Vidal",
-        "status": "Doubtful",
+        "status": "Out",
         "pos": "RB",
         "key": false
       },
@@ -203,15 +209,9 @@
         "key": false
       },
       {
-        "name": "David Njoku",
+        "name": "Travis Burke",
         "status": "Questionable",
-        "pos": "TE",
-        "key": false
-      },
-      {
-        "name": "Teair Tart",
-        "status": "Questionable",
-        "pos": "DT",
+        "pos": "OT",
         "key": false
       }
     ]
@@ -1671,5 +1671,1556 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Ashton Jeanty",
+      "player_id": "4890973",
+      "team": "Las Vegas Raiders",
+      "stat": "anytime_td",
+      "stat_label": "Anytime TD",
+      "line": 0.5,
+      "projection": 0.39,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "6/20",
+        "all": "10/27"
+      },
+      "recent": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.93,
+          "fair_over": -1329,
+          "fair_under": 1329,
+          "L10": "3/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.325,
+          "fair_over": 207,
+          "fair_under": -207,
+          "L10": "3/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.09,
+          "fair_over": 1008,
+          "fair_under": -1008,
+          "L10": "0/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.067,
+          "fair_over": 1392,
+          "fair_under": -1392,
+          "L10": "0/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.034,
+          "fair_over": 2829,
+          "fair_under": -2829,
+          "L10": "0/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.034,
+          "fair_over": 2851,
+          "fair_under": -2851,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)",
+        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ashton Jeanty Anytime TD",
+            "side": "over",
+            "line": 0.5,
+            "odds": -115.0,
+            "model_raw": 0.3254,
+            "model_prob": 0.4187,
+            "market_prob": 0.5119,
+            "fair_odds": 139,
+            "edge": -0.0932,
+            "edge_at_price": -0.1162,
+            "ev": -0.2173,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 32.5% before shrink, this book's no-vig 51.2%.",
+              "Projection 0.39 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 6/20, all 10/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)",
+              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (33% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +144 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Ashton Jeanty",
+      "player_id": "4890973",
+      "team": "Las Vegas Raiders",
+      "stat": "rec_yds",
+      "stat_label": "Rec yds",
+      "line": 26.5,
+      "projection": 44.35,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "9/10",
+        "L20": "14/20",
+        "all": "16/27"
+      },
+      "recent": [
+        66.0,
+        90.0,
+        46.0,
+        -5.0,
+        64.0,
+        61.0,
+        36.0,
+        50.0,
+        68.0,
+        37.0
+      ],
+      "ladder": [
+        {
+          "line": 18.5,
+          "p_over": 0.849,
+          "fair_over": -560,
+          "fair_under": 560,
+          "L10": "9/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.836,
+          "fair_over": -509,
+          "fair_under": 509,
+          "L10": "9/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.822,
+          "fair_over": -462,
+          "fair_under": 462,
+          "L10": "9/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.807,
+          "fair_over": -419,
+          "fair_under": 419,
+          "L10": "9/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.792,
+          "fair_over": -380,
+          "fair_under": 380,
+          "L10": "9/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.775,
+          "fair_over": -344,
+          "fair_under": 344,
+          "L10": "9/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.757,
+          "fair_over": -312,
+          "fair_under": 312,
+          "L10": "9/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.738,
+          "fair_over": -282,
+          "fair_under": 282,
+          "L10": "9/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.719,
+          "fair_over": -256,
+          "fair_under": 256,
+          "L10": "9/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ashton Jeanty Over 26.5 rec_yds",
+            "side": "over",
+            "line": 26.5,
+            "odds": -114.0,
+            "model_raw": 0.7916,
+            "model_prob": 0.6479,
+            "market_prob": 0.5042,
+            "fair_odds": -184,
+            "edge": 0.1437,
+            "edge_at_price": 0.1152,
+            "ev": 0.2162,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 26.5: 79.2% before shrink, this book's no-vig 50.4%.",
+              "Projection 44.35 (Normal(sd 24.3)).",
+              "Hit rate over L5 4/5, L10 9/10, L20 14/20, all 16/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (79% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (79% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -174 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ashton Jeanty Under 26.5 rec_yds",
+            "side": "under",
+            "line": 26.5,
+            "odds": -110.0,
+            "model_raw": 0.2084,
+            "model_prob": 0.3521,
+            "market_prob": 0.4958,
+            "fair_odds": 184,
+            "edge": -0.1437,
+            "edge_at_price": -0.1717,
+            "ev": -0.3278,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 26.5: 20.8% before shrink, this book's no-vig 49.6%.",
+              "Projection 44.35 (Normal(sd 24.3)).",
+              "Hit rate over L5 4/5, L10 9/10, L20 14/20, all 16/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "model far from market (21% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (21% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +190 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Ashton Jeanty",
+      "player_id": "4890973",
+      "team": "Las Vegas Raiders",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 44.5,
+      "projection": 41.73,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "9/20",
+        "all": "14/27"
+      },
+      "recent": [
+        42.0,
+        79.0,
+        18.0,
+        25.0,
+        9.0,
+        15.0,
+        22.0,
+        27.0,
+        58.0,
+        56.0
+      ],
+      "ladder": [
+        {
+          "line": 36.5,
+          "p_over": 0.533,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "4/10"
+        },
+        {
+          "line": 38.5,
+          "p_over": 0.509,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "4/10"
+        },
+        {
+          "line": 40.5,
+          "p_over": 0.486,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "4/10"
+        },
+        {
+          "line": 42.5,
+          "p_over": 0.432,
+          "fair_over": 131,
+          "fair_under": -131,
+          "L10": "3/10"
+        },
+        {
+          "line": 44.5,
+          "p_over": 0.408,
+          "fair_over": 145,
+          "fair_under": -145,
+          "L10": "3/10"
+        },
+        {
+          "line": 46.5,
+          "p_over": 0.385,
+          "fair_over": 160,
+          "fair_under": -160,
+          "L10": "3/10"
+        },
+        {
+          "line": 48.5,
+          "p_over": 0.362,
+          "fair_over": 177,
+          "fair_under": -177,
+          "L10": "3/10"
+        },
+        {
+          "line": 50.5,
+          "p_over": 0.339,
+          "fair_over": 195,
+          "fair_under": -195,
+          "L10": "3/10"
+        },
+        {
+          "line": 52.5,
+          "p_over": 0.317,
+          "fair_over": 215,
+          "fair_under": -215,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ashton Jeanty Over 44.5 rush_yds",
+            "side": "over",
+            "line": 44.5,
+            "odds": -110.0,
+            "model_raw": 0.4084,
+            "model_prob": 0.4521,
+            "market_prob": 0.4958,
+            "fair_odds": 121,
+            "edge": -0.0437,
+            "edge_at_price": -0.0717,
+            "ev": -0.1369,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 44.5: 40.8% before shrink, this book's no-vig 49.6%.",
+              "Projection 41.73 (Normal(sd 21.6)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 14/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +126 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ashton Jeanty Under 44.5 rush_yds",
+            "side": "under",
+            "line": 44.5,
+            "odds": -114.0,
+            "model_raw": 0.5916,
+            "model_prob": 0.5479,
+            "market_prob": 0.5042,
+            "fair_odds": -121,
+            "edge": 0.0437,
+            "edge_at_price": 0.0152,
+            "ev": 0.0285,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 44.5: 59.2% before shrink, this book's no-vig 50.4%.",
+              "Projection 41.73 (Normal(sd 21.6)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 14/27."
+            ],
+            "flags": [
+              "current season only 12 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 15 from prior season (role/team may differ)",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -116 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Fernando Mendoza",
+      "player_id": "4837248",
+      "team": "Las Vegas Raiders",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 203.5,
+      "projection": 105.33,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/6",
+        "L20": "1/6",
+        "all": "1/6"
+      },
+      "recent": [
+        174.0,
+        267.0,
+        143.0,
+        48.0,
+        0.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 195.5,
+          "p_over": 0.204,
+          "fair_over": 391,
+          "fair_under": -391,
+          "L10": "1/6"
+        },
+        {
+          "line": 197.5,
+          "p_over": 0.2,
+          "fair_over": 399,
+          "fair_under": -399,
+          "L10": "1/6"
+        },
+        {
+          "line": 199.5,
+          "p_over": 0.197,
+          "fair_over": 407,
+          "fair_under": -407,
+          "L10": "1/6"
+        },
+        {
+          "line": 201.5,
+          "p_over": 0.194,
+          "fair_over": 416,
+          "fair_under": -416,
+          "L10": "1/6"
+        },
+        {
+          "line": 203.5,
+          "p_over": 0.191,
+          "fair_over": 425,
+          "fair_under": -425,
+          "L10": "1/6"
+        },
+        {
+          "line": 205.5,
+          "p_over": 0.187,
+          "fair_over": 434,
+          "fair_under": -434,
+          "L10": "1/6"
+        },
+        {
+          "line": 207.5,
+          "p_over": 0.184,
+          "fair_over": 443,
+          "fair_under": -443,
+          "L10": "1/6"
+        },
+        {
+          "line": 209.5,
+          "p_over": 0.181,
+          "fair_over": 452,
+          "fair_under": -452,
+          "L10": "1/6"
+        },
+        {
+          "line": 211.5,
+          "p_over": 0.178,
+          "fair_over": 461,
+          "fair_under": -461,
+          "L10": "1/6"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "thin sample (6 games)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Fernando Mendoza Over 203.5 pass_yds",
+            "side": "over",
+            "line": 203.5,
+            "odds": -111.0,
+            "model_raw": 0.1905,
+            "model_prob": 0.3442,
+            "market_prob": 0.4979,
+            "fair_odds": 191,
+            "edge": -0.1537,
+            "edge_at_price": -0.1819,
+            "ev": -0.3457,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 203.5: 19.1% before shrink, this book's no-vig 49.8%.",
+              "Projection 105.33 (Normal(sd 98.1)).",
+              "Hit rate over L5 1/5, L10 1/6, L20 1/6, all 1/6."
+            ],
+            "flags": [
+              "thin sample (6 games)"
+            ],
+            "caution": [
+              "thin data: thin sample (6 games)",
+              "model far from market (19% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (19% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +196 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Fernando Mendoza Under 203.5 pass_yds",
+            "side": "under",
+            "line": 203.5,
+            "odds": -113.0,
+            "model_raw": 0.8095,
+            "model_prob": 0.6558,
+            "market_prob": 0.5021,
+            "fair_odds": -191,
+            "edge": 0.1537,
+            "edge_at_price": 0.1253,
+            "ev": 0.2362,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 203.5: 81.0% before shrink, this book's no-vig 50.2%.",
+              "Projection 105.33 (Normal(sd 98.1)).",
+              "Hit rate over L5 1/5, L10 1/6, L20 1/6, all 1/6."
+            ],
+            "flags": [
+              "thin sample (6 games)"
+            ],
+            "caution": [
+              "thin data: thin sample (6 games)",
+              "model far from market (81% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (81% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -180 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Fernando Mendoza",
+      "player_id": "4837248",
+      "team": "Las Vegas Raiders",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 17.5,
+      "projection": 9.5,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "2/6",
+        "L20": "2/6",
+        "all": "2/6"
+      },
+      "recent": [
+        10.0,
+        22.0,
+        22.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 15.5,
+          "p_over": 0.302,
+          "fair_over": 231,
+          "fair_under": -231,
+          "L10": "2/6"
+        },
+        {
+          "line": 16.0,
+          "p_over": 0.285,
+          "fair_over": 250,
+          "fair_under": -250,
+          "L10": "2/6"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.28,
+          "fair_over": 257,
+          "fair_under": -257,
+          "L10": "2/6"
+        },
+        {
+          "line": 17.0,
+          "p_over": 0.264,
+          "fair_over": 278,
+          "fair_under": -278,
+          "L10": "2/6"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.26,
+          "fair_over": 284,
+          "fair_under": -284,
+          "L10": "2/6"
+        },
+        {
+          "line": 18.0,
+          "p_over": 0.245,
+          "fair_over": 308,
+          "fair_under": -308,
+          "L10": "2/6"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.242,
+          "fair_over": 313,
+          "fair_under": -313,
+          "L10": "2/6"
+        },
+        {
+          "line": 19.0,
+          "p_over": 0.228,
+          "fair_over": 339,
+          "fair_under": -339,
+          "L10": "2/6"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.225,
+          "fair_over": 344,
+          "fair_under": -344,
+          "L10": "2/6"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "thin sample (6 games)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Fernando Mendoza Over 17.5 rush_yds",
+            "side": "over",
+            "line": 17.5,
+            "odds": -113.0,
+            "model_raw": 0.2603,
+            "model_prob": 0.3812,
+            "market_prob": 0.5021,
+            "fair_odds": 162,
+            "edge": -0.1209,
+            "edge_at_price": -0.1493,
+            "ev": -0.2814,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 17.5: 26.0% before shrink, this book's no-vig 50.2%.",
+              "Projection 9.5 (Normal(sd 9.4)).",
+              "Hit rate over L5 2/5, L10 2/6, L20 2/6, all 2/6."
+            ],
+            "flags": [
+              "thin sample (6 games)"
+            ],
+            "caution": [
+              "thin data: thin sample (6 games)",
+              "model far from market (26% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (26% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +168 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Fernando Mendoza Under 17.5 rush_yds",
+            "side": "under",
+            "line": 17.5,
+            "odds": -111.0,
+            "model_raw": 0.7397,
+            "model_prob": 0.6188,
+            "market_prob": 0.4979,
+            "fair_odds": -162,
+            "edge": 0.1209,
+            "edge_at_price": 0.0927,
+            "ev": 0.1763,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 17.5: 74.0% before shrink, this book's no-vig 49.8%.",
+              "Projection 9.5 (Normal(sd 9.4)).",
+              "Hit rate over L5 2/5, L10 2/6, L20 2/6, all 2/6."
+            ],
+            "flags": [
+              "thin sample (6 games)"
+            ],
+            "caution": [
+              "thin data: thin sample (6 games)",
+              "model far from market (74% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (74% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -154 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Justin Herbert",
+      "player_id": "4038941",
+      "team": "Los Angeles Chargers",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 204.5,
+      "projection": 192.41,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "2/10",
+        "L20": "8/20",
+        "all": "12/26"
+      },
+      "recent": [
+        189.0,
+        131.0,
+        129.0,
+        193.0,
+        257.0,
+        204.0,
+        121.0,
+        189.0,
+        226.0,
+        192.0
+      ],
+      "ladder": [
+        {
+          "line": 196.5,
+          "p_over": 0.416,
+          "fair_over": 140,
+          "fair_under": -140,
+          "L10": "3/10"
+        },
+        {
+          "line": 198.5,
+          "p_over": 0.404,
+          "fair_over": 147,
+          "fair_under": -147,
+          "L10": "3/10"
+        },
+        {
+          "line": 200.5,
+          "p_over": 0.392,
+          "fair_over": 155,
+          "fair_under": -155,
+          "L10": "3/10"
+        },
+        {
+          "line": 202.5,
+          "p_over": 0.38,
+          "fair_over": 163,
+          "fair_under": -163,
+          "L10": "3/10"
+        },
+        {
+          "line": 204.5,
+          "p_over": 0.339,
+          "fair_over": 195,
+          "fair_under": -195,
+          "L10": "2/10"
+        },
+        {
+          "line": 206.5,
+          "p_over": 0.327,
+          "fair_over": 206,
+          "fair_under": -206,
+          "L10": "2/10"
+        },
+        {
+          "line": 208.5,
+          "p_over": 0.315,
+          "fair_over": 217,
+          "fair_under": -217,
+          "L10": "2/10"
+        },
+        {
+          "line": 210.5,
+          "p_over": 0.304,
+          "fair_over": 229,
+          "fair_under": -229,
+          "L10": "2/10"
+        },
+        {
+          "line": 212.5,
+          "p_over": 0.293,
+          "fair_over": 242,
+          "fair_under": -242,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Justin Herbert Over 204.5 pass_yds",
+            "side": "over",
+            "line": 204.5,
+            "odds": -111.0,
+            "model_raw": 0.3386,
+            "model_prob": 0.4182,
+            "market_prob": 0.4979,
+            "fair_odds": 139,
+            "edge": -0.0796,
+            "edge_at_price": -0.1078,
+            "ev": -0.205,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 204.5: 33.9% before shrink, this book's no-vig 49.8%.",
+              "Projection 192.41 (Normal(sd 41.8)).",
+              "Hit rate over L5 1/5, L10 2/10, L20 8/20, all 12/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)",
+              "model far from market (34% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (34% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +144 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Justin Herbert Under 204.5 pass_yds",
+            "side": "under",
+            "line": 204.5,
+            "odds": -113.0,
+            "model_raw": 0.6614,
+            "model_prob": 0.5818,
+            "market_prob": 0.5021,
+            "fair_odds": -139,
+            "edge": 0.0796,
+            "edge_at_price": 0.0512,
+            "ev": 0.0966,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 204.5: 66.1% before shrink, this book's no-vig 50.2%.",
+              "Projection 192.41 (Normal(sd 41.8)).",
+              "Hit rate over L5 1/5, L10 2/10, L20 8/20, all 12/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)",
+              "model far from market (66% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (66% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -133 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Justin Herbert",
+      "player_id": "4038941",
+      "team": "Los Angeles Chargers",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 24.5,
+      "projection": 27.46,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "11/20",
+        "all": "14/26"
+      },
+      "recent": [
+        14.0,
+        32.0,
+        51.0,
+        7.0,
+        15.0,
+        26.0,
+        54.0,
+        40.0,
+        17.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 20.5,
+          "p_over": 0.603,
+          "fair_over": -152,
+          "fair_under": 152,
+          "L10": "5/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.589,
+          "fair_over": -143,
+          "fair_under": 143,
+          "L10": "5/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.574,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "5/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.56,
+          "fair_over": -127,
+          "fair_under": 127,
+          "L10": "5/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.545,
+          "fair_over": -120,
+          "fair_under": 120,
+          "L10": "5/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.53,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "5/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.485,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "4/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.47,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "4/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.455,
+          "fair_over": 120,
+          "fair_under": -120,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Justin Herbert Over 24.5 rush_yds",
+            "side": "over",
+            "line": 24.5,
+            "odds": -116.0,
+            "model_raw": 0.5447,
+            "model_prob": 0.5266,
+            "market_prob": 0.5084,
+            "fair_odds": -111,
+            "edge": 0.0181,
+            "edge_at_price": -0.0105,
+            "ev": -0.0195,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 24.5: 54.5% before shrink, this book's no-vig 50.8%.",
+              "Projection 27.46 (Normal(sd 17.1)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 11/20, all 14/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -107 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Justin Herbert Under 24.5 rush_yds",
+            "side": "under",
+            "line": 24.5,
+            "odds": -108.0,
+            "model_raw": 0.4553,
+            "model_prob": 0.4734,
+            "market_prob": 0.4916,
+            "fair_odds": 111,
+            "edge": -0.0181,
+            "edge_at_price": -0.0458,
+            "ev": -0.0882,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 24.5: 45.5% before shrink, this book's no-vig 49.2%.",
+              "Projection 27.46 (Normal(sd 17.1)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 11/20, all 14/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +115 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Keaton Mitchell",
+      "player_id": "4596334",
+      "team": "Los Angeles Chargers",
+      "stat": "anytime_td",
+      "stat_label": "Anytime TD",
+      "line": 0.5,
+      "projection": 0.09,
+      "hit_rates": {
+        "L5": "0/5",
+        "L10": "1/10",
+        "L20": "2/20",
+        "all": "2/24"
+      },
+      "recent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.883,
+          "fair_over": -757,
+          "fair_under": 757,
+          "L10": "1/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.116,
+          "fair_over": 760,
+          "fair_under": -760,
+          "L10": "1/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.035,
+          "fair_over": 2780,
+          "fair_under": -2780,
+          "L10": "0/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.032,
+          "fair_over": 3042,
+          "fair_under": -3042,
+          "L10": "0/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.029,
+          "fair_over": 3319,
+          "fair_under": -3319,
+          "L10": "0/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.029,
+          "fair_over": 3319,
+          "fair_under": -3319,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 13 from prior season (role/team may differ)",
+        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Keaton Mitchell Anytime TD",
+            "side": "over",
+            "line": 0.5,
+            "odds": 550.0,
+            "model_raw": 0.1163,
+            "model_prob": 0.1318,
+            "market_prob": 0.1472,
+            "fair_odds": 659,
+            "edge": -0.0154,
+            "edge_at_price": -0.0221,
+            "ev": -0.1436,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 11.6% before shrink, this book's no-vig 14.7%.",
+              "Projection 0.09 (Poisson).",
+              "Hit rate over L5 0/5, L10 1/10, L20 2/20, all 2/24."
+            ],
+            "flags": [
+              "current season only 11 games; added 13 from prior season (role/team may differ)",
+              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +674 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Keaton Mitchell",
+      "player_id": "4596334",
+      "team": "Los Angeles Chargers",
+      "stat": "rec_yds",
+      "stat_label": "Rec yds",
+      "line": 11.5,
+      "projection": 9.79,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "7/20",
+        "all": "7/24"
+      },
+      "recent": [
+        5.0,
+        6.0,
+        0.0,
+        34.0,
+        17.0,
+        0.0,
+        18.0,
+        24.0,
+        -5.0,
+        15.0
+      ],
+      "ladder": [
+        {
+          "line": 9.5,
+          "p_over": 0.506,
+          "fair_over": -103,
+          "fair_under": 103,
+          "L10": "5/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.495,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "5/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.484,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "5/10"
+        },
+        {
+          "line": 11.0,
+          "p_over": 0.472,
+          "fair_over": 112,
+          "fair_under": -112,
+          "L10": "5/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.462,
+          "fair_over": 116,
+          "fair_under": -116,
+          "L10": "5/10"
+        },
+        {
+          "line": 12.0,
+          "p_over": 0.449,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "5/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.44,
+          "fair_over": 127,
+          "fair_under": -127,
+          "L10": "5/10"
+        },
+        {
+          "line": 13.0,
+          "p_over": 0.427,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "5/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.419,
+          "fair_over": 139,
+          "fair_under": -139,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 13 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Keaton Mitchell Over 11.5 rec_yds",
+            "side": "over",
+            "line": 11.5,
+            "odds": -117.0,
+            "model_raw": 0.4621,
+            "model_prob": 0.4863,
+            "market_prob": 0.5105,
+            "fair_odds": 106,
+            "edge": -0.0242,
+            "edge_at_price": -0.0529,
+            "ev": -0.098,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 11.5: 46.2% before shrink, this book's no-vig 51.1%.",
+              "Projection 9.79 (Normal(sd 11.6)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 7/20, all 7/24."
+            ],
+            "flags": [
+              "current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +110 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Keaton Mitchell Under 11.5 rec_yds",
+            "side": "under",
+            "line": 11.5,
+            "odds": -107.0,
+            "model_raw": 0.5379,
+            "model_prob": 0.5137,
+            "market_prob": 0.4895,
+            "fair_odds": -106,
+            "edge": 0.0242,
+            "edge_at_price": -0.0032,
+            "ev": -0.0062,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 11.5: 53.8% before shrink, this book's no-vig 48.9%.",
+              "Projection 9.79 (Normal(sd 11.6)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 7/20, all 7/24."
+            ],
+            "flags": [
+              "current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -101 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Keaton Mitchell",
+      "player_id": "4596334",
+      "team": "Los Angeles Chargers",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 11.5,
+      "projection": 19.33,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "4/10",
+        "L20": "11/20",
+        "all": "12/24"
+      },
+      "recent": [
+        3.0,
+        0.0,
+        4.0,
+        33.0,
+        6.0,
+        4.0,
+        11.0,
+        39.0,
+        52.0,
+        24.0
+      ],
+      "ladder": [
+        {
+          "line": 7.5,
+          "p_over": 0.664,
+          "fair_over": -198,
+          "fair_under": 198,
+          "L10": "5/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.652,
+          "fair_over": -188,
+          "fair_under": 188,
+          "L10": "5/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.64,
+          "fair_over": -178,
+          "fair_under": 178,
+          "L10": "5/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.627,
+          "fair_over": -168,
+          "fair_under": 168,
+          "L10": "5/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.584,
+          "fair_over": -141,
+          "fair_under": 141,
+          "L10": "4/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.571,
+          "fair_over": -133,
+          "fair_under": 133,
+          "L10": "4/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "4/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.542,
+          "fair_over": -118,
+          "fair_under": 118,
+          "L10": "4/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.528,
+          "fair_over": -112,
+          "fair_under": 112,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 13 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Keaton Mitchell Over 11.5 rush_yds",
+            "side": "over",
+            "line": 11.5,
+            "odds": -111.0,
+            "model_raw": 0.5843,
+            "model_prob": 0.5411,
+            "market_prob": 0.4979,
+            "fair_odds": -118,
+            "edge": 0.0432,
+            "edge_at_price": 0.015,
+            "ev": 0.0286,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 11.5: 58.4% before shrink, this book's no-vig 49.8%.",
+              "Projection 19.33 (Normal(sd 17.3)).",
+              "Hit rate over L5 1/5, L10 4/10, L20 11/20, all 12/24."
+            ],
+            "flags": [
+              "current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 13 from prior season (role/team may differ)",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -113 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Keaton Mitchell Under 11.5 rush_yds",
+            "side": "under",
+            "line": 11.5,
+            "odds": -113.0,
+            "model_raw": 0.4157,
+            "model_prob": 0.4589,
+            "market_prob": 0.5021,
+            "fair_odds": 118,
+            "edge": -0.0432,
+            "edge_at_price": -0.0716,
+            "ev": -0.135,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 11.5: 41.6% before shrink, this book's no-vig 50.2%.",
+              "Projection 19.33 (Normal(sd 17.3)).",
+              "Hit rate over L5 1/5, L10 4/10, L20 11/20, all 12/24."
+            ],
+            "flags": [
+              "current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 13 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +122 or better.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }
