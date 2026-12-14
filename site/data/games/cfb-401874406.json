@@ -35,10 +35,10 @@
     "draftkings": {
       "ml_home": -550.0,
       "ml_away": 410.0,
-      "spread_home": -13.5,
-      "spread_home_odds": -115.0,
-      "spread_away": 13.5,
-      "spread_away_odds": -105.0,
+      "spread_home": -14.0,
+      "spread_home_odds": -108.0,
+      "spread_away": 14.0,
+      "spread_away_odds": -112.0,
       "total": 54.5,
       "over_odds": -110.0,
       "under_odds": -110.0
@@ -47,6 +47,7 @@
   "badge": null,
   "model_summary": "Margin ALA +22.6 \u00b7 total 55.2",
   "flags": [
+    "!no completed games this season for at least one team",
     "injury report not available for this league"
   ],
   "notes": [
@@ -57,10 +58,7 @@
     "home": [],
     "away": []
   },
-  "form": {
-    "home": "L5 WWWWL",
-    "away": "L5 LLLWL"
-  },
+  "form": {},
   "markets": [
     {
       "market": "ML",
@@ -82,17 +80,20 @@
               "edge_at_price": -0.0343,
               "ev": -0.0405,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
                 "Model ALA win 92.7% vs market no-vig 81.2%.",
                 "v2 projected margin ALA +22.6 (ratings ALA +5.8, CIN -16.8, home edge 0.0); raw model 92.7%.",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
-              "caution": [],
+              "caution": [
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
+              ],
               "case_against": "Market makes ALA 81%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
               "next_step": "Pass. Only interesting at -390 or better.",
               "proven": false
@@ -116,17 +117,19 @@
               "edge_at_price": -0.0079,
               "ev": -0.0405,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
                 "Model CIN win 7.3% vs market no-vig 18.8%.",
                 "v2 projected margin ALA +22.6 (ratings ALA +5.8, CIN -16.8, home edge 0.0); raw model 7.3%.",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
               "caution": [
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
                 "line move: price drifted against this side (+310 -> +410)"
               ],
               "case_against": "Market makes CIN 19%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
@@ -145,34 +148,36 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "ALA -13.5",
+              "selection": "ALA -14",
               "side": "home",
-              "line": -13.5,
-              "odds": -115.0,
-              "model_raw": 0.7211,
-              "model_prob": 0.5108,
-              "market_prob": 0.5108,
-              "fair_odds": -104,
+              "line": -14.0,
+              "odds": -108.0,
+              "model_raw": 0.7101,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
               "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.045,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
-                "Model ALA -13.5 covers 72.1% vs market 51.1%.",
-                "Projected margin ALA +22.6 vs line ALA -13.5.",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "Model ALA -14 covers 71.0% vs market 49.6%.",
+                "Projected margin ALA +22.6 vs line ALA -14.",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (72% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
               "caution": [
-                "line move: spread moved against this side (-11.5 -> -13.5)"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (-11.5 -> -14)"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at -100 or better.",
+              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": false
             }
           }
@@ -182,32 +187,35 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "CIN +13.5",
+              "selection": "CIN +14",
               "side": "away",
-              "line": 13.5,
-              "odds": -105.0,
-              "model_raw": 0.2789,
-              "model_prob": 0.4892,
-              "market_prob": 0.4892,
-              "fair_odds": 104,
+              "line": 14.0,
+              "odds": -112.0,
+              "model_raw": 0.2899,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
               "edge": 0.0,
-              "edge_at_price": -0.023,
-              "ev": -0.045,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
-                "Model CIN +13.5 covers 27.9% vs market 48.9%.",
-                "Projected margin ALA +22.6 vs line ALA -13.5.",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "Model CIN +14 covers 29.0% vs market 50.4%.",
+                "Projected margin ALA +22.6 vs line ALA -14.",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (28% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
-              "caution": [],
+              "caution": [
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
+              ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +109 or better.",
+              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": false
             }
           }
@@ -234,17 +242,20 @@
               "edge_at_price": -0.0238,
               "ev": -0.0455,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
                 "Model over 54.5: 51.7% vs market 50.0%.",
                 "Projected total 55.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
-              "caution": [],
+              "caution": [
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
+              ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
               "next_step": "Pass. Only interesting at +104 or better.",
               "proven": false
@@ -268,17 +279,20 @@
               "edge_at_price": -0.0238,
               "ev": -0.0455,
               "tier": "Low",
-              "data_quality": "Medium",
+              "data_quality": "Low",
               "reasons": [
                 "Model under 54.5: 48.3% vs market 50.0%.",
                 "Projected total 55.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "CIN L5 LLLWL (MOV -1.8), ALA L5 WWWWL (MOV 17.4)",
+                "CIN L5 - (MOV None), ALA L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
+                "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
-              "caution": [],
+              "caution": [
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
+              ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
               "next_step": "Pass. Only interesting at +104 or better.",
               "proven": false
