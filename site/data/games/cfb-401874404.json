@@ -35,13 +35,13 @@
     "draftkings": {
       "ml_home": -440.0,
       "ml_away": 340.0,
-      "spread_home": -11.5,
-      "spread_home_odds": -110.0,
-      "spread_away": 11.5,
-      "spread_away_odds": -110.0,
+      "spread_home": -12.5,
+      "spread_home_odds": -112.0,
+      "spread_away": 12.5,
+      "spread_away_odds": -108.0,
       "total": 57.5,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "over_odds": -108.0,
+      "under_odds": -112.0
     }
   },
   "badge": null,
@@ -51,7 +51,7 @@
     "injury report not available for this league"
   ],
   "notes": [
-    "ESPN matchup predictor: UNT 78.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: UNT 78.1% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin UNT +4.7, total 59.1; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -149,35 +149,36 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "UNT -11.5",
+              "selection": "UNT -12.5",
               "side": "home",
-              "line": -11.5,
-              "odds": -110.0,
-              "model_raw": 0.3309,
-              "model_prob": 0.5,
-              "market_prob": 0.5,
-              "fair_odds": 100,
+              "line": -12.5,
+              "odds": -112.0,
+              "model_raw": 0.3079,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
               "edge": 0.0,
-              "edge_at_price": -0.0238,
-              "ev": -0.0455,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model UNT -11.5 covers 33.1% vs market 50.0%.",
-                "Projected margin UNT +4.7 vs line UNT -11.5.",
+                "Model UNT -12.5 covers 30.8% vs market 50.4%.",
+                "Projected margin UNT +4.7 vs line UNT -12.5.",
                 "BUFF L5 - (MOV None), UNT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (33% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
                 "!no completed games this season for at least one team",
                 "injury report not available for this league"
               ],
               "caution": [
-                "thin data: no completed games this season for at least one team; injury report not available for this league"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (-11.5 -> -12.5)"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": false
             }
           }
@@ -187,25 +188,25 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "BUFF +11.5",
+              "selection": "BUFF +12.5",
               "side": "away",
-              "line": 11.5,
-              "odds": -110.0,
-              "model_raw": 0.6691,
-              "model_prob": 0.5,
-              "market_prob": 0.5,
-              "fair_odds": 100,
+              "line": 12.5,
+              "odds": -108.0,
+              "model_raw": 0.6921,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
               "edge": 0.0,
-              "edge_at_price": -0.0238,
-              "ev": -0.0455,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model BUFF +11.5 covers 66.9% vs market 50.0%.",
-                "Projected margin UNT +4.7 vs line UNT -11.5.",
+                "Model BUFF +12.5 covers 69.2% vs market 49.6%.",
+                "Projected margin UNT +4.7 vs line UNT -12.5.",
                 "BUFF L5 - (MOV None), UNT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (67% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (69% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
                 "!no completed games this season for at least one team",
@@ -215,7 +216,7 @@
                 "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": false
             }
           }
@@ -233,18 +234,18 @@
               "selection": "Over 57.5",
               "side": "over",
               "line": 57.5,
-              "odds": -110.0,
+              "odds": -108.0,
               "model_raw": 0.5398,
-              "model_prob": 0.5,
-              "market_prob": 0.5,
-              "fair_odds": 100,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
               "edge": 0.0,
-              "edge_at_price": -0.0238,
-              "ev": -0.0455,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model over 57.5: 54.0% vs market 50.0%.",
+                "Model over 57.5: 54.0% vs market 49.6%.",
                 "Projected total 59.1 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 58.5 -> 57.5.",
                 "BUFF L5 - (MOV None), UNT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
@@ -258,7 +259,7 @@
                 "line move: market moved against the over (58.5 -> 57.5)"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": false
             }
           }
@@ -271,18 +272,18 @@
               "selection": "Under 57.5",
               "side": "under",
               "line": 57.5,
-              "odds": -110.0,
+              "odds": -112.0,
               "model_raw": 0.4602,
-              "model_prob": 0.5,
-              "market_prob": 0.5,
-              "fair_odds": 100,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
               "edge": 0.0,
-              "edge_at_price": -0.0238,
-              "ev": -0.0455,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model under 57.5: 46.0% vs market 50.0%.",
+                "Model under 57.5: 46.0% vs market 50.4%.",
                 "Projected total 59.1 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 58.5 -> 57.5.",
                 "BUFF L5 - (MOV None), UNT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
@@ -296,7 +297,7 @@
                 "line move: total already moved toward under (58.5 -> 57.5); value may be gone"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": false
             }
           }
