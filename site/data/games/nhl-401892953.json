@@ -23,36 +23,123 @@
     "id": "7"
   },
   "score": null,
-  "analyzed": false,
-  "odds_feed": "espn",
+  "analyzed": true,
+  "odds_feed": "oddsapi",
   "books": [
-    "draftkings"
+    "betmgm",
+    "betonlineag",
+    "betrivers",
+    "betus",
+    "draftkings",
+    "fanduel",
+    "lowvig"
   ],
   "event_urls": {
-    "draftkings": "https://sportsbook.draftkings.com/event/35204754"
+    "draftkings": "https://sportsbook.draftkings.com/event/35204754",
+    "betrivers": "https://oh.betrivers.com/?page=sportsbook#event/1028410734",
+    "fanduel": "https://sportsbook.fanduel.com/ice-hockey/nhl/carolina-hurricanes-%40-utah-mammoth-36445085",
+    "betmgm": "https://sports.oh.betmgm.com/en/sports/events/carolina-hurricanes-at-utah-mammoth-20179627"
   },
   "lines": {
     "draftkings": {
-      "ml_home": 160.0,
-      "ml_away": -192.0,
       "spread_home": 1.5,
       "spread_home_odds": -155.0,
       "spread_away": -1.5,
       "spread_away_odds": 130.0,
+      "ml_home": 160.0,
+      "ml_away": -192.0,
       "total": 6.5,
       "over_odds": -112.0,
       "under_odds": -108.0
+    },
+    "betrivers": {
+      "spread_home": 1.5,
+      "spread_home_odds": -143.0,
+      "spread_away": -1.5,
+      "spread_away_odds": 117.0,
+      "ml_home": 170.0,
+      "ml_away": -200.0,
+      "total": 6.5,
+      "over_odds": -113.0,
+      "under_odds": -109.0
+    },
+    "fanduel": {
+      "spread_home": 1.5,
+      "spread_home_odds": -160.0,
+      "spread_away": -1.5,
+      "spread_away_odds": 130.0,
+      "ml_home": 158.0,
+      "ml_away": -192.0,
+      "total": 6.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0
+    },
+    "betmgm": {
+      "spread_home": 1.5,
+      "spread_home_odds": -160.0,
+      "spread_away": -1.5,
+      "spread_away_odds": 135.0,
+      "ml_home": 155.0,
+      "ml_away": -190.0,
+      "total": 6.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0
+    },
+    "betonlineag": {
+      "ml_home": 171.0,
+      "ml_away": -195.0,
+      "total": 6.5,
+      "over_odds": -106.0,
+      "under_odds": -110.0
+    },
+    "lowvig": {
+      "ml_home": 171.0,
+      "ml_away": -195.0,
+      "total": 6.5,
+      "over_odds": -106.0,
+      "under_odds": -110.0
+    },
+    "betus": {
+      "ml_home": 167.0,
+      "ml_away": -195.0,
+      "total": 6.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0
     }
   },
   "badge": null,
-  "model_summary": null,
+  "model_summary": "Margin UTA -0.7 \u00b7 total 6.3",
   "flags": [],
-  "notes": [],
+  "notes": [
+    "v2 ratings: margin UTA -0.7, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
-    "home": [],
+    "home": [
+      {
+        "name": "Mikhail Sergachev",
+        "status": "Injured Reserve",
+        "pos": "D",
+        "key": false
+      },
+      {
+        "name": "Michael Carcone",
+        "status": "Injured Reserve",
+        "pos": "LW",
+        "key": false
+      },
+      {
+        "name": "Maveric Lamoureux",
+        "status": "Injured Reserve",
+        "pos": "D",
+        "key": false
+      }
+    ],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 LWWWL",
+    "away": "L5 WWWWW"
+  },
   "markets": [
     {
       "market": "ML",
@@ -66,26 +153,181 @@
               "side": "home",
               "line": null,
               "odds": 160.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.386,
+              "model_prob": 0.3691,
+              "market_prob": 0.3691,
+              "fair_odds": 171,
+              "edge": 0.0,
+              "edge_at_price": -0.0156,
+              "ev": -0.0404,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +176 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 171.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3582,
+              "market_prob": 0.3582,
+              "fair_odds": 179,
+              "edge": -0.0,
+              "edge_at_price": -0.0108,
+              "ev": -0.0291,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +185 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 171.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3582,
+              "market_prob": 0.3582,
+              "fair_odds": 179,
+              "edge": -0.0,
+              "edge_at_price": -0.0108,
+              "ev": -0.0291,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +185 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 170.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3571,
+              "market_prob": 0.3571,
+              "fair_odds": 180,
+              "edge": 0.0,
+              "edge_at_price": -0.0132,
+              "ev": -0.0357,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +186 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 167.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3617,
+              "market_prob": 0.3617,
+              "fair_odds": 176,
+              "edge": -0.0,
+              "edge_at_price": -0.0129,
+              "ev": -0.0343,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +182 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 158.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3709,
+              "market_prob": 0.3709,
+              "fair_odds": 170,
+              "edge": 0.0,
+              "edge_at_price": -0.0167,
+              "ev": -0.0432,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +175 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "ML",
+              "selection": "UTA ML",
+              "side": "home",
+              "line": null,
+              "odds": 155.0,
+              "model_raw": 0.386,
+              "model_prob": 0.3744,
+              "market_prob": 0.3744,
+              "fair_odds": 167,
+              "edge": 0.0,
+              "edge_at_price": -0.0177,
+              "ev": -0.0452,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA ML: 38.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +172 or better.",
+              "proven": false
             }
           }
         },
@@ -98,26 +340,181 @@
               "side": "away",
               "line": null,
               "odds": -192.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.614,
+              "model_prob": 0.6309,
+              "market_prob": 0.6309,
+              "fair_odds": -171,
+              "edge": 0.0,
+              "edge_at_price": -0.0266,
+              "ev": -0.0404,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -162 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -195.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6418,
+              "market_prob": 0.6418,
+              "fair_odds": -179,
+              "edge": 0.0,
+              "edge_at_price": -0.0193,
+              "ev": -0.0291,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -170 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -195.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6418,
+              "market_prob": 0.6418,
+              "fair_odds": -179,
+              "edge": 0.0,
+              "edge_at_price": -0.0193,
+              "ev": -0.0291,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -170 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -200.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6429,
+              "market_prob": 0.6429,
+              "fair_odds": -180,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0357,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -170 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -195.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6383,
+              "market_prob": 0.6383,
+              "fair_odds": -176,
+              "edge": 0.0,
+              "edge_at_price": -0.0227,
+              "ev": -0.0343,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -167 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -192.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6291,
+              "market_prob": 0.6291,
+              "fair_odds": -170,
+              "edge": 0.0,
+              "edge_at_price": -0.0284,
+              "ev": -0.0432,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -161 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "ML",
+              "selection": "CAR ML",
+              "side": "away",
+              "line": null,
+              "odds": -190.0,
+              "model_raw": 0.614,
+              "model_prob": 0.6256,
+              "market_prob": 0.6256,
+              "fair_odds": -167,
+              "edge": 0.0,
+              "edge_at_price": -0.0296,
+              "ev": -0.0452,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR ML: 61.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -159 or better.",
+              "proven": false
             }
           }
         }
@@ -135,26 +532,103 @@
               "side": "home",
               "line": 1.5,
               "odds": -155.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.6247,
+              "model_prob": 0.5944,
+              "market_prob": 0.583,
+              "fair_odds": -147,
+              "edge": 0.0114,
+              "edge_at_price": -0.0135,
+              "ev": -0.0221,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model UTA +1.5: 62.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -140 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "Spread",
+              "selection": "UTA +1.5",
+              "side": "home",
+              "line": 1.5,
+              "odds": -143.0,
+              "model_raw": 0.6247,
+              "model_prob": 0.5784,
+              "market_prob": 0.5608,
+              "fair_odds": -137,
+              "edge": 0.0175,
+              "edge_at_price": -0.0101,
+              "ev": -0.0172,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA +1.5: 62.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -131 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "Spread",
+              "selection": "UTA +1.5",
+              "side": "home",
+              "line": 1.5,
+              "odds": -160.0,
+              "model_raw": 0.6247,
+              "model_prob": 0.5966,
+              "market_prob": 0.586,
+              "fair_odds": -148,
+              "edge": 0.0106,
+              "edge_at_price": -0.0188,
+              "ev": -0.0306,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA +1.5: 62.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -141 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "Spread",
+              "selection": "UTA +1.5",
+              "side": "home",
+              "line": 1.5,
+              "odds": -160.0,
+              "model_raw": 0.6247,
+              "model_prob": 0.6003,
+              "market_prob": 0.5912,
+              "fair_odds": -150,
+              "edge": 0.0091,
+              "edge_at_price": -0.0151,
+              "ev": -0.0245,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model UTA +1.5: 62.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -143 or better.",
+              "proven": true
             }
           }
         },
@@ -167,26 +641,103 @@
               "side": "away",
               "line": -1.5,
               "odds": 130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.3753,
+              "model_prob": 0.4056,
+              "market_prob": 0.417,
+              "fair_odds": 147,
+              "edge": -0.0114,
+              "edge_at_price": -0.0292,
+              "ev": -0.0671,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model CAR -1.5: 37.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +151 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "Spread",
+              "selection": "CAR -1.5",
+              "side": "away",
+              "line": -1.5,
+              "odds": 117.0,
+              "model_raw": 0.3753,
+              "model_prob": 0.4216,
+              "market_prob": 0.4392,
+              "fair_odds": 137,
+              "edge": -0.0175,
+              "edge_at_price": -0.0392,
+              "ev": -0.085,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR -1.5: 37.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +142 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "Spread",
+              "selection": "CAR -1.5",
+              "side": "away",
+              "line": -1.5,
+              "odds": 130.0,
+              "model_raw": 0.3753,
+              "model_prob": 0.4034,
+              "market_prob": 0.414,
+              "fair_odds": 148,
+              "edge": -0.0106,
+              "edge_at_price": -0.0313,
+              "ev": -0.0721,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR -1.5: 37.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +153 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "Spread",
+              "selection": "CAR -1.5",
+              "side": "away",
+              "line": -1.5,
+              "odds": 135.0,
+              "model_raw": 0.3753,
+              "model_prob": 0.3997,
+              "market_prob": 0.4088,
+              "fair_odds": 150,
+              "edge": -0.0091,
+              "edge_at_price": -0.0259,
+              "ev": -0.0608,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CAR -1.5: 37.5%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +155 or better.",
+              "proven": true
             }
           }
         }
@@ -204,26 +755,181 @@
               "side": "over",
               "line": 6.5,
               "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4444,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -106.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.4955,
+              "market_prob": 0.4955,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.019,
+              "ev": -0.037,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -106.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.4955,
+              "market_prob": 0.4955,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.019,
+              "ev": -0.037,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -113.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.0262,
+              "ev": -0.0495,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "Total",
+              "selection": "Over 6.5",
+              "side": "over",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.4444,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 6.5: 44.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         },
@@ -236,26 +942,181 @@
               "side": "under",
               "line": 6.5,
               "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5556,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5045,
+              "market_prob": 0.5045,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.0194,
+              "ev": -0.037,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "caution": [
-                "no model on this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5045,
+              "market_prob": 0.5045,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.0194,
+              "ev": -0.037,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -109.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0258,
+              "ev": -0.0495,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "Total",
+              "selection": "Under 6.5",
+              "side": "under",
+              "line": 6.5,
+              "odds": -110.0,
+              "model_raw": 0.5556,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 6.5: 55.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin UTA -0.7, total 6.32."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         }
