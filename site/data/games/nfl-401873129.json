@@ -147,11 +147,23 @@
   "model_summary": "Margin CAR -2.8 \u00b7 total 57.5",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: CAR 37.6% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: CAR 37.7% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin CAR -2.8, total 57.5; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Patrick Jones II",
+        "status": "Out",
+        "pos": "LB",
+        "key": false
+      },
+      {
+        "name": "Feleipe Franks",
+        "status": "Out",
+        "pos": "TE",
+        "key": false
+      },
       {
         "name": "Darren Waller",
         "status": "Doubtful",
@@ -169,18 +181,6 @@
         "status": "Out",
         "pos": "OT",
         "key": false
-      },
-      {
-        "name": "Derrick Brown",
-        "status": "Questionable",
-        "pos": "DT",
-        "key": false
-      },
-      {
-        "name": "Xavier Legette",
-        "status": "Injured Reserve",
-        "pos": "WR",
-        "key": false
       }
     ],
     "away": [
@@ -189,12 +189,6 @@
         "status": "Questionable",
         "pos": "RB",
         "key": false
-      },
-      {
-        "name": "Joe Burrow",
-        "status": "Questionable",
-        "pos": "QB",
-        "key": true
       },
       {
         "name": "Oren Burks",
@@ -212,6 +206,12 @@
         "name": "Cashius Howell",
         "status": "Injured Reserve",
         "pos": "DE",
+        "key": false
+      },
+      {
+        "name": "Erick All Jr.",
+        "status": "Injured Reserve",
+        "pos": "TE",
         "key": false
       }
     ]
@@ -1676,169 +1676,6 @@
       "player": "Bryce Young",
       "player_id": "4685720",
       "team": "Carolina Panthers",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 259.5,
-      "projection": 245.19,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "10/20",
-        "all": "11/28"
-      },
-      "recent": [
-        312.0,
-        255.0,
-        304.0,
-        254.0,
-        200.0,
-        276.0,
-        209.0,
-        163.0,
-        281.0,
-        329.0
-      ],
-      "ladder": [
-        {
-          "line": 251.5,
-          "p_over": 0.526,
-          "fair_over": -111,
-          "fair_under": 111,
-          "L10": "7/10"
-        },
-        {
-          "line": 253.5,
-          "p_over": 0.516,
-          "fair_over": -107,
-          "fair_under": 107,
-          "L10": "7/10"
-        },
-        {
-          "line": 255.5,
-          "p_over": 0.448,
-          "fair_over": 123,
-          "fair_under": -123,
-          "L10": "5/10"
-        },
-        {
-          "line": 257.5,
-          "p_over": 0.438,
-          "fair_over": 128,
-          "fair_under": -128,
-          "L10": "5/10"
-        },
-        {
-          "line": 259.5,
-          "p_over": 0.428,
-          "fair_over": 134,
-          "fair_under": -134,
-          "L10": "5/10"
-        },
-        {
-          "line": 261.5,
-          "p_over": 0.418,
-          "fair_over": 139,
-          "fair_under": -139,
-          "L10": "5/10"
-        },
-        {
-          "line": 263.5,
-          "p_over": 0.408,
-          "fair_over": 145,
-          "fair_under": -145,
-          "L10": "5/10"
-        },
-        {
-          "line": 265.5,
-          "p_over": 0.399,
-          "fair_over": 151,
-          "fair_under": -151,
-          "L10": "5/10"
-        },
-        {
-          "line": 267.5,
-          "p_over": 0.39,
-          "fair_over": 157,
-          "fair_under": -157,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 13 games; added 15 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bryce Young Over 259.5 pass_yds",
-            "side": "over",
-            "line": 259.5,
-            "odds": -112.0,
-            "model_raw": 0.4278,
-            "model_prob": 0.4639,
-            "market_prob": 0.5,
-            "fair_odds": 116,
-            "edge": -0.0361,
-            "edge_at_price": -0.0644,
-            "ev": -0.1219,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 259.5: 42.8% before shrink, this book's no-vig 50.0%.",
-              "Projection 245.19 (Normal(sd 50.7)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 11/28."
-            ],
-            "flags": [
-              "current season only 13 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +120 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bryce Young Under 259.5 pass_yds",
-            "side": "under",
-            "line": 259.5,
-            "odds": -112.0,
-            "model_raw": 0.5722,
-            "model_prob": 0.5361,
-            "market_prob": 0.5,
-            "fair_odds": -116,
-            "edge": 0.0361,
-            "edge_at_price": 0.0078,
-            "ev": 0.0148,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 259.5: 57.2% before shrink, this book's no-vig 50.0%.",
-              "Projection 245.19 (Normal(sd 50.7)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 11/28."
-            ],
-            "flags": [
-              "current season only 13 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -111 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Bryce Young",
-      "player_id": "4685720",
-      "team": "Carolina Panthers",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 3.5,
@@ -1995,6 +1832,169 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +123 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Bryce Young",
+      "player_id": "4685720",
+      "team": "Carolina Panthers",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 259.5,
+      "projection": 245.19,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "11/28"
+      },
+      "recent": [
+        312.0,
+        255.0,
+        304.0,
+        254.0,
+        200.0,
+        276.0,
+        209.0,
+        163.0,
+        281.0,
+        329.0
+      ],
+      "ladder": [
+        {
+          "line": 251.5,
+          "p_over": 0.526,
+          "fair_over": -111,
+          "fair_under": 111,
+          "L10": "7/10"
+        },
+        {
+          "line": 253.5,
+          "p_over": 0.516,
+          "fair_over": -107,
+          "fair_under": 107,
+          "L10": "7/10"
+        },
+        {
+          "line": 255.5,
+          "p_over": 0.448,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "5/10"
+        },
+        {
+          "line": 257.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "5/10"
+        },
+        {
+          "line": 259.5,
+          "p_over": 0.428,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "5/10"
+        },
+        {
+          "line": 261.5,
+          "p_over": 0.418,
+          "fair_over": 139,
+          "fair_under": -139,
+          "L10": "5/10"
+        },
+        {
+          "line": 263.5,
+          "p_over": 0.408,
+          "fair_over": 145,
+          "fair_under": -145,
+          "L10": "5/10"
+        },
+        {
+          "line": 265.5,
+          "p_over": 0.399,
+          "fair_over": 151,
+          "fair_under": -151,
+          "L10": "5/10"
+        },
+        {
+          "line": 267.5,
+          "p_over": 0.39,
+          "fair_over": 157,
+          "fair_under": -157,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 13 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bryce Young Over 259.5 pass_yds",
+            "side": "over",
+            "line": 259.5,
+            "odds": -112.0,
+            "model_raw": 0.4278,
+            "model_prob": 0.4639,
+            "market_prob": 0.5,
+            "fair_odds": 116,
+            "edge": -0.0361,
+            "edge_at_price": -0.0644,
+            "ev": -0.1219,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 259.5: 42.8% before shrink, this book's no-vig 50.0%.",
+              "Projection 245.19 (Normal(sd 50.7)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 11/28."
+            ],
+            "flags": [
+              "current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +120 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bryce Young Under 259.5 pass_yds",
+            "side": "under",
+            "line": 259.5,
+            "odds": -112.0,
+            "model_raw": 0.5722,
+            "model_prob": 0.5361,
+            "market_prob": 0.5,
+            "fair_odds": -116,
+            "edge": 0.0361,
+            "edge_at_price": 0.0078,
+            "ev": 0.0148,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 259.5: 57.2% before shrink, this book's no-vig 50.0%.",
+              "Projection 245.19 (Normal(sd 50.7)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 11/28."
+            ],
+            "flags": [
+              "current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -111 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -2888,173 +2888,6 @@
       "player": "Joe Burrow",
       "player_id": "3915511",
       "team": "Cincinnati Bengals",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 307.5,
-      "projection": 287.02,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "3/10",
-        "L20": "4/20",
-        "all": "4/21"
-      },
-      "recent": [
-        217.0,
-        306.0,
-        141.0,
-        300.0,
-        409.0,
-        271.0,
-        462.0,
-        292.0,
-        190.0,
-        428.0
-      ],
-      "ladder": [
-        {
-          "line": 299.5,
-          "p_over": 0.468,
-          "fair_over": 114,
-          "fair_under": -114,
-          "L10": "5/10"
-        },
-        {
-          "line": 301.5,
-          "p_over": 0.433,
-          "fair_over": 131,
-          "fair_under": -131,
-          "L10": "4/10"
-        },
-        {
-          "line": 303.5,
-          "p_over": 0.428,
-          "fair_over": 134,
-          "fair_under": -134,
-          "L10": "4/10"
-        },
-        {
-          "line": 305.5,
-          "p_over": 0.423,
-          "fair_over": 136,
-          "fair_under": -136,
-          "L10": "4/10"
-        },
-        {
-          "line": 307.5,
-          "p_over": 0.389,
-          "fair_over": 157,
-          "fair_under": -157,
-          "L10": "3/10"
-        },
-        {
-          "line": 309.5,
-          "p_over": 0.384,
-          "fair_over": 161,
-          "fair_under": -161,
-          "L10": "3/10"
-        },
-        {
-          "line": 311.5,
-          "p_over": 0.379,
-          "fair_over": 164,
-          "fair_under": -164,
-          "L10": "3/10"
-        },
-        {
-          "line": 313.5,
-          "p_over": 0.374,
-          "fair_over": 168,
-          "fair_under": -168,
-          "L10": "3/10"
-        },
-        {
-          "line": 315.5,
-          "p_over": 0.369,
-          "fair_over": 171,
-          "fair_under": -171,
-          "L10": "3/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 13 games; added 8 from prior season (role/team may differ)"
-      ],
-      "status": "Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Joe Burrow Over 307.5 pass_yds",
-            "side": "over",
-            "line": 307.5,
-            "odds": -113.0,
-            "model_raw": 0.3888,
-            "model_prob": 0.4455,
-            "market_prob": 0.5021,
-            "fair_odds": 124,
-            "edge": -0.0567,
-            "edge_at_price": -0.0851,
-            "ev": -0.1603,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 307.5: 38.9% before shrink, this book's no-vig 50.2%.",
-              "Projection 287.02 (Normal(sd 99.8)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 4/20, all 4/21."
-            ],
-            "flags": [
-              "current season only 13 games; added 8 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "injury news: listed Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-              "thin data: current season only 13 games; added 8 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +129 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Joe Burrow Under 307.5 pass_yds",
-            "side": "under",
-            "line": 307.5,
-            "odds": -111.0,
-            "model_raw": 0.6112,
-            "model_prob": 0.5545,
-            "market_prob": 0.4979,
-            "fair_odds": -124,
-            "edge": 0.0567,
-            "edge_at_price": 0.0285,
-            "ev": 0.0541,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 307.5: 61.1% before shrink, this book's no-vig 49.8%.",
-              "Projection 287.02 (Normal(sd 99.8)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 4/20, all 4/21."
-            ],
-            "flags": [
-              "current season only 13 games; added 8 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "injury news: listed Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-              "thin data: current season only 13 games; added 8 from prior season (role/team may differ)",
-              "downgraded Medium -> Low",
-              "downgraded Medium -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -119 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Joe Burrow",
-      "player_id": "3915511",
-      "team": "Cincinnati Bengals",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 10.5,
@@ -3146,7 +2979,7 @@
       "flags": [
         "current season only 13 games; added 8 from prior season (role/team may differ)"
       ],
-      "status": "Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+      "status": null,
       "sides": {
         "over": {
           "draftkings": {
@@ -3173,7 +3006,6 @@
               "current season only 13 games; added 8 from prior season (role/team may differ)"
             ],
             "caution": [
-              "injury news: listed Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
               "thin data: current season only 13 games; added 8 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
@@ -3206,11 +3038,175 @@
               "current season only 13 games; added 8 from prior season (role/team may differ)"
             ],
             "caution": [
-              "injury news: listed Questionable: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
               "thin data: current season only 13 games; added 8 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Monitor only; if anything, wait for -112 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Joe Burrow",
+      "player_id": "3915511",
+      "team": "Cincinnati Bengals",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 307.5,
+      "projection": 287.02,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "4/20",
+        "all": "4/21"
+      },
+      "recent": [
+        217.0,
+        306.0,
+        141.0,
+        300.0,
+        409.0,
+        271.0,
+        462.0,
+        292.0,
+        190.0,
+        428.0
+      ],
+      "ladder": [
+        {
+          "line": 299.5,
+          "p_over": 0.468,
+          "fair_over": 114,
+          "fair_under": -114,
+          "L10": "5/10"
+        },
+        {
+          "line": 301.5,
+          "p_over": 0.433,
+          "fair_over": 131,
+          "fair_under": -131,
+          "L10": "4/10"
+        },
+        {
+          "line": 303.5,
+          "p_over": 0.428,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "4/10"
+        },
+        {
+          "line": 305.5,
+          "p_over": 0.423,
+          "fair_over": 136,
+          "fair_under": -136,
+          "L10": "4/10"
+        },
+        {
+          "line": 307.5,
+          "p_over": 0.389,
+          "fair_over": 157,
+          "fair_under": -157,
+          "L10": "3/10"
+        },
+        {
+          "line": 309.5,
+          "p_over": 0.384,
+          "fair_over": 161,
+          "fair_under": -161,
+          "L10": "3/10"
+        },
+        {
+          "line": 311.5,
+          "p_over": 0.379,
+          "fair_over": 164,
+          "fair_under": -164,
+          "L10": "3/10"
+        },
+        {
+          "line": 313.5,
+          "p_over": 0.374,
+          "fair_over": 168,
+          "fair_under": -168,
+          "L10": "3/10"
+        },
+        {
+          "line": 315.5,
+          "p_over": 0.369,
+          "fair_over": 171,
+          "fair_under": -171,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 13 games; added 8 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Joe Burrow Over 307.5 pass_yds",
+            "side": "over",
+            "line": 307.5,
+            "odds": -113.0,
+            "model_raw": 0.3888,
+            "model_prob": 0.4455,
+            "market_prob": 0.5021,
+            "fair_odds": 124,
+            "edge": -0.0567,
+            "edge_at_price": -0.0851,
+            "ev": -0.1603,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 307.5: 38.9% before shrink, this book's no-vig 50.2%.",
+              "Projection 287.02 (Normal(sd 99.8)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 4/20, all 4/21."
+            ],
+            "flags": [
+              "current season only 13 games; added 8 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 8 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +129 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Joe Burrow Under 307.5 pass_yds",
+            "side": "under",
+            "line": 307.5,
+            "odds": -111.0,
+            "model_raw": 0.6112,
+            "model_prob": 0.5545,
+            "market_prob": 0.4979,
+            "fair_odds": -124,
+            "edge": 0.0567,
+            "edge_at_price": 0.0285,
+            "ev": 0.0541,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 307.5: 61.1% before shrink, this book's no-vig 49.8%.",
+              "Projection 287.02 (Normal(sd 99.8)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 4/20, all 4/21."
+            ],
+            "flags": [
+              "current season only 13 games; added 8 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 8 from prior season (role/team may differ)",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -119 or better and re-check injuries near start.",
             "proven": false
           }
         }

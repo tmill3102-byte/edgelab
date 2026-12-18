@@ -33,22 +33,22 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -116.0,
-      "ml_away": -102.0,
-      "total": 223.5,
-      "over_odds": -105.0,
-      "under_odds": -115.0,
-      "spread_home": -1.5,
-      "spread_home_odds": -109.0,
-      "spread_away": 1.5,
-      "spread_away_odds": -110.0
+      "ml_home": 118.0,
+      "ml_away": -140.0,
+      "total": 224.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
+      "spread_home": 2.5,
+      "spread_home_odds": -112.0,
+      "spread_away": -2.5,
+      "spread_away_odds": -108.0
     }
   },
   "badge": null,
   "model_summary": "Margin TOR +3.6 \u00b7 total 224.7",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: TOR 52.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: TOR 52.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin TOR +3.6, total 224.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -87,7 +87,7 @@
     "away": [
       {
         "name": "Draymond Green",
-        "status": "Day-To-Day",
+        "status": "Out",
         "pos": "F",
         "key": true
       },
@@ -133,30 +133,34 @@
               "selection": "TOR ML",
               "side": "home",
               "line": null,
-              "odds": -116.0,
+              "odds": 118.0,
               "model_raw": 0.6122,
-              "model_prob": 0.5292,
-              "market_prob": 0.5154,
-              "fair_odds": -112,
-              "edge": 0.0138,
-              "edge_at_price": -0.0078,
-              "ev": -0.0146,
+              "model_prob": 0.4644,
+              "market_prob": 0.4402,
+              "fair_odds": 115,
+              "edge": 0.0242,
+              "edge_at_price": 0.0057,
+              "ev": 0.0123,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model TOR win 61.2% vs market no-vig 51.5%.",
+                "Model TOR win 61.2% vs market no-vig 44.0%.",
                 "v2 projected margin TOR +3.6 (ratings TOR -0.1, GS -2.1, home edge 1.5); raw model 61.2%.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "pace: projected total -1.2 vs these teams' rating-only total (recent shot volume)",
                 "TOR key player(s) out: Scottie Barnes (not in the rating; the market has usually priced this)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
+                "GS key player(s) out: Draymond Green (not in the rating; the market has usually priced this)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "Note: model far from market (61% vs 44%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [
-                "injury: Scottie Barnes out for this side and the rating doesn't know it"
+                "line move: price drifted against this side (-116 -> +118)",
+                "injury: Scottie Barnes out for this side and the rating doesn't know it",
+                "downgraded Medium -> Low"
               ],
-              "case_against": "Market makes TOR 52%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
-              "next_step": "Pass. Only interesting at -108 or better.",
+              "case_against": "Market makes TOR 44%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +120 or better and re-check injuries near start.",
               "proven": true
             }
           }
@@ -169,30 +173,32 @@
               "selection": "GS ML",
               "side": "away",
               "line": null,
-              "odds": -102.0,
+              "odds": -140.0,
               "model_raw": 0.3878,
-              "model_prob": 0.4708,
-              "market_prob": 0.4846,
-              "fair_odds": 112,
-              "edge": -0.0138,
-              "edge_at_price": -0.0341,
-              "ev": -0.0676,
+              "model_prob": 0.5356,
+              "market_prob": 0.5598,
+              "fair_odds": -115,
+              "edge": -0.0242,
+              "edge_at_price": -0.0477,
+              "ev": -0.0818,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model GS win 38.8% vs market no-vig 48.5%.",
+                "Model GS win 38.8% vs market no-vig 56.0%.",
                 "v2 projected margin TOR +3.6 (ratings TOR -0.1, GS -2.1, home edge 1.5); raw model 38.8%.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "pace: projected total -1.2 vs these teams' rating-only total (recent shot volume)",
                 "TOR key player(s) out: Scottie Barnes (not in the rating; the market has usually priced this)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
+                "GS key player(s) out: Draymond Green (not in the rating; the market has usually priced this)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "Note: model far from market (39% vs 56%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [
-                "injury news: key player status uncertain - Draymond Green (Day-To-Day)"
+                "injury: Draymond Green out for this side and the rating doesn't know it"
               ],
-              "case_against": "Market makes GS 48%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
-              "next_step": "Pass. Only interesting at +117 or better.",
+              "case_against": "Market makes GS 56%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -111 or better.",
               "proven": true
             }
           }
@@ -207,33 +213,35 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "TOR -1.5",
+              "selection": "TOR +2.5",
               "side": "home",
-              "line": -1.5,
-              "odds": -109.0,
-              "model_raw": 0.5656,
-              "model_prob": 0.4989,
-              "market_prob": 0.4989,
-              "fair_odds": 100,
+              "line": 2.5,
+              "odds": -112.0,
+              "model_raw": 0.6862,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
               "edge": 0.0,
-              "edge_at_price": -0.0226,
-              "ev": -0.0434,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model TOR -1.5 covers 56.6% vs market 49.9%.",
-                "Projected margin TOR +3.6 vs line TOR -1.5.",
+                "Model TOR +2.5 covers 68.6% vs market 50.4%.",
+                "Projected margin TOR +3.6 vs line TOR +2.5.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "pace: projected total -1.2 vs these teams' rating-only total (recent shot volume)",
                 "TOR key player(s) out: Scottie Barnes (not in the rating; the market has usually priced this)",
-                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+                "GS key player(s) out: Draymond Green (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (69% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [
                 "injury: Scottie Barnes out for this side and the rating doesn't know it"
               ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": false
             }
           }
@@ -243,33 +251,36 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "GS +1.5",
+              "selection": "GS -2.5",
               "side": "away",
-              "line": 1.5,
-              "odds": -110.0,
-              "model_raw": 0.4344,
-              "model_prob": 0.5011,
-              "market_prob": 0.5011,
-              "fair_odds": -100,
+              "line": -2.5,
+              "odds": -108.0,
+              "model_raw": 0.3138,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
               "edge": 0.0,
-              "edge_at_price": -0.0227,
-              "ev": -0.0434,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model GS +1.5 covers 43.4% vs market 50.1%.",
-                "Projected margin TOR +3.6 vs line TOR -1.5.",
+                "Model GS -2.5 covers 31.4% vs market 49.6%.",
+                "Projected margin TOR +3.6 vs line TOR +2.5.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "pace: projected total -1.2 vs these teams' rating-only total (recent shot volume)",
                 "TOR key player(s) out: Scottie Barnes (not in the rating; the market has usually priced this)",
-                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+                "GS key player(s) out: Draymond Green (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [
-                "injury news: key player status uncertain - Draymond Green (Day-To-Day)"
+                "line move: spread moved against this side (+1.5 -> -2.5)",
+                "injury: Draymond Green out for this side and the rating doesn't know it"
               ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +104 or better.",
+              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": false
             }
           }
@@ -284,31 +295,31 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 223.5",
+              "selection": "Over 224.5",
               "side": "over",
-              "line": 223.5,
-              "odds": -105.0,
-              "model_raw": 0.5241,
-              "model_prob": 0.4951,
-              "market_prob": 0.4892,
-              "fair_odds": 102,
-              "edge": 0.0059,
-              "edge_at_price": -0.0171,
-              "ev": -0.0334,
+              "line": 224.5,
+              "odds": -110.0,
+              "model_raw": 0.5035,
+              "model_prob": 0.5006,
+              "market_prob": 0.5,
+              "fair_odds": -100,
+              "edge": 0.0006,
+              "edge_at_price": -0.0232,
+              "ev": -0.0443,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 223.5: 52.4% vs market 48.9%.",
-                "Projected total 224.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 222.5 -> 223.5.",
+                "Model over 224.5: 50.3% vs market 50.0%.",
+                "Projected total 224.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 222.5 -> 224.5.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
               "caution": [
-                "line move: total already moved toward over (222.5 -> 223.5); value may be gone"
+                "line move: total already moved toward over (222.5 -> 224.5); value may be gone"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +106 or better.",
+              "next_step": "Pass. Only interesting at +104 or better.",
               "proven": true
             }
           }
@@ -318,31 +329,31 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 223.5",
+              "selection": "Under 224.5",
               "side": "under",
-              "line": 223.5,
-              "odds": -115.0,
-              "model_raw": 0.4759,
-              "model_prob": 0.5049,
-              "market_prob": 0.5108,
-              "fair_odds": -102,
-              "edge": -0.0059,
-              "edge_at_price": -0.03,
-              "ev": -0.0561,
+              "line": 224.5,
+              "odds": -110.0,
+              "model_raw": 0.4965,
+              "model_prob": 0.4994,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": -0.0006,
+              "edge_at_price": -0.0244,
+              "ev": -0.0466,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 223.5: 47.6% vs market 51.1%.",
-                "Projected total 224.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 222.5 -> 223.5.",
+                "Model under 224.5: 49.7% vs market 50.0%.",
+                "Projected total 224.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 222.5 -> 224.5.",
                 "GS L5 WWWLL (MOV -0.5), TOR L5 WWLLL (MOV 0.2)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
               "caution": [
-                "line move: market moved against the under (222.5 -> 223.5)"
+                "line move: market moved against the under (222.5 -> 224.5)"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at +104 or better.",
               "proven": true
             }
           }
@@ -351,482 +362,6 @@
     }
   ],
   "props": [
-    {
-      "player": "Allen Graves",
-      "player_id": "5149115",
-      "team": "Toronto Raptors",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 10.5,
-      "projection": 6.87,
-      "hit_rates": {
-        "L5": "0/5",
-        "L10": "2/10",
-        "L20": "4/20",
-        "all": "5/26"
-      },
-      "recent": [
-        4.0,
-        7.0,
-        0.0,
-        2.0,
-        0.0,
-        25.0,
-        12.0,
-        7.0,
-        9.0,
-        7.0
-      ],
-      "ladder": [
-        {
-          "line": 8.5,
-          "p_over": 0.282,
-          "fair_over": 255,
-          "fair_under": -255,
-          "L10": "3/10"
-        },
-        {
-          "line": 9.0,
-          "p_over": 0.208,
-          "fair_over": 380,
-          "fair_under": -380,
-          "L10": "2/10"
-        },
-        {
-          "line": 9.5,
-          "p_over": 0.189,
-          "fair_over": 428,
-          "fair_under": -428,
-          "L10": "2/10"
-        },
-        {
-          "line": 10.0,
-          "p_over": 0.15,
-          "fair_over": 567,
-          "fair_under": -567,
-          "L10": "2/10"
-        },
-        {
-          "line": 10.5,
-          "p_over": 0.146,
-          "fair_over": 586,
-          "fair_under": -586,
-          "L10": "2/10"
-        },
-        {
-          "line": 11.0,
-          "p_over": 0.12,
-          "fair_over": 734,
-          "fair_under": -734,
-          "L10": "2/10"
-        },
-        {
-          "line": 11.5,
-          "p_over": 0.119,
-          "fair_over": 743,
-          "fair_under": -743,
-          "L10": "2/10"
-        },
-        {
-          "line": 12.0,
-          "p_over": 0.079,
-          "fair_over": 1158,
-          "fair_under": -1158,
-          "L10": "1/10"
-        },
-        {
-          "line": 12.5,
-          "p_over": 0.074,
-          "fair_over": 1255,
-          "fair_under": -1255,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Over 10.5 pts",
-            "side": "over",
-            "line": 10.5,
-            "odds": -115.0,
-            "model_raw": 0.1458,
-            "model_prob": 0.2891,
-            "market_prob": 0.5042,
-            "fair_odds": 246,
-            "edge": -0.215,
-            "edge_at_price": -0.2457,
-            "ev": -0.4594,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 10.5: 14.6% before shrink, this book's no-vig 50.4%.",
-              "Projection 6.87 (Poisson).",
-              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +253 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Under 10.5 pts",
-            "side": "under",
-            "line": 10.5,
-            "odds": -111.0,
-            "model_raw": 0.8542,
-            "model_prob": 0.7109,
-            "market_prob": 0.4958,
-            "fair_odds": -246,
-            "edge": 0.215,
-            "edge_at_price": 0.1848,
-            "ev": 0.3513,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 10.5: 85.4% before shrink, this book's no-vig 49.6%.",
-              "Projection 6.87 (Poisson).",
-              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -230 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Allen Graves",
-      "player_id": "5149115",
-      "team": "Toronto Raptors",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 1.5,
-      "projection": 1.07,
-      "hit_rates": {
-        "L5": "0/5",
-        "L10": "4/10",
-        "L20": "6/20",
-        "all": "6/26"
-      },
-      "recent": [
-        0.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        3.0,
-        2.0,
-        1.0,
-        3.0,
-        2.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.956,
-          "fair_over": -2186,
-          "fair_under": 2186,
-          "L10": "6/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.632,
-          "fair_over": -172,
-          "fair_under": 172,
-          "L10": "6/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.474,
-          "fair_over": 111,
-          "fair_under": -111,
-          "L10": "4/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.335,
-          "fair_over": 198,
-          "fair_under": -198,
-          "L10": "4/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.181,
-          "fair_over": 451,
-          "fair_under": -451,
-          "L10": "2/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.149,
-          "fair_over": 572,
-          "fair_under": -572,
-          "L10": "2/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.052,
-          "fair_over": 1835,
-          "fair_under": -1835,
-          "L10": "0/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.045,
-          "fair_over": 2139,
-          "fair_under": -2139,
-          "L10": "0/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Over 1.5 threes",
-            "side": "over",
-            "line": 1.5,
-            "odds": 105.0,
-            "model_raw": 0.3352,
-            "model_prob": 0.3839,
-            "market_prob": 0.4569,
-            "fair_odds": 160,
-            "edge": -0.073,
-            "edge_at_price": -0.1039,
-            "ev": -0.213,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 1.5: 33.5% before shrink, this book's no-vig 45.7%.",
-              "Projection 1.07 (Poisson).",
-              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +166 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Under 1.5 threes",
-            "side": "under",
-            "line": 1.5,
-            "odds": -138.0,
-            "model_raw": 0.6648,
-            "model_prob": 0.6161,
-            "market_prob": 0.5431,
-            "fair_odds": -160,
-            "edge": 0.073,
-            "edge_at_price": 0.0363,
-            "ev": 0.0626,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 1.5: 66.5% before shrink, this book's no-vig 54.3%.",
-              "Projection 1.07 (Poisson).",
-              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -153 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Allen Graves",
-      "player_id": "5149115",
-      "team": "Toronto Raptors",
-      "stat": "reb",
-      "stat_label": "Rebounds",
-      "line": 5.5,
-      "projection": 4.42,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "4/10",
-        "L20": "5/20",
-        "all": "6/26"
-      },
-      "recent": [
-        7.0,
-        2.0,
-        3.0,
-        3.0,
-        4.0,
-        8.0,
-        7.0,
-        3.0,
-        9.0,
-        2.0
-      ],
-      "ladder": [
-        {
-          "line": 3.5,
-          "p_over": 0.593,
-          "fair_over": -146,
-          "fair_under": 146,
-          "L10": "5/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.523,
-          "fair_over": -110,
-          "fair_under": 110,
-          "L10": "4/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.44,
-          "fair_over": 127,
-          "fair_under": -127,
-          "L10": "4/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.367,
-          "fair_over": 172,
-          "fair_under": -172,
-          "L10": "4/10"
-        },
-        {
-          "line": 5.5,
-          "p_over": 0.33,
-          "fair_over": 203,
-          "fair_under": -203,
-          "L10": "4/10"
-        },
-        {
-          "line": 6.0,
-          "p_over": 0.264,
-          "fair_over": 279,
-          "fair_under": -279,
-          "L10": "4/10"
-        },
-        {
-          "line": 6.5,
-          "p_over": 0.249,
-          "fair_over": 302,
-          "fair_under": -302,
-          "L10": "4/10"
-        },
-        {
-          "line": 7.0,
-          "p_over": 0.161,
-          "fair_over": 519,
-          "fair_under": -519,
-          "L10": "2/10"
-        },
-        {
-          "line": 7.5,
-          "p_over": 0.14,
-          "fair_over": 617,
-          "fair_under": -617,
-          "L10": "2/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Over 5.5 reb",
-            "side": "over",
-            "line": 5.5,
-            "odds": 100.0,
-            "model_raw": 0.3299,
-            "model_prob": 0.3854,
-            "market_prob": 0.4686,
-            "fair_odds": 159,
-            "edge": -0.0832,
-            "edge_at_price": -0.1146,
-            "ev": -0.2293,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 5.5: 33.0% before shrink, this book's no-vig 46.9%.",
-              "Projection 4.42 (Poisson).",
-              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +165 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Allen Graves Under 5.5 reb",
-            "side": "under",
-            "line": 5.5,
-            "odds": -131.0,
-            "model_raw": 0.6701,
-            "model_prob": 0.6146,
-            "market_prob": 0.5314,
-            "fair_odds": -159,
-            "edge": 0.0832,
-            "edge_at_price": 0.0475,
-            "ev": 0.0838,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 5.5: 67.0% before shrink, this book's no-vig 53.1%.",
-              "Projection 4.42 (Poisson).",
-              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -152 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
     {
       "player": "Allen Graves",
       "player_id": "5149115",
@@ -976,6 +511,1008 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Monitor only; if anything, wait for -319 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Allen Graves",
+      "player_id": "5149115",
+      "team": "Toronto Raptors",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.07,
+      "hit_rates": {
+        "L5": "0/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "6/26"
+      },
+      "recent": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        2.0,
+        1.0,
+        3.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.956,
+          "fair_over": -2186,
+          "fair_under": 2186,
+          "L10": "6/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.632,
+          "fair_over": -172,
+          "fair_under": 172,
+          "L10": "6/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.474,
+          "fair_over": 111,
+          "fair_under": -111,
+          "L10": "4/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.335,
+          "fair_over": 198,
+          "fair_under": -198,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.181,
+          "fair_over": 451,
+          "fair_under": -451,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.149,
+          "fair_over": 572,
+          "fair_under": -572,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.052,
+          "fair_over": 1835,
+          "fair_under": -1835,
+          "L10": "0/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.045,
+          "fair_over": 2139,
+          "fair_under": -2139,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 154.0,
+            "model_raw": 0.3352,
+            "model_prob": 0.3481,
+            "market_prob": 0.3676,
+            "fair_odds": 187,
+            "edge": -0.0194,
+            "edge_at_price": -0.0456,
+            "ev": -0.1157,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.5% before shrink, this book's no-vig 36.8%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +193 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 105.0,
+            "model_raw": 0.3352,
+            "model_prob": 0.3839,
+            "market_prob": 0.4569,
+            "fair_odds": 160,
+            "edge": -0.073,
+            "edge_at_price": -0.1039,
+            "ev": -0.213,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.5% before shrink, this book's no-vig 45.7%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +166 or better.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 133.0,
+            "model_raw": 0.3352,
+            "model_prob": 0.3609,
+            "market_prob": 0.3994,
+            "fair_odds": 177,
+            "edge": -0.0385,
+            "edge_at_price": -0.0683,
+            "ev": -0.1592,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.5% before shrink, this book's no-vig 39.9%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +183 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 150.0,
+            "model_raw": 0.3352,
+            "model_prob": 0.3511,
+            "market_prob": 0.375,
+            "fair_odds": 185,
+            "edge": -0.0239,
+            "edge_at_price": -0.0489,
+            "ev": -0.1222,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.5% before shrink, this book's no-vig 37.5%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +191 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 152.0,
+            "model_raw": 0.3352,
+            "model_prob": 0.3504,
+            "market_prob": 0.3731,
+            "fair_odds": 185,
+            "edge": -0.0228,
+            "edge_at_price": -0.0465,
+            "ev": -0.1171,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.5% before shrink, this book's no-vig 37.3%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (34% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +191 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -210.0,
+            "model_raw": 0.6648,
+            "model_prob": 0.6519,
+            "market_prob": 0.6324,
+            "fair_odds": -187,
+            "edge": 0.0194,
+            "edge_at_price": -0.0256,
+            "ev": -0.0377,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.5% before shrink, this book's no-vig 63.2%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -177 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -138.0,
+            "model_raw": 0.6648,
+            "model_prob": 0.6161,
+            "market_prob": 0.5431,
+            "fair_odds": -160,
+            "edge": 0.073,
+            "edge_at_price": 0.0363,
+            "ev": 0.0626,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.5% before shrink, this book's no-vig 54.3%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -153 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -182.0,
+            "model_raw": 0.6648,
+            "model_prob": 0.6391,
+            "market_prob": 0.6006,
+            "fair_odds": -177,
+            "edge": 0.0385,
+            "edge_at_price": -0.0063,
+            "ev": -0.0097,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.5% before shrink, this book's no-vig 60.1%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -168 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -200.0,
+            "model_raw": 0.6648,
+            "model_prob": 0.6489,
+            "market_prob": 0.625,
+            "fair_odds": -185,
+            "edge": 0.0239,
+            "edge_at_price": -0.0178,
+            "ev": -0.0267,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.5% before shrink, this book's no-vig 62.5%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -175 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -200.0,
+            "model_raw": 0.6648,
+            "model_prob": 0.6496,
+            "market_prob": 0.6269,
+            "fair_odds": -185,
+            "edge": 0.0228,
+            "edge_at_price": -0.017,
+            "ev": -0.0256,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.5% before shrink, this book's no-vig 62.7%.",
+              "Projection 1.07 (Poisson).",
+              "Hit rate over L5 0/5, L10 4/10, L20 6/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (66% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -175 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Allen Graves",
+      "player_id": "5149115",
+      "team": "Toronto Raptors",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 5.5,
+      "projection": 4.42,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "4/10",
+        "L20": "5/20",
+        "all": "6/26"
+      },
+      "recent": [
+        7.0,
+        2.0,
+        3.0,
+        3.0,
+        4.0,
+        8.0,
+        7.0,
+        3.0,
+        9.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 3.5,
+          "p_over": 0.593,
+          "fair_over": -146,
+          "fair_under": 146,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.523,
+          "fair_over": -110,
+          "fair_under": 110,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.44,
+          "fair_over": 127,
+          "fair_under": -127,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.367,
+          "fair_over": 172,
+          "fair_under": -172,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.33,
+          "fair_over": 203,
+          "fair_under": -203,
+          "L10": "4/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.264,
+          "fair_over": 279,
+          "fair_under": -279,
+          "L10": "4/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.249,
+          "fair_over": 302,
+          "fair_under": -302,
+          "L10": "4/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.161,
+          "fair_over": 519,
+          "fair_under": -519,
+          "L10": "2/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.14,
+          "fair_over": 617,
+          "fair_under": -617,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 5.5 reb",
+            "side": "over",
+            "line": 5.5,
+            "odds": -106.0,
+            "model_raw": 0.3299,
+            "model_prob": 0.3903,
+            "market_prob": 0.4808,
+            "fair_odds": 156,
+            "edge": -0.0906,
+            "edge_at_price": -0.1243,
+            "ev": -0.2415,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 33.0% before shrink, this book's no-vig 48.1%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +161 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 5.5 reb",
+            "side": "over",
+            "line": 5.5,
+            "odds": 100.0,
+            "model_raw": 0.3299,
+            "model_prob": 0.3854,
+            "market_prob": 0.4686,
+            "fair_odds": 159,
+            "edge": -0.0832,
+            "edge_at_price": -0.1146,
+            "ev": -0.2293,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 33.0% before shrink, this book's no-vig 46.9%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +165 or better.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 5.5 reb",
+            "side": "over",
+            "line": 5.5,
+            "odds": 104.0,
+            "model_raw": 0.3299,
+            "model_prob": 0.3803,
+            "market_prob": 0.4559,
+            "fair_odds": 163,
+            "edge": -0.0756,
+            "edge_at_price": -0.1099,
+            "ev": -0.2242,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 33.0% before shrink, this book's no-vig 45.6%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +168 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 5.5 reb",
+            "side": "over",
+            "line": 5.5,
+            "odds": 110.0,
+            "model_raw": 0.3299,
+            "model_prob": 0.3763,
+            "market_prob": 0.4459,
+            "fair_odds": 166,
+            "edge": -0.0696,
+            "edge_at_price": -0.0999,
+            "ev": -0.2098,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 33.0% before shrink, this book's no-vig 44.6%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +171 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 5.5 reb",
+            "side": "over",
+            "line": 5.5,
+            "odds": 104.0,
+            "model_raw": 0.3299,
+            "model_prob": 0.3821,
+            "market_prob": 0.4604,
+            "fair_odds": 162,
+            "edge": -0.0783,
+            "edge_at_price": -0.1081,
+            "ev": -0.2205,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 33.0% before shrink, this book's no-vig 46.0%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +167 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 5.5 reb",
+            "side": "under",
+            "line": 5.5,
+            "odds": -125.0,
+            "model_raw": 0.6701,
+            "model_prob": 0.6097,
+            "market_prob": 0.5192,
+            "fair_odds": -156,
+            "edge": 0.0906,
+            "edge_at_price": 0.0542,
+            "ev": 0.0975,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 67.0% before shrink, this book's no-vig 51.9%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -149 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 5.5 reb",
+            "side": "under",
+            "line": 5.5,
+            "odds": -131.0,
+            "model_raw": 0.6701,
+            "model_prob": 0.6146,
+            "market_prob": 0.5314,
+            "fair_odds": -159,
+            "edge": 0.0832,
+            "edge_at_price": 0.0475,
+            "ev": 0.0838,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 67.0% before shrink, this book's no-vig 53.1%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -152 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 5.5 reb",
+            "side": "under",
+            "line": 5.5,
+            "odds": -141.0,
+            "model_raw": 0.6701,
+            "model_prob": 0.6197,
+            "market_prob": 0.5441,
+            "fair_odds": -163,
+            "edge": 0.0756,
+            "edge_at_price": 0.0346,
+            "ev": 0.0592,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 67.0% before shrink, this book's no-vig 54.4%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -155 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 5.5 reb",
+            "side": "under",
+            "line": 5.5,
+            "odds": -145.0,
+            "model_raw": 0.6701,
+            "model_prob": 0.6237,
+            "market_prob": 0.5541,
+            "fair_odds": -166,
+            "edge": 0.0696,
+            "edge_at_price": 0.0319,
+            "ev": 0.0539,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 67.0% before shrink, this book's no-vig 55.4%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -157 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 5.5 reb",
+            "side": "under",
+            "line": 5.5,
+            "odds": -135.0,
+            "model_raw": 0.6701,
+            "model_prob": 0.6179,
+            "market_prob": 0.5396,
+            "fair_odds": -162,
+            "edge": 0.0783,
+            "edge_at_price": 0.0434,
+            "ev": 0.0756,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 67.0% before shrink, this book's no-vig 54.0%.",
+              "Projection 4.42 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 5/20, all 6/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -154 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Allen Graves",
+      "player_id": "5149115",
+      "team": "Toronto Raptors",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 10.5,
+      "projection": 6.87,
+      "hit_rates": {
+        "L5": "0/5",
+        "L10": "2/10",
+        "L20": "4/20",
+        "all": "5/26"
+      },
+      "recent": [
+        4.0,
+        7.0,
+        0.0,
+        2.0,
+        0.0,
+        25.0,
+        12.0,
+        7.0,
+        9.0,
+        7.0
+      ],
+      "ladder": [
+        {
+          "line": 8.5,
+          "p_over": 0.282,
+          "fair_over": 255,
+          "fair_under": -255,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.208,
+          "fair_over": 380,
+          "fair_under": -380,
+          "L10": "2/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.189,
+          "fair_over": 428,
+          "fair_under": -428,
+          "L10": "2/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.15,
+          "fair_over": 567,
+          "fair_under": -567,
+          "L10": "2/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.146,
+          "fair_over": 586,
+          "fair_under": -586,
+          "L10": "2/10"
+        },
+        {
+          "line": 11.0,
+          "p_over": 0.12,
+          "fair_over": 734,
+          "fair_under": -734,
+          "L10": "2/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.119,
+          "fair_over": 743,
+          "fair_under": -743,
+          "L10": "2/10"
+        },
+        {
+          "line": 12.0,
+          "p_over": 0.079,
+          "fair_over": 1158,
+          "fair_under": -1158,
+          "L10": "1/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.074,
+          "fair_over": 1255,
+          "fair_under": -1255,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 10.5 pts",
+            "side": "over",
+            "line": 10.5,
+            "odds": -115.0,
+            "model_raw": 0.1458,
+            "model_prob": 0.2891,
+            "market_prob": 0.5042,
+            "fair_odds": 246,
+            "edge": -0.215,
+            "edge_at_price": -0.2457,
+            "ev": -0.4594,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 10.5: 14.6% before shrink, this book's no-vig 50.4%.",
+              "Projection 6.87 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +253 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Over 10.5 pts",
+            "side": "over",
+            "line": 10.5,
+            "odds": 135.0,
+            "model_raw": 0.1458,
+            "model_prob": 0.2468,
+            "market_prob": 0.3983,
+            "fair_odds": 305,
+            "edge": -0.1515,
+            "edge_at_price": -0.1787,
+            "ev": -0.42,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 10.5: 14.6% before shrink, this book's no-vig 39.8%.",
+              "Projection 6.87 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (15% vs 40%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +313 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 10.5 pts",
+            "side": "under",
+            "line": 10.5,
+            "odds": -111.0,
+            "model_raw": 0.8542,
+            "model_prob": 0.7109,
+            "market_prob": 0.4958,
+            "fair_odds": -246,
+            "edge": 0.215,
+            "edge_at_price": 0.1848,
+            "ev": 0.3513,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 10.5: 85.4% before shrink, this book's no-vig 49.6%.",
+              "Projection 6.87 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -230 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Allen Graves Under 10.5 pts",
+            "side": "under",
+            "line": 10.5,
+            "odds": -180.0,
+            "model_raw": 0.8542,
+            "model_prob": 0.7532,
+            "market_prob": 0.6017,
+            "fair_odds": -305,
+            "edge": 0.1515,
+            "edge_at_price": 0.1103,
+            "ev": 0.1716,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 10.5: 85.4% before shrink, this book's no-vig 60.2%.",
+              "Projection 6.87 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 4/20, all 5/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (85% vs 60%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -282 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -1146,91 +1683,91 @@
       "player": "Brandin Podziemski",
       "player_id": "4709138",
       "team": "Golden State Warriors",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 15.5,
-      "projection": 17.56,
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 3.5,
+      "projection": 4.07,
       "hit_rates": {
-        "L5": "3/5",
+        "L5": "4/5",
         "L10": "7/10",
         "L20": "11/20",
         "all": "14/24"
       },
       "recent": [
-        26.0,
         4.0,
-        24.0,
-        23.0,
-        12.0,
-        21.0,
-        24.0,
-        16.0,
-        13.0,
-        18.0
+        5.0,
+        6.0,
+        7.0,
+        1.0,
+        5.0,
+        2.0,
+        4.0,
+        6.0,
+        2.0
       ],
       "ladder": [
         {
-          "line": 11.5,
-          "p_over": 0.826,
-          "fair_over": -475,
-          "fair_under": 475,
+          "line": 1.5,
+          "p_over": 0.885,
+          "fair_over": -773,
+          "fair_under": 773,
           "L10": "9/10"
         },
         {
-          "line": 12.5,
-          "p_over": 0.769,
-          "fair_over": -333,
-          "fair_under": 333,
-          "L10": "8/10"
-        },
-        {
-          "line": 13.5,
-          "p_over": 0.709,
-          "fair_over": -244,
-          "fair_under": 244,
+          "line": 2.0,
+          "p_over": 0.864,
+          "fair_over": -638,
+          "fair_under": 638,
           "L10": "7/10"
         },
         {
-          "line": 14.5,
-          "p_over": 0.675,
-          "fair_over": -208,
-          "fair_under": 208,
+          "line": 2.5,
+          "p_over": 0.735,
+          "fair_over": -278,
+          "fair_under": 278,
           "L10": "7/10"
         },
         {
-          "line": 15.5,
-          "p_over": 0.638,
-          "fair_over": -177,
-          "fair_under": 177,
+          "line": 3.0,
+          "p_over": 0.7,
+          "fair_over": -233,
+          "fair_under": 233,
           "L10": "7/10"
         },
         {
-          "line": 16.5,
-          "p_over": 0.571,
-          "fair_over": -133,
-          "fair_under": 133,
-          "L10": "6/10"
+          "line": 3.5,
+          "p_over": 0.61,
+          "fair_over": -157,
+          "fair_under": 157,
+          "L10": "7/10"
         },
         {
-          "line": 17.5,
-          "p_over": 0.532,
-          "fair_over": -113,
-          "fair_under": 113,
-          "L10": "6/10"
-        },
-        {
-          "line": 18.5,
-          "p_over": 0.463,
-          "fair_over": 116,
-          "fair_under": -116,
+          "line": 4.0,
+          "p_over": 0.521,
+          "fair_over": -109,
+          "fair_under": 109,
           "L10": "5/10"
         },
         {
-          "line": 19.5,
-          "p_over": 0.424,
-          "fair_over": 136,
-          "fair_under": -136,
+          "line": 4.5,
+          "p_over": 0.425,
+          "fair_over": 135,
+          "fair_under": -135,
           "L10": "5/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.315,
+          "fair_over": 218,
+          "fair_under": -218,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.264,
+          "fair_over": 280,
+          "fair_under": -280,
+          "L10": "3/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1238,66 +1775,162 @@
       "status": null,
       "sides": {
         "over": {
-          "draftkings": {
+          "fanduel": {
             "market": "Prop",
-            "selection": "Brandin Podziemski Over 15.5 pts",
+            "selection": "Brandin Podziemski Over 3.5 ast",
             "side": "over",
-            "line": 15.5,
-            "odds": -110.0,
-            "model_raw": 0.6384,
-            "model_prob": 0.5809,
-            "market_prob": 0.4948,
-            "fair_odds": -139,
-            "edge": 0.0862,
-            "edge_at_price": 0.0571,
-            "ev": 0.1091,
+            "line": 3.5,
+            "odds": -158.0,
+            "model_raw": 0.6104,
+            "model_prob": 0.5949,
+            "market_prob": 0.5717,
+            "fair_odds": -147,
+            "edge": 0.0232,
+            "edge_at_price": -0.0175,
+            "ev": -0.0285,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 15.5: 63.8% before shrink, this book's no-vig 49.5%.",
-              "Projection 17.56 (Normal(sd 6.6)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
+              "Model over 3.5: 61.0% before shrink, this book's no-vig 57.2%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -132 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at -140 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 3.5 ast",
+            "side": "over",
+            "line": 3.5,
+            "odds": -146.0,
+            "model_raw": 0.6104,
+            "model_prob": 0.5882,
+            "market_prob": 0.5548,
+            "fair_odds": -143,
+            "edge": 0.0333,
+            "edge_at_price": -0.0053,
+            "ev": -0.009,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 61.0% before shrink, this book's no-vig 55.5%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -136 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 3.5 ast",
+            "side": "over",
+            "line": 3.5,
+            "odds": -190.0,
+            "model_raw": 0.6104,
+            "model_prob": 0.6127,
+            "market_prob": 0.6161,
+            "fair_odds": -158,
+            "edge": -0.0034,
+            "edge_at_price": -0.0425,
+            "ev": -0.0648,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 61.0% before shrink, this book's no-vig 61.6%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -150 or better.",
             "proven": false
           }
         },
         "under": {
-          "draftkings": {
+          "fanduel": {
             "market": "Prop",
-            "selection": "Brandin Podziemski Under 15.5 pts",
+            "selection": "Brandin Podziemski Under 3.5 ast",
             "side": "under",
-            "line": 15.5,
-            "odds": -115.0,
-            "model_raw": 0.3616,
-            "model_prob": 0.4191,
-            "market_prob": 0.5052,
-            "fair_odds": 139,
-            "edge": -0.0862,
-            "edge_at_price": -0.1158,
-            "ev": -0.2166,
+            "line": 3.5,
+            "odds": 118.0,
+            "model_raw": 0.3896,
+            "model_prob": 0.4051,
+            "market_prob": 0.4283,
+            "fair_odds": 147,
+            "edge": -0.0232,
+            "edge_at_price": -0.0537,
+            "ev": -0.117,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 15.5: 36.2% before shrink, this book's no-vig 50.5%.",
-              "Projection 17.56 (Normal(sd 6.6)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
+              "Model under 3.5: 39.0% before shrink, this book's no-vig 42.8%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +143 or better.",
+            "next_step": "Pass. Only interesting at +152 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 3.5 ast",
+            "side": "under",
+            "line": 3.5,
+            "odds": 110.0,
+            "model_raw": 0.3896,
+            "model_prob": 0.4118,
+            "market_prob": 0.4452,
+            "fair_odds": 143,
+            "edge": -0.0333,
+            "edge_at_price": -0.0644,
+            "ev": -0.1352,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 39.0% before shrink, this book's no-vig 44.5%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +148 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 3.5 ast",
+            "side": "under",
+            "line": 3.5,
+            "odds": 145.0,
+            "model_raw": 0.3896,
+            "model_prob": 0.3873,
+            "market_prob": 0.3839,
+            "fair_odds": 158,
+            "edge": 0.0034,
+            "edge_at_price": -0.0209,
+            "ev": -0.0511,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 39.0% before shrink, this book's no-vig 38.4%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +163 or better.",
             "proven": false
           }
         }
@@ -1399,6 +2032,37 @@
       "status": null,
       "sides": {
         "over": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 142.0,
+            "model_raw": 0.6291,
+            "model_prob": 0.5318,
+            "market_prob": 0.3859,
+            "fair_odds": -114,
+            "edge": 0.1459,
+            "edge_at_price": 0.1186,
+            "ev": 0.287,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 62.9% before shrink, this book's no-vig 38.6%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (63% vs 39%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -109 or better and re-check injuries near start.",
+            "proven": false
+          },
           "draftkings": {
             "market": "Prop",
             "selection": "Brandin Podziemski Over 2.5 threes",
@@ -1429,9 +2093,131 @@
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Monitor only; if anything, wait for -118 or better and re-check injuries near start.",
             "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 115.0,
+            "model_raw": 0.6291,
+            "model_prob": 0.5504,
+            "market_prob": 0.4323,
+            "fair_odds": -122,
+            "edge": 0.1181,
+            "edge_at_price": 0.0852,
+            "ev": 0.1833,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 62.9% before shrink, this book's no-vig 43.2%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (63% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -117 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 140.0,
+            "model_raw": 0.6291,
+            "model_prob": 0.5338,
+            "market_prob": 0.3909,
+            "fair_odds": -115,
+            "edge": 0.1429,
+            "edge_at_price": 0.1172,
+            "ev": 0.2812,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 62.9% before shrink, this book's no-vig 39.1%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (63% vs 39%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -110 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 144.0,
+            "model_raw": 0.6291,
+            "model_prob": 0.5316,
+            "market_prob": 0.3853,
+            "fair_odds": -113,
+            "edge": 0.1463,
+            "edge_at_price": 0.1217,
+            "ev": 0.297,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 62.9% before shrink, this book's no-vig 38.5%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (63% vs 39%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -109 or better and re-check injuries near start.",
+            "proven": false
           }
         },
         "under": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -192.0,
+            "model_raw": 0.3709,
+            "model_prob": 0.4682,
+            "market_prob": 0.6141,
+            "fair_odds": 114,
+            "edge": -0.1459,
+            "edge_at_price": -0.1894,
+            "ev": -0.288,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 37.1% before shrink, this book's no-vig 61.4%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 61%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +118 or better.",
+            "proven": false
+          },
           "draftkings": {
             "market": "Prop",
             "selection": "Brandin Podziemski Under 2.5 threes",
@@ -1459,6 +2245,93 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +127 or better.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -157.0,
+            "model_raw": 0.3709,
+            "model_prob": 0.4496,
+            "market_prob": 0.5677,
+            "fair_odds": 122,
+            "edge": -0.1181,
+            "edge_at_price": -0.1613,
+            "ev": -0.264,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 37.1% before shrink, this book's no-vig 56.8%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 57%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +127 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -185.0,
+            "model_raw": 0.3709,
+            "model_prob": 0.4662,
+            "market_prob": 0.6091,
+            "fair_odds": 115,
+            "edge": -0.1429,
+            "edge_at_price": -0.183,
+            "ev": -0.2819,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 37.1% before shrink, this book's no-vig 60.9%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 61%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +119 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -189.0,
+            "model_raw": 0.3709,
+            "model_prob": 0.4684,
+            "market_prob": 0.6147,
+            "fair_odds": 113,
+            "edge": -0.1463,
+            "edge_at_price": -0.1855,
+            "ev": -0.2837,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 37.1% before shrink, this book's no-vig 61.5%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 3/5, L10 8/10, L20 13/20, all 15/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 61%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +118 or better.",
             "proven": false
           }
         }
@@ -1585,6 +2458,32 @@
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Pass. Only interesting at -105 or better.",
             "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": -160.0,
+            "model_raw": 0.531,
+            "model_prob": 0.5487,
+            "market_prob": 0.5752,
+            "fair_odds": -122,
+            "edge": -0.0265,
+            "edge_at_price": -0.0667,
+            "ev": -0.1084,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 53.1% before shrink, this book's no-vig 57.5%.",
+              "Projection 4.93 (Poisson).",
+              "Hit rate over L5 4/5, L10 5/10, L20 10/20, all 13/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -116 or better.",
+            "proven": false
           }
         },
         "under": {
@@ -1613,6 +2512,32 @@
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +114 or better.",
             "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": 120.0,
+            "model_raw": 0.469,
+            "model_prob": 0.4513,
+            "market_prob": 0.4248,
+            "fair_odds": 122,
+            "edge": 0.0265,
+            "edge_at_price": -0.0032,
+            "ev": -0.0071,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 46.9% before shrink, this book's no-vig 42.5%.",
+              "Projection 4.93 (Poisson).",
+              "Hit rate over L5 4/5, L10 5/10, L20 10/20, all 13/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +126 or better.",
+            "proven": false
           }
         }
       }
@@ -1621,91 +2546,91 @@
       "player": "Brandin Podziemski",
       "player_id": "4709138",
       "team": "Golden State Warriors",
-      "stat": "ast",
-      "stat_label": "Assists",
-      "line": 3.5,
-      "projection": 4.07,
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 15.5,
+      "projection": 17.56,
       "hit_rates": {
-        "L5": "4/5",
+        "L5": "3/5",
         "L10": "7/10",
         "L20": "11/20",
         "all": "14/24"
       },
       "recent": [
+        26.0,
         4.0,
-        5.0,
-        6.0,
-        7.0,
-        1.0,
-        5.0,
-        2.0,
-        4.0,
-        6.0,
-        2.0
+        24.0,
+        23.0,
+        12.0,
+        21.0,
+        24.0,
+        16.0,
+        13.0,
+        18.0
       ],
       "ladder": [
         {
-          "line": 1.5,
-          "p_over": 0.885,
-          "fair_over": -773,
-          "fair_under": 773,
+          "line": 11.5,
+          "p_over": 0.826,
+          "fair_over": -475,
+          "fair_under": 475,
           "L10": "9/10"
         },
         {
-          "line": 2.0,
-          "p_over": 0.864,
-          "fair_over": -638,
-          "fair_under": 638,
+          "line": 12.5,
+          "p_over": 0.769,
+          "fair_over": -333,
+          "fair_under": 333,
+          "L10": "8/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.709,
+          "fair_over": -244,
+          "fair_under": 244,
           "L10": "7/10"
         },
         {
-          "line": 2.5,
-          "p_over": 0.735,
-          "fair_over": -278,
-          "fair_under": 278,
+          "line": 14.5,
+          "p_over": 0.675,
+          "fair_over": -208,
+          "fair_under": 208,
           "L10": "7/10"
         },
         {
-          "line": 3.0,
-          "p_over": 0.7,
-          "fair_over": -233,
-          "fair_under": 233,
+          "line": 15.5,
+          "p_over": 0.638,
+          "fair_over": -177,
+          "fair_under": 177,
           "L10": "7/10"
         },
         {
-          "line": 3.5,
-          "p_over": 0.61,
-          "fair_over": -157,
-          "fair_under": 157,
-          "L10": "7/10"
+          "line": 16.5,
+          "p_over": 0.571,
+          "fair_over": -133,
+          "fair_under": 133,
+          "L10": "6/10"
         },
         {
-          "line": 4.0,
-          "p_over": 0.521,
-          "fair_over": -109,
-          "fair_under": 109,
+          "line": 17.5,
+          "p_over": 0.532,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "6/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.463,
+          "fair_over": 116,
+          "fair_under": -116,
           "L10": "5/10"
         },
         {
-          "line": 4.5,
-          "p_over": 0.425,
-          "fair_over": 135,
-          "fair_under": -135,
+          "line": 19.5,
+          "p_over": 0.424,
+          "fair_over": 136,
+          "fair_under": -136,
           "L10": "5/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.315,
-          "fair_over": 218,
-          "fair_under": -218,
-          "L10": "3/10"
-        },
-        {
-          "line": 5.5,
-          "p_over": 0.264,
-          "fair_over": 280,
-          "fair_under": -280,
-          "L10": "3/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1715,56 +2640,124 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandin Podziemski Over 3.5 ast",
+            "selection": "Brandin Podziemski Over 15.5 pts",
             "side": "over",
-            "line": 3.5,
-            "odds": -146.0,
-            "model_raw": 0.6104,
-            "model_prob": 0.5882,
-            "market_prob": 0.5548,
-            "fair_odds": -143,
-            "edge": 0.0333,
-            "edge_at_price": -0.0053,
-            "ev": -0.009,
+            "line": 15.5,
+            "odds": -110.0,
+            "model_raw": 0.6384,
+            "model_prob": 0.5809,
+            "market_prob": 0.4948,
+            "fair_odds": -139,
+            "edge": 0.0862,
+            "edge_at_price": 0.0571,
+            "ev": 0.1091,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 61.0% before shrink, this book's no-vig 55.5%.",
-              "Projection 4.07 (Poisson).",
-              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+              "Model over 15.5: 63.8% before shrink, this book's no-vig 49.5%.",
+              "Projection 17.56 (Normal(sd 6.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
             ],
             "flags": [],
-            "caution": [],
+            "caution": [
+              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -136 or better.",
+            "next_step": "Monitor only; if anything, wait for -132 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 15.5 pts",
+            "side": "over",
+            "line": 15.5,
+            "odds": 110.0,
+            "model_raw": 0.6384,
+            "model_prob": 0.5614,
+            "market_prob": 0.4459,
+            "fair_odds": -128,
+            "edge": 0.1155,
+            "edge_at_price": 0.0852,
+            "ev": 0.1789,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 15.5: 63.8% before shrink, this book's no-vig 44.6%.",
+              "Projection 17.56 (Normal(sd 6.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (64% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (64% vs 45%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -122 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandin Podziemski Under 3.5 ast",
+            "selection": "Brandin Podziemski Under 15.5 pts",
             "side": "under",
-            "line": 3.5,
-            "odds": 110.0,
-            "model_raw": 0.3896,
-            "model_prob": 0.4118,
-            "market_prob": 0.4452,
-            "fair_odds": 143,
-            "edge": -0.0333,
-            "edge_at_price": -0.0644,
-            "ev": -0.1352,
+            "line": 15.5,
+            "odds": -115.0,
+            "model_raw": 0.3616,
+            "model_prob": 0.4191,
+            "market_prob": 0.5052,
+            "fair_odds": 139,
+            "edge": -0.0862,
+            "edge_at_price": -0.1158,
+            "ev": -0.2166,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 39.0% before shrink, this book's no-vig 44.5%.",
-              "Projection 4.07 (Poisson).",
-              "Hit rate over L5 4/5, L10 7/10, L20 11/20, all 14/24."
+              "Model under 15.5: 36.2% before shrink, this book's no-vig 50.5%.",
+              "Projection 17.56 (Normal(sd 6.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
             ],
             "flags": [],
-            "caution": [],
+            "caution": [
+              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +148 or better.",
+            "next_step": "Pass. Only interesting at +143 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 15.5 pts",
+            "side": "under",
+            "line": 15.5,
+            "odds": -145.0,
+            "model_raw": 0.3616,
+            "model_prob": 0.4386,
+            "market_prob": 0.5541,
+            "fair_odds": 128,
+            "edge": -0.1155,
+            "edge_at_price": -0.1532,
+            "ev": -0.2589,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 15.5: 36.2% before shrink, this book's no-vig 55.4%.",
+              "Projection 17.56 (Normal(sd 6.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/24."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (36% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (36% vs 55%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +133 or better.",
             "proven": false
           }
         }
@@ -1866,6 +2859,32 @@
       "status": null,
       "sides": {
         "over": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 24.5 pra",
+            "side": "over",
+            "line": 24.5,
+            "odds": -112.0,
+            "model_raw": 0.6078,
+            "model_prob": 0.5623,
+            "market_prob": 0.4939,
+            "fair_odds": -128,
+            "edge": 0.0683,
+            "edge_at_price": 0.034,
+            "ev": 0.0643,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 60.8% before shrink, this book's no-vig 49.4%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -123 or better (current -112); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
           "draftkings": {
             "market": "Prop",
             "selection": "Brandin Podziemski Over 24.5 pra",
@@ -1891,9 +2910,113 @@
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Playable at -124 or better (current -114); re-check injuries/line 60 min before start.",
             "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 24.5 pra",
+            "side": "over",
+            "line": 24.5,
+            "odds": -115.0,
+            "model_raw": 0.6078,
+            "model_prob": 0.5635,
+            "market_prob": 0.497,
+            "fair_odds": -129,
+            "edge": 0.0665,
+            "edge_at_price": 0.0286,
+            "ev": 0.0535,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 60.8% before shrink, this book's no-vig 49.7%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -123 or better (current -115); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 24.5 pra",
+            "side": "over",
+            "line": 24.5,
+            "odds": -110.0,
+            "model_raw": 0.6078,
+            "model_prob": 0.5606,
+            "market_prob": 0.4899,
+            "fair_odds": -128,
+            "edge": 0.0708,
+            "edge_at_price": 0.0368,
+            "ev": 0.0703,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 60.8% before shrink, this book's no-vig 49.0%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -122 or better (current -110); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Over 24.5 pra",
+            "side": "over",
+            "line": 24.5,
+            "odds": -109.0,
+            "model_raw": 0.6078,
+            "model_prob": 0.5606,
+            "market_prob": 0.4897,
+            "fair_odds": -128,
+            "edge": 0.0708,
+            "edge_at_price": 0.039,
+            "ev": 0.0749,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 60.8% before shrink, this book's no-vig 49.0%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -122 or better (current -109); re-check injuries/line 60 min before start.",
+            "proven": false
           }
         },
         "under": {
+          "fanduel": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 24.5 pra",
+            "side": "under",
+            "line": 24.5,
+            "odds": -118.0,
+            "model_raw": 0.3922,
+            "model_prob": 0.4377,
+            "market_prob": 0.5061,
+            "fair_odds": 128,
+            "edge": -0.0683,
+            "edge_at_price": -0.1035,
+            "ev": -0.1913,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 39.2% before shrink, this book's no-vig 50.6%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +133 or better.",
+            "proven": false
+          },
           "draftkings": {
             "market": "Prop",
             "selection": "Brandin Podziemski Under 24.5 pra",
@@ -1919,6 +3042,84 @@
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +134 or better.",
             "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 24.5 pra",
+            "side": "under",
+            "line": 24.5,
+            "odds": -118.0,
+            "model_raw": 0.3922,
+            "model_prob": 0.4365,
+            "market_prob": 0.503,
+            "fair_odds": 129,
+            "edge": -0.0665,
+            "edge_at_price": -0.1048,
+            "ev": -0.1936,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 39.2% before shrink, this book's no-vig 50.3%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +134 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 24.5 pra",
+            "side": "under",
+            "line": 24.5,
+            "odds": -120.0,
+            "model_raw": 0.3922,
+            "model_prob": 0.4394,
+            "market_prob": 0.5101,
+            "fair_odds": 128,
+            "edge": -0.0708,
+            "edge_at_price": -0.1061,
+            "ev": -0.1945,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 39.2% before shrink, this book's no-vig 51.0%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +132 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Brandin Podziemski Under 24.5 pra",
+            "side": "under",
+            "line": 24.5,
+            "odds": -119.0,
+            "model_raw": 0.3922,
+            "model_prob": 0.4394,
+            "market_prob": 0.5103,
+            "fair_odds": 128,
+            "edge": -0.0708,
+            "edge_at_price": -0.104,
+            "ev": -0.1913,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 39.2% before shrink, this book's no-vig 51.0%.",
+              "Projection 26.56 (Normal(sd 6.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 12/24."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +132 or better.",
+            "proven": false
           }
         }
       }
@@ -1927,156 +3128,156 @@
       "player": "Draymond Green",
       "player_id": "6589",
       "team": "Golden State Warriors",
-      "stat": "pts",
-      "stat_label": "Points",
+      "stat": "ast",
+      "stat_label": "Assists",
       "line": 5.5,
-      "projection": 4.72,
+      "projection": 5.2,
       "hit_rates": {
-        "L5": "3/5",
-        "L10": "5/10",
-        "L20": "6/20",
-        "all": "6/21"
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "11/20",
+        "all": "12/21"
       },
       "recent": [
-        0.0,
-        10.0,
         5.0,
         7.0,
-        6.0,
-        3.0,
-        6.0,
         9.0,
+        1.0,
+        2.0,
+        2.0,
+        11.0,
         3.0,
-        2.0
+        2.0,
+        5.0
       ],
       "ladder": [
         {
           "line": 3.5,
-          "p_over": 0.655,
-          "fair_over": -190,
-          "fair_under": 190,
-          "L10": "6/10"
+          "p_over": 0.67,
+          "fair_over": -203,
+          "fair_under": 203,
+          "L10": "5/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.609,
-          "fair_over": -156,
-          "fair_under": 156,
-          "L10": "6/10"
+          "p_over": 0.639,
+          "fair_over": -177,
+          "fair_under": 177,
+          "L10": "5/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.535,
-          "fair_over": -115,
-          "fair_under": 115,
-          "L10": "6/10"
+          "p_over": 0.561,
+          "fair_over": -128,
+          "fair_under": 128,
+          "L10": "5/10"
         },
         {
           "line": 5.0,
-          "p_over": 0.454,
-          "fair_over": 120,
-          "fair_under": -120,
-          "L10": "5/10"
+          "p_over": 0.47,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "3/10"
         },
         {
           "line": 5.5,
-          "p_over": 0.392,
-          "fair_over": 155,
-          "fair_under": -155,
-          "L10": "5/10"
+          "p_over": 0.389,
+          "fair_over": 157,
+          "fair_under": -157,
+          "L10": "3/10"
         },
         {
           "line": 6.0,
-          "p_over": 0.289,
-          "fair_over": 246,
-          "fair_under": -246,
+          "p_over": 0.322,
+          "fair_over": 211,
+          "fair_under": -211,
           "L10": "3/10"
         },
         {
           "line": 6.5,
-          "p_over": 0.245,
-          "fair_over": 308,
-          "fair_under": -308,
+          "p_over": 0.291,
+          "fair_over": 244,
+          "fair_under": -244,
           "L10": "3/10"
         },
         {
           "line": 7.0,
-          "p_over": 0.171,
-          "fair_over": 485,
-          "fair_under": -485,
+          "p_over": 0.209,
+          "fair_over": 378,
+          "fair_under": -378,
           "L10": "2/10"
         },
         {
           "line": 7.5,
-          "p_over": 0.156,
-          "fair_over": 541,
-          "fair_under": -541,
+          "p_over": 0.188,
+          "fair_over": 431,
+          "fair_under": -431,
           "L10": "2/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "status": "Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Draymond Green Over 5.5 pts",
+            "selection": "Draymond Green Over 5.5 ast",
             "side": "over",
             "line": 5.5,
-            "odds": -106.0,
-            "model_raw": 0.3925,
-            "model_prob": 0.4297,
-            "market_prob": 0.4854,
-            "fair_odds": 133,
-            "edge": -0.0558,
-            "edge_at_price": -0.0849,
-            "ev": -0.165,
+            "odds": -115.0,
+            "model_raw": 0.3892,
+            "model_prob": 0.4339,
+            "market_prob": 0.501,
+            "fair_odds": 130,
+            "edge": -0.0671,
+            "edge_at_price": -0.101,
+            "ev": -0.1887,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 5.5: 39.2% before shrink, this book's no-vig 48.5%.",
-              "Projection 4.72 (Poisson).",
-              "Hit rate over L5 3/5, L10 5/10, L20 6/20, all 6/21."
+              "Model over 5.5: 38.9% before shrink, this book's no-vig 50.1%.",
+              "Projection 5.2 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 11/20, all 12/21."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +137 or better.",
+            "next_step": "Pass. Only interesting at +135 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Draymond Green Under 5.5 pts",
+            "selection": "Draymond Green Under 5.5 ast",
             "side": "under",
             "line": 5.5,
-            "odds": -120.0,
-            "model_raw": 0.6075,
-            "model_prob": 0.5703,
-            "market_prob": 0.5146,
-            "fair_odds": -133,
-            "edge": 0.0558,
-            "edge_at_price": 0.0249,
-            "ev": 0.0456,
+            "odds": -114.0,
+            "model_raw": 0.6108,
+            "model_prob": 0.5661,
+            "market_prob": 0.499,
+            "fair_odds": -130,
+            "edge": 0.0671,
+            "edge_at_price": 0.0334,
+            "ev": 0.0626,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 5.5: 60.8% before shrink, this book's no-vig 51.5%.",
-              "Projection 4.72 (Poisson).",
-              "Hit rate over L5 3/5, L10 5/10, L20 6/20, all 6/21."
+              "Model under 5.5: 61.1% before shrink, this book's no-vig 49.9%.",
+              "Projection 5.2 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 11/20, all 12/21."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-              "downgraded Medium -> Low",
-              "downgraded Medium -> Low"
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+              "downgraded High -> Medium",
+              "downgraded High -> Low"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -127 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -2154,7 +3355,7 @@
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "status": "Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "sides": {
         "over": {
           "draftkings": {
@@ -2179,7 +3380,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Pass. Only interesting at -123 or better.",
@@ -2209,7 +3410,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +133 or better.",
@@ -2311,7 +3512,7 @@
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "status": "Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "sides": {
         "over": {
           "draftkings": {
@@ -2336,7 +3537,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Pass. Only interesting at +111 or better.",
@@ -2366,7 +3567,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at -102 or better.",
@@ -2379,156 +3580,156 @@
       "player": "Draymond Green",
       "player_id": "6589",
       "team": "Golden State Warriors",
-      "stat": "ast",
-      "stat_label": "Assists",
+      "stat": "pts",
+      "stat_label": "Points",
       "line": 5.5,
-      "projection": 5.2,
+      "projection": 4.72,
       "hit_rates": {
-        "L5": "2/5",
-        "L10": "3/10",
-        "L20": "11/20",
-        "all": "12/21"
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "6/20",
+        "all": "6/21"
       },
       "recent": [
+        0.0,
+        10.0,
         5.0,
         7.0,
-        9.0,
-        1.0,
-        2.0,
-        2.0,
-        11.0,
+        6.0,
         3.0,
-        2.0,
-        5.0
+        6.0,
+        9.0,
+        3.0,
+        2.0
       ],
       "ladder": [
         {
           "line": 3.5,
-          "p_over": 0.67,
-          "fair_over": -203,
-          "fair_under": 203,
-          "L10": "5/10"
+          "p_over": 0.655,
+          "fair_over": -190,
+          "fair_under": 190,
+          "L10": "6/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.639,
-          "fair_over": -177,
-          "fair_under": 177,
-          "L10": "5/10"
+          "p_over": 0.609,
+          "fair_over": -156,
+          "fair_under": 156,
+          "L10": "6/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.561,
-          "fair_over": -128,
-          "fair_under": 128,
-          "L10": "5/10"
+          "p_over": 0.535,
+          "fair_over": -115,
+          "fair_under": 115,
+          "L10": "6/10"
         },
         {
           "line": 5.0,
-          "p_over": 0.47,
-          "fair_over": 113,
-          "fair_under": -113,
-          "L10": "3/10"
+          "p_over": 0.454,
+          "fair_over": 120,
+          "fair_under": -120,
+          "L10": "5/10"
         },
         {
           "line": 5.5,
-          "p_over": 0.389,
-          "fair_over": 157,
-          "fair_under": -157,
-          "L10": "3/10"
+          "p_over": 0.392,
+          "fair_over": 155,
+          "fair_under": -155,
+          "L10": "5/10"
         },
         {
           "line": 6.0,
-          "p_over": 0.322,
-          "fair_over": 211,
-          "fair_under": -211,
+          "p_over": 0.289,
+          "fair_over": 246,
+          "fair_under": -246,
           "L10": "3/10"
         },
         {
           "line": 6.5,
-          "p_over": 0.291,
-          "fair_over": 244,
-          "fair_under": -244,
+          "p_over": 0.245,
+          "fair_over": 308,
+          "fair_under": -308,
           "L10": "3/10"
         },
         {
           "line": 7.0,
-          "p_over": 0.209,
-          "fair_over": 378,
-          "fair_under": -378,
+          "p_over": 0.171,
+          "fair_over": 485,
+          "fair_under": -485,
           "L10": "2/10"
         },
         {
           "line": 7.5,
-          "p_over": 0.188,
-          "fair_over": 431,
-          "fair_under": -431,
+          "p_over": 0.156,
+          "fair_over": 541,
+          "fair_under": -541,
           "L10": "2/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "status": "Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Draymond Green Over 5.5 ast",
+            "selection": "Draymond Green Over 5.5 pts",
             "side": "over",
             "line": 5.5,
-            "odds": -115.0,
-            "model_raw": 0.3892,
-            "model_prob": 0.4339,
-            "market_prob": 0.501,
-            "fair_odds": 130,
-            "edge": -0.0671,
-            "edge_at_price": -0.101,
-            "ev": -0.1887,
+            "odds": -106.0,
+            "model_raw": 0.3925,
+            "model_prob": 0.4297,
+            "market_prob": 0.4854,
+            "fair_odds": 133,
+            "edge": -0.0558,
+            "edge_at_price": -0.0849,
+            "ev": -0.165,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 5.5: 38.9% before shrink, this book's no-vig 50.1%.",
-              "Projection 5.2 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 11/20, all 12/21."
+              "Model over 5.5: 39.2% before shrink, this book's no-vig 48.5%.",
+              "Projection 4.72 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 6/20, all 6/21."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +135 or better.",
+            "next_step": "Pass. Only interesting at +137 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Draymond Green Under 5.5 ast",
+            "selection": "Draymond Green Under 5.5 pts",
             "side": "under",
             "line": 5.5,
-            "odds": -114.0,
-            "model_raw": 0.6108,
-            "model_prob": 0.5661,
-            "market_prob": 0.499,
-            "fair_odds": -130,
-            "edge": 0.0671,
-            "edge_at_price": 0.0334,
-            "ev": 0.0626,
+            "odds": -120.0,
+            "model_raw": 0.6075,
+            "model_prob": 0.5703,
+            "market_prob": 0.5146,
+            "fair_odds": -133,
+            "edge": 0.0558,
+            "edge_at_price": 0.0249,
+            "ev": 0.0456,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 5.5: 61.1% before shrink, this book's no-vig 49.9%.",
-              "Projection 5.2 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 11/20, all 12/21."
+              "Model under 5.5: 60.8% before shrink, this book's no-vig 51.5%.",
+              "Projection 4.72 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 6/20, all 6/21."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-              "downgraded High -> Medium",
-              "downgraded High -> Low"
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -127 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -2627,7 +3828,7 @@
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "status": "Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "sides": {
         "over": {
           "draftkings": {
@@ -2652,7 +3853,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports."
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors."
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
             "next_step": "Pass. Only interesting at +119 or better.",
@@ -2682,7 +3883,7 @@
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+              "injury news: listed Out: Green (abdomen) has been ruled out for Friday's game against the Raptors.",
               "downgraded Medium -> Low",
               "downgraded Medium -> Low"
             ],
@@ -2697,91 +3898,91 @@
       "player": "Immanuel Quickley",
       "player_id": "4395724",
       "team": "Toronto Raptors",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 18.5,
-      "projection": 15.63,
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 7.5,
+      "projection": 8.48,
       "hit_rates": {
-        "L5": "0/5",
-        "L10": "1/10",
-        "L20": "4/20",
-        "all": "6/23"
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "8/20",
+        "all": "8/23"
       },
       "recent": [
+        6.0,
+        2.0,
+        11.0,
+        11.0,
+        10.0,
         9.0,
-        17.0,
-        12.0,
-        16.0,
-        8.0,
-        15.0,
-        18.0,
-        24.0,
-        13.0,
-        18.0
+        14.0,
+        14.0,
+        6.0,
+        10.0
       ],
       "ladder": [
         {
-          "line": 14.5,
-          "p_over": 0.593,
-          "fair_over": -146,
-          "fair_under": 146,
+          "line": 5.5,
+          "p_over": 0.811,
+          "fair_over": -430,
+          "fair_under": 430,
+          "L10": "9/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.787,
+          "fair_over": -370,
+          "fair_under": 370,
+          "L10": "7/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.696,
+          "fair_over": -229,
+          "fair_under": 229,
+          "L10": "7/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.675,
+          "fair_over": -207,
+          "fair_under": 207,
+          "L10": "7/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.629,
+          "fair_over": -170,
+          "fair_under": 170,
+          "L10": "7/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.598,
+          "fair_over": -149,
+          "fair_under": 149,
+          "L10": "7/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "7/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.506,
+          "fair_over": -102,
+          "fair_under": 102,
           "L10": "6/10"
         },
         {
-          "line": 15.5,
-          "p_over": 0.507,
-          "fair_over": -103,
-          "fair_under": 103,
-          "L10": "5/10"
-        },
-        {
-          "line": 16.5,
-          "p_over": 0.421,
-          "fair_over": 138,
-          "fair_under": -138,
-          "L10": "4/10"
-        },
-        {
-          "line": 17.5,
-          "p_over": 0.337,
-          "fair_over": 197,
-          "fair_under": -197,
-          "L10": "3/10"
-        },
-        {
-          "line": 18.5,
-          "p_over": 0.228,
-          "fair_over": 338,
-          "fair_under": -338,
-          "L10": "1/10"
-        },
-        {
-          "line": 19.5,
-          "p_over": 0.185,
-          "fair_over": 442,
-          "fair_under": -442,
-          "L10": "1/10"
-        },
-        {
-          "line": 20.5,
-          "p_over": 0.149,
-          "fair_over": 572,
-          "fair_under": -572,
-          "L10": "1/10"
-        },
-        {
-          "line": 21.5,
-          "p_over": 0.12,
-          "fair_over": 730,
-          "fair_under": -730,
-          "L10": "1/10"
-        },
-        {
-          "line": 22.5,
-          "p_over": 0.099,
-          "fair_over": 907,
-          "fair_under": -907,
-          "L10": "1/10"
+          "line": 9.5,
+          "p_over": 0.456,
+          "fair_over": 119,
+          "fair_under": -119,
+          "L10": "6/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2789,66 +3990,343 @@
       "status": null,
       "sides": {
         "over": {
-          "draftkings": {
+          "fanduel": {
             "market": "Prop",
-            "selection": "Immanuel Quickley Over 18.5 pts",
+            "selection": "Immanuel Quickley Over 7.5 ast",
             "side": "over",
-            "line": 18.5,
-            "odds": -109.0,
-            "model_raw": 0.2282,
-            "model_prob": 0.3336,
-            "market_prob": 0.4917,
-            "fair_odds": 200,
-            "edge": -0.1581,
-            "edge_at_price": -0.1879,
-            "ev": -0.3604,
-            "tier": "Low",
+            "line": 7.5,
+            "odds": -118.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.58,
+            "market_prob": 0.5061,
+            "fair_odds": -138,
+            "edge": 0.0739,
+            "edge_at_price": 0.0387,
+            "ev": 0.0715,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model over 18.5: 22.8% before shrink, this book's no-vig 49.2%.",
-              "Projection 15.63 (Normal(sd 4.5)).",
-              "Hit rate over L5 0/5, L10 1/10, L20 4/20, all 6/23."
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 50.6%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
             ],
             "flags": [],
             "caution": [
-              "model far from market (23% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (23% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (63% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +206 or better.",
+            "next_step": "Playable at -132 or better (current -118); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": -148.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.601,
+            "market_prob": 0.5585,
+            "fair_odds": -151,
+            "edge": 0.0425,
+            "edge_at_price": 0.0042,
+            "ev": 0.0071,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 55.9%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -143 or better and re-check injuries near start.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": 104.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.5599,
+            "market_prob": 0.4559,
+            "fair_odds": -127,
+            "edge": 0.104,
+            "edge_at_price": 0.0697,
+            "ev": 0.1423,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 45.6%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -122 or better (current +104); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": 105.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.5613,
+            "market_prob": 0.4592,
+            "fair_odds": -128,
+            "edge": 0.1021,
+            "edge_at_price": 0.0735,
+            "ev": 0.1506,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 45.9%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -122 or better (current +105); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "betmgm": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": 100.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.5637,
+            "market_prob": 0.4653,
+            "fair_odds": -129,
+            "edge": 0.0984,
+            "edge_at_price": 0.0637,
+            "ev": 0.1274,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 46.5%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -124 or better (current +100); re-check injuries/line 60 min before start.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": 104.0,
+            "model_raw": 0.6293,
+            "model_prob": 0.5617,
+            "market_prob": 0.4604,
+            "fair_odds": -128,
+            "edge": 0.1013,
+            "edge_at_price": 0.0716,
+            "ev": 0.146,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 62.9% before shrink, this book's no-vig 46.0%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -123 or better (current +104); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
         "under": {
-          "draftkings": {
+          "fanduel": {
             "market": "Prop",
-            "selection": "Immanuel Quickley Under 18.5 pts",
+            "selection": "Immanuel Quickley Under 7.5 ast",
             "side": "under",
-            "line": 18.5,
-            "odds": -117.0,
-            "model_raw": 0.7718,
-            "model_prob": 0.6664,
-            "market_prob": 0.5083,
-            "fair_odds": -200,
-            "edge": 0.1581,
-            "edge_at_price": 0.1272,
-            "ev": 0.236,
+            "line": 7.5,
+            "odds": -112.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.42,
+            "market_prob": 0.4939,
+            "fair_odds": 138,
+            "edge": -0.0739,
+            "edge_at_price": -0.1083,
+            "ev": -0.205,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 18.5: 77.2% before shrink, this book's no-vig 50.8%.",
-              "Projection 15.63 (Normal(sd 4.5)).",
-              "Hit rate over L5 0/5, L10 1/10, L20 4/20, all 6/23."
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 49.4%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
             ],
             "flags": [],
             "caution": [
-              "model far from market (77% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (77% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
+              "model far from market (37% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -188 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +143 or better.",
+            "proven": false
+          },
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": 112.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.399,
+            "market_prob": 0.4415,
+            "fair_odds": 151,
+            "edge": -0.0425,
+            "edge_at_price": -0.0727,
+            "ev": -0.1541,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 44.1%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +156 or better.",
+            "proven": false
+          },
+          "betrivers": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": -141.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.4401,
+            "market_prob": 0.5441,
+            "fair_odds": 127,
+            "edge": -0.104,
+            "edge_at_price": -0.145,
+            "ev": -0.2478,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 54.4%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 54%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +132 or better.",
+            "proven": false
+          },
+          "bovada": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": -135.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.4387,
+            "market_prob": 0.5408,
+            "fair_odds": 128,
+            "edge": -0.1021,
+            "edge_at_price": -0.1357,
+            "ev": -0.2363,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 54.1%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 54%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +133 or better.",
+            "proven": false
+          },
+          "betmgm": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": -135.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.4363,
+            "market_prob": 0.5347,
+            "fair_odds": 129,
+            "edge": -0.0984,
+            "edge_at_price": -0.1382,
+            "ev": -0.2405,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 53.5%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 53%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +134 or better.",
+            "proven": false
+          },
+          "betonlineag": {
+            "market": "Prop",
+            "selection": "Immanuel Quickley Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": -135.0,
+            "model_raw": 0.3707,
+            "model_prob": 0.4383,
+            "market_prob": 0.5396,
+            "fair_odds": 128,
+            "edge": -0.1013,
+            "edge_at_price": -0.1362,
+            "ev": -0.2371,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 37.1% before shrink, this book's no-vig 54.0%.",
+              "Projection 8.48 (Normal(sd 3.6)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 8/20, all 8/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 54%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +133 or better.",
             "proven": false
           }
         }

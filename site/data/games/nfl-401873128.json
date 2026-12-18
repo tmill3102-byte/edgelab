@@ -147,7 +147,7 @@
   "model_summary": "Margin PIT +6.1 \u00b7 total 44.0",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: PIT 67.5% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: PIT 67.1% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin PIT +6.1, total 44.0; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -185,6 +185,12 @@
     ],
     "away": [
       {
+        "name": "Zay Flowers",
+        "status": "Questionable",
+        "pos": "WR",
+        "key": true
+      },
+      {
         "name": "Nnamdi Madubuike",
         "status": "Questionable",
         "pos": "DT",
@@ -194,12 +200,6 @@
         "name": "Mike Green",
         "status": "Questionable",
         "pos": "LB",
-        "key": true
-      },
-      {
-        "name": "Zay Flowers",
-        "status": "Questionable",
-        "pos": "WR",
         "key": true
       },
       {
@@ -2130,175 +2130,6 @@
       "player": "Jacoby Brissett",
       "player_id": "2578570",
       "team": "Baltimore Ravens",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 231.5,
-      "projection": 247.25,
-      "hit_rates": {
-        "L5": "4/5",
-        "L10": "7/10",
-        "L20": "14/20",
-        "all": "18/26"
-      },
-      "recent": [
-        303.0,
-        251.0,
-        276.0,
-        340.0,
-        119.0,
-        272.0,
-        218.0,
-        292.0,
-        166.0,
-        280.0
-      ],
-      "ladder": [
-        {
-          "line": 223.5,
-          "p_over": 0.654,
-          "fair_over": -189,
-          "fair_under": 189,
-          "L10": "7/10"
-        },
-        {
-          "line": 225.5,
-          "p_over": 0.646,
-          "fair_over": -182,
-          "fair_under": 182,
-          "L10": "7/10"
-        },
-        {
-          "line": 227.5,
-          "p_over": 0.638,
-          "fair_over": -176,
-          "fair_under": 176,
-          "L10": "7/10"
-        },
-        {
-          "line": 229.5,
-          "p_over": 0.63,
-          "fair_over": -170,
-          "fair_under": 170,
-          "L10": "7/10"
-        },
-        {
-          "line": 231.5,
-          "p_over": 0.622,
-          "fair_over": -165,
-          "fair_under": 165,
-          "L10": "7/10"
-        },
-        {
-          "line": 233.5,
-          "p_over": 0.614,
-          "fair_over": -159,
-          "fair_under": 159,
-          "L10": "7/10"
-        },
-        {
-          "line": 235.5,
-          "p_over": 0.606,
-          "fair_over": -154,
-          "fair_under": 154,
-          "L10": "7/10"
-        },
-        {
-          "line": 237.5,
-          "p_over": 0.598,
-          "fair_over": -149,
-          "fair_under": 149,
-          "L10": "7/10"
-        },
-        {
-          "line": 239.5,
-          "p_over": 0.59,
-          "fair_over": -144,
-          "fair_under": 144,
-          "L10": "7/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 12 games; added 14 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Jacoby Brissett Over 231.5 pass_yds",
-            "side": "over",
-            "line": 231.5,
-            "odds": -113.0,
-            "model_raw": 0.6223,
-            "model_prob": 0.5622,
-            "market_prob": 0.5021,
-            "fair_odds": -128,
-            "edge": 0.0601,
-            "edge_at_price": 0.0317,
-            "ev": 0.0597,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 231.5: 62.2% before shrink, this book's no-vig 50.2%.",
-              "Projection 247.25 (Normal(sd 63.2)).",
-              "Hit rate over L5 4/5, L10 7/10, L20 14/20, all 18/26."
-            ],
-            "flags": [
-              "current season only 12 games; added 14 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 12 games; added 14 from prior season (role/team may differ)",
-              "model far from market (62% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded Medium -> Low",
-              "model far from market (62% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded Medium -> Low"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -123 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Jacoby Brissett Under 231.5 pass_yds",
-            "side": "under",
-            "line": 231.5,
-            "odds": -111.0,
-            "model_raw": 0.3777,
-            "model_prob": 0.4378,
-            "market_prob": 0.4979,
-            "fair_odds": 128,
-            "edge": -0.0601,
-            "edge_at_price": -0.0883,
-            "ev": -0.1678,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 231.5: 37.8% before shrink, this book's no-vig 49.8%.",
-              "Projection 247.25 (Normal(sd 63.2)).",
-              "Hit rate over L5 4/5, L10 7/10, L20 14/20, all 18/26."
-            ],
-            "flags": [
-              "current season only 12 games; added 14 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 12 games; added 14 from prior season (role/team may differ)",
-              "model far from market (38% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (38% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +133 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Jacoby Brissett",
-      "player_id": "2578570",
-      "team": "Baltimore Ravens",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 4.5,
@@ -2459,6 +2290,175 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +132 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jacoby Brissett",
+      "player_id": "2578570",
+      "team": "Baltimore Ravens",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 231.5,
+      "projection": 247.25,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "14/20",
+        "all": "18/26"
+      },
+      "recent": [
+        303.0,
+        251.0,
+        276.0,
+        340.0,
+        119.0,
+        272.0,
+        218.0,
+        292.0,
+        166.0,
+        280.0
+      ],
+      "ladder": [
+        {
+          "line": 223.5,
+          "p_over": 0.654,
+          "fair_over": -189,
+          "fair_under": 189,
+          "L10": "7/10"
+        },
+        {
+          "line": 225.5,
+          "p_over": 0.646,
+          "fair_over": -182,
+          "fair_under": 182,
+          "L10": "7/10"
+        },
+        {
+          "line": 227.5,
+          "p_over": 0.638,
+          "fair_over": -176,
+          "fair_under": 176,
+          "L10": "7/10"
+        },
+        {
+          "line": 229.5,
+          "p_over": 0.63,
+          "fair_over": -170,
+          "fair_under": 170,
+          "L10": "7/10"
+        },
+        {
+          "line": 231.5,
+          "p_over": 0.622,
+          "fair_over": -165,
+          "fair_under": 165,
+          "L10": "7/10"
+        },
+        {
+          "line": 233.5,
+          "p_over": 0.614,
+          "fair_over": -159,
+          "fair_under": 159,
+          "L10": "7/10"
+        },
+        {
+          "line": 235.5,
+          "p_over": 0.606,
+          "fair_over": -154,
+          "fair_under": 154,
+          "L10": "7/10"
+        },
+        {
+          "line": 237.5,
+          "p_over": 0.598,
+          "fair_over": -149,
+          "fair_under": 149,
+          "L10": "7/10"
+        },
+        {
+          "line": 239.5,
+          "p_over": 0.59,
+          "fair_over": -144,
+          "fair_under": 144,
+          "L10": "7/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 12 games; added 14 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jacoby Brissett Over 231.5 pass_yds",
+            "side": "over",
+            "line": 231.5,
+            "odds": -113.0,
+            "model_raw": 0.6223,
+            "model_prob": 0.5622,
+            "market_prob": 0.5021,
+            "fair_odds": -128,
+            "edge": 0.0601,
+            "edge_at_price": 0.0317,
+            "ev": 0.0597,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 231.5: 62.2% before shrink, this book's no-vig 50.2%.",
+              "Projection 247.25 (Normal(sd 63.2)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 14/20, all 18/26."
+            ],
+            "flags": [
+              "current season only 12 games; added 14 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 14 from prior season (role/team may differ)",
+              "model far from market (62% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (62% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -123 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jacoby Brissett Under 231.5 pass_yds",
+            "side": "under",
+            "line": 231.5,
+            "odds": -111.0,
+            "model_raw": 0.3777,
+            "model_prob": 0.4378,
+            "market_prob": 0.4979,
+            "fair_odds": 128,
+            "edge": -0.0601,
+            "edge_at_price": -0.0883,
+            "ev": -0.1678,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 231.5: 37.8% before shrink, this book's no-vig 49.8%.",
+              "Projection 247.25 (Normal(sd 63.2)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 14/20, all 18/26."
+            ],
+            "flags": [
+              "current season only 12 games; added 14 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 12 games; added 14 from prior season (role/team may differ)",
+              "model far from market (38% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (38% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +133 or better.",
             "proven": false
           }
         }
@@ -2914,175 +2914,6 @@
       "player": "Mason Rudolph",
       "player_id": "3116407",
       "team": "Pittsburgh Steelers",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 204.5,
-      "projection": 65.73,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "2/10",
-        "L20": "2/15",
-        "all": "2/15"
-      },
-      "recent": [
-        231.0,
-        286.0,
-        142.0,
-        2.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        2.0
-      ],
-      "ladder": [
-        {
-          "line": 196.5,
-          "p_over": 0.157,
-          "fair_over": 535,
-          "fair_under": -535,
-          "L10": "2/10"
-        },
-        {
-          "line": 198.5,
-          "p_over": 0.155,
-          "fair_over": 544,
-          "fair_under": -544,
-          "L10": "2/10"
-        },
-        {
-          "line": 200.5,
-          "p_over": 0.153,
-          "fair_over": 554,
-          "fair_under": -554,
-          "L10": "2/10"
-        },
-        {
-          "line": 202.5,
-          "p_over": 0.151,
-          "fair_over": 563,
-          "fair_under": -563,
-          "L10": "2/10"
-        },
-        {
-          "line": 204.5,
-          "p_over": 0.149,
-          "fair_over": 572,
-          "fair_under": -572,
-          "L10": "2/10"
-        },
-        {
-          "line": 206.5,
-          "p_over": 0.147,
-          "fair_over": 582,
-          "fair_under": -582,
-          "L10": "2/10"
-        },
-        {
-          "line": 208.5,
-          "p_over": 0.145,
-          "fair_over": 591,
-          "fair_under": -591,
-          "L10": "2/10"
-        },
-        {
-          "line": 210.5,
-          "p_over": 0.143,
-          "fair_over": 600,
-          "fair_under": -600,
-          "L10": "2/10"
-        },
-        {
-          "line": 212.5,
-          "p_over": 0.141,
-          "fair_over": 610,
-          "fair_under": -610,
-          "L10": "2/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 9 games; added 6 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Mason Rudolph Over 204.5 pass_yds",
-            "side": "over",
-            "line": 204.5,
-            "odds": -111.0,
-            "model_raw": 0.1488,
-            "model_prob": 0.3233,
-            "market_prob": 0.4979,
-            "fair_odds": 209,
-            "edge": -0.1745,
-            "edge_at_price": -0.2027,
-            "ev": -0.3853,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 204.5: 14.9% before shrink, this book's no-vig 49.8%.",
-              "Projection 65.73 (Normal(sd 105.5)).",
-              "Hit rate over L5 2/5, L10 2/10, L20 2/15, all 2/15."
-            ],
-            "flags": [
-              "current season only 9 games; added 6 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 9 games; added 6 from prior season (role/team may differ)",
-              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +215 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Mason Rudolph Under 204.5 pass_yds",
-            "side": "under",
-            "line": 204.5,
-            "odds": -113.0,
-            "model_raw": 0.8512,
-            "model_prob": 0.6767,
-            "market_prob": 0.5021,
-            "fair_odds": -209,
-            "edge": 0.1745,
-            "edge_at_price": 0.1461,
-            "ev": 0.2755,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 204.5: 85.1% before shrink, this book's no-vig 50.2%.",
-              "Projection 65.73 (Normal(sd 105.5)).",
-              "Hit rate over L5 2/5, L10 2/10, L20 2/15, all 2/15."
-            ],
-            "flags": [
-              "current season only 9 games; added 6 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 9 games; added 6 from prior season (role/team may differ)",
-              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded Medium -> Low",
-              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded Medium -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -197 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Mason Rudolph",
-      "player_id": "3116407",
-      "team": "Pittsburgh Steelers",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 5.5,
@@ -3243,6 +3074,175 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Monitor only; if anything, wait for -233 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Mason Rudolph",
+      "player_id": "3116407",
+      "team": "Pittsburgh Steelers",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 204.5,
+      "projection": 65.73,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "2/10",
+        "L20": "2/15",
+        "all": "2/15"
+      },
+      "recent": [
+        231.0,
+        286.0,
+        142.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 196.5,
+          "p_over": 0.157,
+          "fair_over": 535,
+          "fair_under": -535,
+          "L10": "2/10"
+        },
+        {
+          "line": 198.5,
+          "p_over": 0.155,
+          "fair_over": 544,
+          "fair_under": -544,
+          "L10": "2/10"
+        },
+        {
+          "line": 200.5,
+          "p_over": 0.153,
+          "fair_over": 554,
+          "fair_under": -554,
+          "L10": "2/10"
+        },
+        {
+          "line": 202.5,
+          "p_over": 0.151,
+          "fair_over": 563,
+          "fair_under": -563,
+          "L10": "2/10"
+        },
+        {
+          "line": 204.5,
+          "p_over": 0.149,
+          "fair_over": 572,
+          "fair_under": -572,
+          "L10": "2/10"
+        },
+        {
+          "line": 206.5,
+          "p_over": 0.147,
+          "fair_over": 582,
+          "fair_under": -582,
+          "L10": "2/10"
+        },
+        {
+          "line": 208.5,
+          "p_over": 0.145,
+          "fair_over": 591,
+          "fair_under": -591,
+          "L10": "2/10"
+        },
+        {
+          "line": 210.5,
+          "p_over": 0.143,
+          "fair_over": 600,
+          "fair_under": -600,
+          "L10": "2/10"
+        },
+        {
+          "line": 212.5,
+          "p_over": 0.141,
+          "fair_over": 610,
+          "fair_under": -610,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 9 games; added 6 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Mason Rudolph Over 204.5 pass_yds",
+            "side": "over",
+            "line": 204.5,
+            "odds": -111.0,
+            "model_raw": 0.1488,
+            "model_prob": 0.3233,
+            "market_prob": 0.4979,
+            "fair_odds": 209,
+            "edge": -0.1745,
+            "edge_at_price": -0.2027,
+            "ev": -0.3853,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 204.5: 14.9% before shrink, this book's no-vig 49.8%.",
+              "Projection 65.73 (Normal(sd 105.5)).",
+              "Hit rate over L5 2/5, L10 2/10, L20 2/15, all 2/15."
+            ],
+            "flags": [
+              "current season only 9 games; added 6 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 9 games; added 6 from prior season (role/team may differ)",
+              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (15% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +215 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Mason Rudolph Under 204.5 pass_yds",
+            "side": "under",
+            "line": 204.5,
+            "odds": -113.0,
+            "model_raw": 0.8512,
+            "model_prob": 0.6767,
+            "market_prob": 0.5021,
+            "fair_odds": -209,
+            "edge": 0.1745,
+            "edge_at_price": 0.1461,
+            "ev": 0.2755,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 204.5: 85.1% before shrink, this book's no-vig 50.2%.",
+              "Projection 65.73 (Normal(sd 105.5)).",
+              "Hit rate over L5 2/5, L10 2/10, L20 2/15, all 2/15."
+            ],
+            "flags": [
+              "current season only 9 games; added 6 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 9 games; added 6 from prior season (role/team may differ)",
+              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (85% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -197 or better and re-check injuries near start.",
             "proven": false
           }
         }

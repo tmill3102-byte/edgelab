@@ -147,7 +147,7 @@
   "model_summary": "Margin ARI -0.8 \u00b7 total 48.9",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: ARI 38.6% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: ARI 38.9% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin ARI -0.8, total 48.9; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -2620,6 +2620,169 @@
       "player": "Geno Smith",
       "player_id": "15864",
       "team": "New York Jets",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 4.5,
+      "projection": 5.49,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "9/20",
+        "all": "15/28"
+      },
+      "recent": [
+        26.0,
+        -2.0,
+        4.0,
+        0.0,
+        8.0,
+        4.0,
+        0.0,
+        -1.0,
+        7.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.767,
+          "fair_over": -329,
+          "fair_under": 329,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.76,
+          "fair_over": -316,
+          "fair_under": 316,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.693,
+          "fair_over": -226,
+          "fair_under": 226,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.634,
+          "fair_over": -173,
+          "fair_under": 173,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.533,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.485,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.422,
+          "fair_over": 137,
+          "fair_under": -137,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.357,
+          "fair_over": 180,
+          "fair_under": -180,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.32,
+          "fair_over": 213,
+          "fair_under": -213,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 13 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Geno Smith Over 4.5 rush_yds",
+            "side": "over",
+            "line": 4.5,
+            "odds": -109.0,
+            "model_raw": 0.5331,
+            "model_prob": 0.5134,
+            "market_prob": 0.4937,
+            "fair_odds": -106,
+            "edge": 0.0197,
+            "edge_at_price": -0.0081,
+            "ev": -0.0156,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 4.5: 53.3% before shrink, this book's no-vig 49.4%.",
+              "Projection 5.49 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 15/28."
+            ],
+            "flags": [
+              "current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -101 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Geno Smith Under 4.5 rush_yds",
+            "side": "under",
+            "line": 4.5,
+            "odds": -115.0,
+            "model_raw": 0.4669,
+            "model_prob": 0.4866,
+            "market_prob": 0.5063,
+            "fair_odds": 106,
+            "edge": -0.0197,
+            "edge_at_price": -0.0483,
+            "ev": -0.0903,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 4.5: 46.7% before shrink, this book's no-vig 50.6%.",
+              "Projection 5.49 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 15/28."
+            ],
+            "flags": [
+              "current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +110 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Geno Smith",
+      "player_id": "15864",
+      "team": "New York Jets",
       "stat": "pass_yds",
       "stat_label": "Pass yds",
       "line": 227.5,
@@ -2786,163 +2949,164 @@
       }
     },
     {
-      "player": "Geno Smith",
-      "player_id": "15864",
-      "team": "New York Jets",
+      "player": "Kedon Slovis",
+      "player_id": "4428512",
+      "team": "Arizona Cardinals",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
-      "line": 4.5,
-      "projection": 5.49,
+      "line": 7.5,
+      "projection": 4.75,
       "hit_rates": {
-        "L5": "2/5",
-        "L10": "3/10",
-        "L20": "9/20",
-        "all": "15/28"
+        "L5": "2/4",
+        "L10": "2/4",
+        "L20": "2/4",
+        "all": "2/4"
       },
       "recent": [
-        26.0,
-        -2.0,
-        4.0,
+        10.0,
+        9.0,
         0.0,
-        8.0,
-        4.0,
-        0.0,
-        -1.0,
-        7.0,
         0.0
       ],
       "ladder": [
         {
-          "line": 2.5,
-          "p_over": 0.767,
-          "fair_over": -329,
-          "fair_under": 329,
-          "L10": "5/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.76,
-          "fair_over": -316,
-          "fair_under": 316,
-          "L10": "5/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.693,
-          "fair_over": -226,
-          "fair_under": 226,
-          "L10": "5/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.634,
-          "fair_over": -173,
-          "fair_under": 173,
-          "L10": "3/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.533,
-          "fair_over": -114,
-          "fair_under": 114,
-          "L10": "3/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.485,
-          "fair_over": 106,
-          "fair_under": -106,
-          "L10": "3/10"
-        },
-        {
           "line": 5.5,
-          "p_over": 0.422,
-          "fair_over": 137,
-          "fair_under": -137,
-          "L10": "3/10"
+          "p_over": 0.396,
+          "fair_over": 152,
+          "fair_under": -152,
+          "L10": "2/4"
         },
         {
           "line": 6.0,
-          "p_over": 0.357,
-          "fair_over": 180,
-          "fair_under": -180,
-          "L10": "3/10"
+          "p_over": 0.328,
+          "fair_over": 205,
+          "fair_under": -205,
+          "L10": "2/4"
         },
         {
           "line": 6.5,
-          "p_over": 0.32,
-          "fair_over": 213,
-          "fair_under": -213,
-          "L10": "3/10"
+          "p_over": 0.306,
+          "fair_over": 226,
+          "fair_under": -226,
+          "L10": "2/4"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.253,
+          "fair_over": 295,
+          "fair_under": -295,
+          "L10": "2/4"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.246,
+          "fair_over": 307,
+          "fair_under": -307,
+          "L10": "2/4"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.211,
+          "fair_over": 373,
+          "fair_under": -373,
+          "L10": "2/4"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.209,
+          "fair_over": 377,
+          "fair_under": -377,
+          "L10": "2/4"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.156,
+          "fair_over": 542,
+          "fair_under": -542,
+          "L10": "1/4"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.132,
+          "fair_over": 657,
+          "fair_under": -657,
+          "L10": "1/4"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [
-        "current season only 13 games; added 15 from prior season (role/team may differ)"
+        "current season only 2 games; added 2 from prior season (role/team may differ)",
+        "!fewer than 5 games of data"
       ],
       "status": null,
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Geno Smith Over 4.5 rush_yds",
+            "selection": "Kedon Slovis Over 7.5 rush_yds",
             "side": "over",
-            "line": 4.5,
-            "odds": -109.0,
-            "model_raw": 0.5331,
-            "model_prob": 0.5134,
-            "market_prob": 0.4937,
-            "fair_odds": -106,
-            "edge": 0.0197,
-            "edge_at_price": -0.0081,
-            "ev": -0.0156,
+            "line": 7.5,
+            "odds": -116.0,
+            "model_raw": 0.2456,
+            "model_prob": 0.4296,
+            "market_prob": 0.5084,
+            "fair_odds": 133,
+            "edge": -0.0788,
+            "edge_at_price": -0.1075,
+            "ev": -0.2001,
             "tier": "Low",
-            "data_quality": "Medium",
+            "data_quality": "Low",
             "reasons": [
-              "Model over 4.5: 53.3% before shrink, this book's no-vig 49.4%.",
-              "Projection 5.49 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 15/28."
+              "Model over 7.5: 24.6% before shrink, this book's no-vig 50.8%.",
+              "Projection 4.75 (Poisson).",
+              "Hit rate over L5 2/4, L10 2/4, L20 2/4, all 2/4."
             ],
             "flags": [
-              "current season only 13 games; added 15 from prior season (role/team may differ)"
+              "current season only 2 games; added 2 from prior season (role/team may differ)",
+              "!fewer than 5 games of data"
             ],
             "caution": [
-              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+              "thin data: current season only 2 games; added 2 from prior season (role/team may differ); fewer than 5 games of data",
+              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -101 or better.",
+            "next_step": "Pass. Only interesting at +137 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Geno Smith Under 4.5 rush_yds",
+            "selection": "Kedon Slovis Under 7.5 rush_yds",
             "side": "under",
-            "line": 4.5,
-            "odds": -115.0,
-            "model_raw": 0.4669,
-            "model_prob": 0.4866,
-            "market_prob": 0.5063,
-            "fair_odds": 106,
-            "edge": -0.0197,
-            "edge_at_price": -0.0483,
-            "ev": -0.0903,
+            "line": 7.5,
+            "odds": -108.0,
+            "model_raw": 0.7544,
+            "model_prob": 0.5704,
+            "market_prob": 0.4916,
+            "fair_odds": -133,
+            "edge": 0.0788,
+            "edge_at_price": 0.0512,
+            "ev": 0.0986,
             "tier": "Low",
-            "data_quality": "Medium",
+            "data_quality": "Low",
             "reasons": [
-              "Model under 4.5: 46.7% before shrink, this book's no-vig 50.6%.",
-              "Projection 5.49 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 15/28."
+              "Model under 7.5: 75.4% before shrink, this book's no-vig 49.2%.",
+              "Projection 4.75 (Poisson).",
+              "Hit rate over L5 2/4, L10 2/4, L20 2/4, all 2/4."
             ],
             "flags": [
-              "current season only 13 games; added 15 from prior season (role/team may differ)"
+              "current season only 2 games; added 2 from prior season (role/team may differ)",
+              "!fewer than 5 games of data"
             ],
             "caution": [
-              "thin data: current season only 13 games; added 15 from prior season (role/team may differ)"
+              "thin data: current season only 2 games; added 2 from prior season (role/team may differ); fewer than 5 games of data",
+              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +110 or better.",
+            "next_step": "Monitor only; if anything, wait for -127 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -3104,170 +3268,6 @@
               "thin data: current season only 2 games; added 2 from prior season (role/team may differ); fewer than 5 games of data",
               "model far from market (74% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
               "model far from market (74% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -127 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Kedon Slovis",
-      "player_id": "4428512",
-      "team": "Arizona Cardinals",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 7.5,
-      "projection": 4.75,
-      "hit_rates": {
-        "L5": "2/4",
-        "L10": "2/4",
-        "L20": "2/4",
-        "all": "2/4"
-      },
-      "recent": [
-        10.0,
-        9.0,
-        0.0,
-        0.0
-      ],
-      "ladder": [
-        {
-          "line": 5.5,
-          "p_over": 0.396,
-          "fair_over": 152,
-          "fair_under": -152,
-          "L10": "2/4"
-        },
-        {
-          "line": 6.0,
-          "p_over": 0.328,
-          "fair_over": 205,
-          "fair_under": -205,
-          "L10": "2/4"
-        },
-        {
-          "line": 6.5,
-          "p_over": 0.306,
-          "fair_over": 226,
-          "fair_under": -226,
-          "L10": "2/4"
-        },
-        {
-          "line": 7.0,
-          "p_over": 0.253,
-          "fair_over": 295,
-          "fair_under": -295,
-          "L10": "2/4"
-        },
-        {
-          "line": 7.5,
-          "p_over": 0.246,
-          "fair_over": 307,
-          "fair_under": -307,
-          "L10": "2/4"
-        },
-        {
-          "line": 8.0,
-          "p_over": 0.211,
-          "fair_over": 373,
-          "fair_under": -373,
-          "L10": "2/4"
-        },
-        {
-          "line": 8.5,
-          "p_over": 0.209,
-          "fair_over": 377,
-          "fair_under": -377,
-          "L10": "2/4"
-        },
-        {
-          "line": 9.0,
-          "p_over": 0.156,
-          "fair_over": 542,
-          "fair_under": -542,
-          "L10": "1/4"
-        },
-        {
-          "line": 9.5,
-          "p_over": 0.132,
-          "fair_over": 657,
-          "fair_under": -657,
-          "L10": "1/4"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 2 games; added 2 from prior season (role/team may differ)",
-        "!fewer than 5 games of data"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Kedon Slovis Over 7.5 rush_yds",
-            "side": "over",
-            "line": 7.5,
-            "odds": -116.0,
-            "model_raw": 0.2456,
-            "model_prob": 0.4296,
-            "market_prob": 0.5084,
-            "fair_odds": 133,
-            "edge": -0.0788,
-            "edge_at_price": -0.1075,
-            "ev": -0.2001,
-            "tier": "Low",
-            "data_quality": "Low",
-            "reasons": [
-              "Model over 7.5: 24.6% before shrink, this book's no-vig 50.8%.",
-              "Projection 4.75 (Poisson).",
-              "Hit rate over L5 2/4, L10 2/4, L20 2/4, all 2/4."
-            ],
-            "flags": [
-              "current season only 2 games; added 2 from prior season (role/team may differ)",
-              "!fewer than 5 games of data"
-            ],
-            "caution": [
-              "thin data: current season only 2 games; added 2 from prior season (role/team may differ); fewer than 5 games of data",
-              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +137 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Kedon Slovis Under 7.5 rush_yds",
-            "side": "under",
-            "line": 7.5,
-            "odds": -108.0,
-            "model_raw": 0.7544,
-            "model_prob": 0.5704,
-            "market_prob": 0.4916,
-            "fair_odds": -133,
-            "edge": 0.0788,
-            "edge_at_price": 0.0512,
-            "ev": 0.0986,
-            "tier": "Low",
-            "data_quality": "Low",
-            "reasons": [
-              "Model under 7.5: 75.4% before shrink, this book's no-vig 49.2%.",
-              "Projection 4.75 (Poisson).",
-              "Hit rate over L5 2/4, L10 2/4, L20 2/4, all 2/4."
-            ],
-            "flags": [
-              "current season only 2 games; added 2 from prior season (role/team may differ)",
-              "!fewer than 5 games of data"
-            ],
-            "caution": [
-              "thin data: current season only 2 games; added 2 from prior season (role/team may differ); fewer than 5 games of data",
-              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Monitor only; if anything, wait for -127 or better and re-check injuries near start.",
