@@ -33,24 +33,18 @@
   },
   "lines": {
     "draftkings": {
-      "ml_away": 394.0,
-      "ml_home": -519.0,
+      "ml_away": 329.0,
+      "ml_home": -420.0,
       "total": 230.5,
-      "under_odds": -113.0,
-      "over_odds": -107.0,
-      "spread_home": -11.5,
-      "spread_home_odds": -112.0,
-      "spread_away": 11.5,
-      "spread_away_odds": -108.0
+      "under_odds": -107.0,
+      "over_odds": -113.0,
+      "spread_home": -10.5,
+      "spread_home_odds": -104.0,
+      "spread_away": 10.5,
+      "spread_away_odds": -117.0
     }
   },
-  "badge": {
-    "tier": "High",
-    "edge": 0.0144,
-    "selection": "LAC ML",
-    "market": "ML",
-    "book": "draftkings"
-  },
+  "badge": null,
   "model_summary": "Margin MIA +6.1 \u00b7 total 229.7",
   "flags": [],
   "notes": [
@@ -58,7 +52,20 @@
     "v2 ratings: margin MIA +6.1, total 229.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
-    "home": [],
+    "home": [
+      {
+        "name": "Andrew Wiggins",
+        "status": "Out",
+        "pos": "F",
+        "key": false
+      },
+      {
+        "name": "Davion Mitchell",
+        "status": "Day-To-Day",
+        "pos": "G",
+        "key": true
+      }
+    ],
     "away": [
       {
         "name": "Zeke Nnaji",
@@ -102,18 +109,18 @@
               "selection": "LAC ML",
               "side": "away",
               "line": null,
-              "odds": 394.0,
+              "odds": 329.0,
               "model_raw": 0.3136,
-              "model_prob": 0.2089,
-              "market_prob": 0.1945,
-              "fair_odds": 379,
-              "edge": 0.0144,
-              "edge_at_price": 0.0064,
-              "ev": 0.0317,
-              "tier": "High",
+              "model_prob": 0.2353,
+              "market_prob": 0.224,
+              "fair_odds": 325,
+              "edge": 0.0114,
+              "edge_at_price": 0.0022,
+              "ev": 0.0096,
+              "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model LAC win 31.4% vs market no-vig 19.4%.",
+                "Model LAC win 31.4% vs market no-vig 22.4%.",
                 "v2 projected margin MIA +6.1 (ratings MIA +1.2, LAC -3.4, home edge 1.5); raw model 31.4%.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "pace: projected total +1.0 vs these teams' rating-only total (recent shot volume)",
@@ -121,8 +128,8 @@
               ],
               "flags": [],
               "caution": [],
-              "case_against": "Market makes LAC 19%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
-              "next_step": "Playable at +388 or better (current +394); re-check injuries/line 60 min before start.",
+              "case_against": "Market makes LAC 22%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Monitor only; if anything, wait for +333 or better and re-check injuries near start.",
               "proven": true
             }
           }
@@ -135,27 +142,29 @@
               "selection": "MIA ML",
               "side": "home",
               "line": null,
-              "odds": -519.0,
+              "odds": -420.0,
               "model_raw": 0.6864,
-              "model_prob": 0.7911,
-              "market_prob": 0.8055,
-              "fair_odds": -379,
-              "edge": -0.0144,
-              "edge_at_price": -0.0473,
-              "ev": -0.0564,
+              "model_prob": 0.7647,
+              "market_prob": 0.776,
+              "fair_odds": -325,
+              "edge": -0.0114,
+              "edge_at_price": -0.043,
+              "ev": -0.0533,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model MIA win 68.6% vs market no-vig 80.6%.",
+                "Model MIA win 68.6% vs market no-vig 77.6%.",
                 "v2 projected margin MIA +6.1 (ratings MIA +1.2, LAC -3.4, home edge 1.5); raw model 68.6%.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "pace: projected total +1.0 vs these teams' rating-only total (recent shot volume)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
               ],
               "flags": [],
-              "caution": [],
-              "case_against": "Market makes MIA 81%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
-              "next_step": "Pass. Only interesting at -346 or better.",
+              "caution": [
+                "injury news: key player status uncertain - Davion Mitchell (Day-To-Day)"
+              ],
+              "case_against": "Market makes MIA 78%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -300 or better.",
               "proven": true
             }
           }
@@ -170,31 +179,33 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "MIA -11.5",
+              "selection": "MIA -10.5",
               "side": "home",
-              "line": -11.5,
-              "odds": -112.0,
-              "model_raw": 0.332,
-              "model_prob": 0.5043,
-              "market_prob": 0.5043,
-              "fair_odds": -102,
-              "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.0454,
+              "line": -10.5,
+              "odds": -104.0,
+              "model_raw": 0.3615,
+              "model_prob": 0.486,
+              "market_prob": 0.486,
+              "fair_odds": 106,
+              "edge": -0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0467,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model MIA -11.5 covers 33.2% vs market 50.4%.",
-                "Projected margin MIA +6.1 vs line MIA -11.5.",
+                "Model MIA -10.5 covers 36.2% vs market 48.6%.",
+                "Projected margin MIA +6.1 vs line MIA -10.5.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "pace: projected total +1.0 vs these teams' rating-only total (recent shot volume)",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (33% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (36% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
-              "caution": [],
+              "caution": [
+                "injury news: key player status uncertain - Davion Mitchell (Day-To-Day)"
+              ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at +110 or better.",
               "proven": false
             }
           }
@@ -204,31 +215,33 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "LAC +11.5",
+              "selection": "LAC +10.5",
               "side": "away",
-              "line": 11.5,
-              "odds": -108.0,
-              "model_raw": 0.668,
-              "model_prob": 0.4957,
-              "market_prob": 0.4957,
-              "fair_odds": 102,
+              "line": 10.5,
+              "odds": -117.0,
+              "model_raw": 0.6385,
+              "model_prob": 0.514,
+              "market_prob": 0.514,
+              "fair_odds": -106,
               "edge": 0.0,
-              "edge_at_price": -0.0236,
-              "ev": -0.0454,
+              "edge_at_price": -0.0252,
+              "ev": -0.0467,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model LAC +11.5 covers 66.8% vs market 49.6%.",
-                "Projected margin MIA +6.1 vs line MIA -11.5.",
+                "Model LAC +10.5 covers 63.8% vs market 51.4%.",
+                "Projected margin MIA +6.1 vs line MIA -10.5.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "pace: projected total +1.0 vs these teams' rating-only total (recent shot volume)",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (67% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (64% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
-              "caution": [],
+              "caution": [
+                "line move: spread moved against this side (+11.5 -> +10.5)"
+              ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +106 or better.",
+              "next_step": "Pass. Only interesting at -102 or better.",
               "proven": false
             }
           }
@@ -246,18 +259,18 @@
               "selection": "Under 230.5",
               "side": "under",
               "line": 230.5,
-              "odds": -113.0,
+              "odds": -107.0,
               "model_raw": 0.5159,
-              "model_prob": 0.5081,
-              "market_prob": 0.5065,
-              "fair_odds": -103,
-              "edge": 0.0016,
-              "edge_at_price": -0.0224,
-              "ev": -0.0423,
+              "model_prob": 0.4973,
+              "market_prob": 0.4935,
+              "fair_odds": 101,
+              "edge": 0.0038,
+              "edge_at_price": -0.0196,
+              "ev": -0.0379,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 230.5: 51.6% vs market 50.6%.",
+                "Model under 230.5: 51.6% vs market 49.4%.",
                 "Projected total 229.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 228.5 -> 230.5.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
@@ -267,7 +280,7 @@
                 "line move: market moved against the under (228.5 -> 230.5)"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +101 or better.",
+              "next_step": "Pass. Only interesting at +105 or better.",
               "proven": true
             }
           }
@@ -280,18 +293,18 @@
               "selection": "Over 230.5",
               "side": "over",
               "line": 230.5,
-              "odds": -107.0,
+              "odds": -113.0,
               "model_raw": 0.4841,
-              "model_prob": 0.4919,
-              "market_prob": 0.4935,
-              "fair_odds": 103,
-              "edge": -0.0016,
-              "edge_at_price": -0.025,
-              "ev": -0.0484,
+              "model_prob": 0.5027,
+              "market_prob": 0.5065,
+              "fair_odds": -101,
+              "edge": -0.0038,
+              "edge_at_price": -0.0278,
+              "ev": -0.0525,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 230.5: 48.4% vs market 49.4%.",
+                "Model over 230.5: 48.4% vs market 50.6%.",
                 "Projected total 229.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 228.5 -> 230.5.",
                 "LAC L5 LLLLL (MOV -6.6), MIA L5 LWWWL (MOV 2.2)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
@@ -301,7 +314,7 @@
                 "line move: total already moved toward over (228.5 -> 230.5); value may be gone"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +107 or better.",
+              "next_step": "Pass. Only interesting at +103 or better.",
               "proven": true
             }
           }
@@ -411,25 +424,28 @@
             "selection": "Bam Adebayo Over 3.5 ast",
             "side": "over",
             "line": 3.5,
-            "odds": 103.0,
+            "odds": -130.0,
             "model_raw": 0.3815,
-            "model_prob": 0.4136,
-            "market_prob": 0.4616,
-            "fair_odds": 142,
-            "edge": -0.0481,
-            "edge_at_price": -0.0791,
-            "ev": -0.1605,
+            "model_prob": 0.4407,
+            "market_prob": 0.5294,
+            "fair_odds": 127,
+            "edge": -0.0887,
+            "edge_at_price": -0.1246,
+            "ev": -0.2204,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 38.1% before shrink, this book's no-vig 46.2%.",
+              "Model over 3.5: 38.1% before shrink, this book's no-vig 52.9%.",
               "Projection 3.24 (Poisson).",
               "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 11/26."
             ],
             "flags": [],
-            "caution": [],
+            "caution": [
+              "model far from market (38% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (38% vs 53%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +147 or better.",
+            "next_step": "Pass. Only interesting at +131 or better.",
             "proven": false
           }
         },
@@ -439,171 +455,30 @@
             "selection": "Bam Adebayo Under 3.5 ast",
             "side": "under",
             "line": 3.5,
-            "odds": -135.0,
+            "odds": -101.0,
             "model_raw": 0.6185,
-            "model_prob": 0.5864,
-            "market_prob": 0.5384,
-            "fair_odds": -142,
-            "edge": 0.0481,
-            "edge_at_price": 0.012,
-            "ev": 0.0208,
-            "tier": "Medium",
+            "model_prob": 0.5593,
+            "market_prob": 0.4706,
+            "fair_odds": -127,
+            "edge": 0.0887,
+            "edge_at_price": 0.0569,
+            "ev": 0.1132,
+            "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 61.9% before shrink, this book's no-vig 53.8%.",
+              "Model under 3.5: 61.9% before shrink, this book's no-vig 47.1%.",
               "Projection 3.24 (Poisson).",
               "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 11/26."
             ],
             "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Playable at -135 or better (current -135); re-check injuries/line 60 min before start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Bam Adebayo",
-      "player_id": "4066261",
-      "team": "Miami Heat",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 1.5,
-      "projection": 1.24,
-      "hit_rates": {
-        "L5": "3/5",
-        "L10": "5/10",
-        "L20": "7/20",
-        "all": "8/26"
-      },
-      "recent": [
-        2.0,
-        2.0,
-        0.0,
-        3.0,
-        1.0,
-        2.0,
-        0.0,
-        2.0,
-        1.0,
-        1.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.965,
-          "fair_over": -2757,
-          "fair_under": 2757,
-          "L10": "8/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.724,
-          "fair_over": -263,
-          "fair_under": 263,
-          "L10": "8/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.59,
-          "fair_over": -144,
-          "fair_under": 144,
-          "L10": "5/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.404,
-          "fair_over": 148,
-          "fair_under": -148,
-          "L10": "5/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.196,
-          "fair_over": 411,
-          "fair_under": -411,
-          "L10": "1/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.142,
-          "fair_over": 602,
-          "fair_under": -602,
-          "L10": "1/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.059,
-          "fair_over": 1608,
-          "fair_under": -1608,
-          "L10": "0/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.053,
-          "fair_over": 1771,
-          "fair_under": -1771,
-          "L10": "0/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bam Adebayo Over 1.5 threes",
-            "side": "over",
-            "line": 1.5,
-            "odds": 181.0,
-            "model_raw": 0.4037,
-            "model_prob": 0.3761,
-            "market_prob": 0.3346,
-            "fair_odds": 166,
-            "edge": 0.0414,
-            "edge_at_price": 0.0202,
-            "ev": 0.0568,
-            "tier": "High",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 1.5: 40.4% before shrink, this book's no-vig 33.5%.",
-              "Projection 1.24 (Poisson).",
-              "Hit rate over L5 3/5, L10 5/10, L20 7/20, all 8/26."
+            "caution": [
+              "model far from market (62% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (62% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
             ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Playable at +171 or better (current +181); re-check injuries/line 60 min before start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bam Adebayo Under 1.5 threes",
-            "side": "under",
-            "line": 1.5,
-            "odds": -242.0,
-            "model_raw": 0.5963,
-            "model_prob": 0.6239,
-            "market_prob": 0.6654,
-            "fair_odds": -166,
-            "edge": -0.0414,
-            "edge_at_price": -0.0837,
-            "ev": -0.1183,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 1.5: 59.6% before shrink, this book's no-vig 66.5%.",
-              "Projection 1.24 (Poisson).",
-              "Hit rate over L5 3/5, L10 5/10, L20 7/20, all 8/26."
-            ],
-            "flags": [],
-            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -158 or better.",
+            "next_step": "Monitor only; if anything, wait for -121 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -710,18 +585,18 @@
             "selection": "Bam Adebayo Over 8.5 reb",
             "side": "over",
             "line": 8.5,
-            "odds": -140.0,
+            "odds": -139.0,
             "model_raw": 0.5396,
-            "model_prob": 0.5421,
-            "market_prob": 0.5458,
+            "model_prob": 0.5418,
+            "market_prob": 0.5451,
             "fair_odds": -118,
-            "edge": -0.0037,
-            "edge_at_price": -0.0413,
-            "ev": -0.0707,
+            "edge": -0.0033,
+            "edge_at_price": -0.0398,
+            "ev": -0.0684,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 8.5: 54.0% before shrink, this book's no-vig 54.6%.",
+              "Model over 8.5: 54.0% before shrink, this book's no-vig 54.5%.",
               "Projection 8.65 (Normal(sd 3.7)).",
               "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 13/26."
             ],
@@ -740,16 +615,16 @@
             "line": 8.5,
             "odds": 106.0,
             "model_raw": 0.4604,
-            "model_prob": 0.4579,
-            "market_prob": 0.4542,
+            "model_prob": 0.4582,
+            "market_prob": 0.4549,
             "fair_odds": 118,
-            "edge": 0.0037,
-            "edge_at_price": -0.0275,
-            "ev": -0.0567,
+            "edge": 0.0033,
+            "edge_at_price": -0.0272,
+            "ev": -0.0561,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 8.5: 46.0% before shrink, this book's no-vig 45.4%.",
+              "Model under 8.5: 46.0% before shrink, this book's no-vig 45.5%.",
               "Projection 8.65 (Normal(sd 3.7)).",
               "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 13/26."
             ],
@@ -766,91 +641,70 @@
       "player": "Bam Adebayo",
       "player_id": "4066261",
       "team": "Miami Heat",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 19.5,
-      "projection": 20.03,
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 0.5,
+      "projection": 1.24,
       "hit_rates": {
         "L5": "4/5",
-        "L10": "6/10",
-        "L20": "11/20",
-        "all": "14/26"
+        "L10": "8/10",
+        "L20": "14/20",
+        "all": "16/26"
       },
       "recent": [
-        30.0,
-        30.0,
-        11.0,
-        20.0,
-        20.0,
-        23.0,
-        8.0,
-        19.0,
-        25.0,
-        17.0
+        2.0,
+        2.0,
+        0.0,
+        3.0,
+        1.0,
+        2.0,
+        0.0,
+        2.0,
+        1.0,
+        1.0
       ],
       "ladder": [
         {
-          "line": 15.5,
-          "p_over": 0.747,
-          "fair_over": -296,
-          "fair_under": 296,
+          "line": 0.0,
+          "p_over": 0.965,
+          "fair_over": -2757,
+          "fair_under": 2757,
           "L10": "8/10"
         },
         {
-          "line": 16.5,
-          "p_over": 0.715,
-          "fair_over": -251,
-          "fair_under": 251,
+          "line": 0.5,
+          "p_over": 0.724,
+          "fair_over": -263,
+          "fair_under": 263,
           "L10": "8/10"
         },
         {
-          "line": 17.5,
-          "p_over": 0.652,
-          "fair_over": -187,
-          "fair_under": 187,
-          "L10": "7/10"
+          "line": 1.0,
+          "p_over": 0.59,
+          "fair_over": -144,
+          "fair_under": 144,
+          "L10": "5/10"
         },
         {
-          "line": 18.5,
-          "p_over": 0.616,
-          "fair_over": -160,
-          "fair_under": 160,
-          "L10": "7/10"
+          "line": 1.5,
+          "p_over": 0.404,
+          "fair_over": 148,
+          "fair_under": -148,
+          "L10": "5/10"
         },
         {
-          "line": 19.5,
-          "p_over": 0.549,
-          "fair_over": -122,
-          "fair_under": 122,
-          "L10": "6/10"
+          "line": 2.0,
+          "p_over": 0.196,
+          "fair_over": 411,
+          "fair_under": -411,
+          "L10": "1/10"
         },
         {
-          "line": 20.5,
-          "p_over": 0.453,
-          "fair_over": 121,
-          "fair_under": -121,
-          "L10": "4/10"
-        },
-        {
-          "line": 21.5,
-          "p_over": 0.415,
-          "fair_over": 141,
-          "fair_under": -141,
-          "L10": "4/10"
-        },
-        {
-          "line": 22.5,
-          "p_over": 0.379,
-          "fair_over": 164,
-          "fair_under": -164,
-          "L10": "4/10"
-        },
-        {
-          "line": 23.5,
-          "p_over": 0.315,
-          "fair_over": 217,
-          "fair_under": -217,
-          "L10": "3/10"
+          "line": 2.5,
+          "p_over": 0.142,
+          "fair_over": 602,
+          "fair_under": -602,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -860,56 +714,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bam Adebayo Over 19.5 pts",
+            "selection": "Bam Adebayo Over 0.5 threes",
             "side": "over",
-            "line": 19.5,
-            "odds": -113.0,
-            "model_raw": 0.5491,
-            "model_prob": 0.5295,
-            "market_prob": 0.5,
-            "fair_odds": -113,
-            "edge": 0.0295,
-            "edge_at_price": -0.0011,
-            "ev": -0.002,
+            "line": 0.5,
+            "odds": -217.0,
+            "model_raw": 0.7244,
+            "model_prob": 0.6915,
+            "market_prob": 0.642,
+            "fair_odds": -224,
+            "edge": 0.0494,
+            "edge_at_price": 0.0069,
+            "ev": 0.0101,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 19.5: 54.9% before shrink, this book's no-vig 50.0%.",
-              "Projection 20.03 (Normal(sd 6.8)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 14/26."
+              "Model over 0.5: 72.4% before shrink, this book's no-vig 64.2%.",
+              "Projection 1.24 (Poisson).",
+              "Hit rate over L5 4/5, L10 8/10, L20 14/20, all 16/26."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -108 or better.",
+            "next_step": "Monitor only; if anything, wait for -211 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bam Adebayo Under 19.5 pts",
+            "selection": "Bam Adebayo Under 0.5 threes",
             "side": "under",
-            "line": 19.5,
-            "odds": -113.0,
-            "model_raw": 0.4509,
-            "model_prob": 0.4705,
-            "market_prob": 0.5,
-            "fair_odds": 113,
-            "edge": -0.0295,
-            "edge_at_price": -0.06,
-            "ev": -0.1131,
+            "line": 0.5,
+            "odds": 162.0,
+            "model_raw": 0.2756,
+            "model_prob": 0.3085,
+            "market_prob": 0.358,
+            "fair_odds": 224,
+            "edge": -0.0494,
+            "edge_at_price": -0.0731,
+            "ev": -0.1916,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 19.5: 45.1% before shrink, this book's no-vig 50.0%.",
-              "Projection 20.03 (Normal(sd 6.8)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 14/26."
+              "Model under 0.5: 27.6% before shrink, this book's no-vig 35.8%.",
+              "Projection 1.24 (Poisson).",
+              "Hit rate over L5 4/5, L10 8/10, L20 14/20, all 16/26."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +117 or better.",
+            "next_step": "Pass. Only interesting at +231 or better.",
             "proven": false
           }
         }
@@ -1016,25 +870,25 @@
             "selection": "Bam Adebayo Over 32.5 pra",
             "side": "over",
             "line": 32.5,
-            "odds": -109.0,
+            "odds": -111.0,
             "model_raw": 0.4485,
-            "model_prob": 0.4642,
-            "market_prob": 0.4878,
+            "model_prob": 0.4659,
+            "market_prob": 0.4919,
             "fair_odds": 115,
-            "edge": -0.0236,
-            "edge_at_price": -0.0573,
-            "ev": -0.1099,
+            "edge": -0.026,
+            "edge_at_price": -0.0602,
+            "ev": -0.1144,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 32.5: 44.9% before shrink, this book's no-vig 48.8%.",
+              "Model over 32.5: 44.9% before shrink, this book's no-vig 49.2%.",
               "Projection 31.92 (Normal(sd 6.7)).",
               "Hit rate over L5 3/5, L10 4/10, L20 7/20, all 9/26."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +120 or better.",
+            "next_step": "Pass. Only interesting at +119 or better.",
             "proven": false
           }
         },
@@ -1044,25 +898,178 @@
             "selection": "Bam Adebayo Under 32.5 pra",
             "side": "under",
             "line": 32.5,
-            "odds": -121.0,
+            "odds": -119.0,
             "model_raw": 0.5515,
-            "model_prob": 0.5358,
-            "market_prob": 0.5122,
+            "model_prob": 0.5341,
+            "market_prob": 0.5081,
             "fair_odds": -115,
-            "edge": 0.0236,
-            "edge_at_price": -0.0118,
-            "ev": -0.0215,
+            "edge": 0.026,
+            "edge_at_price": -0.0092,
+            "ev": -0.017,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 32.5: 55.1% before shrink, this book's no-vig 51.2%.",
+              "Model under 32.5: 55.1% before shrink, this book's no-vig 50.8%.",
               "Projection 31.92 (Normal(sd 6.7)).",
               "Hit rate over L5 3/5, L10 4/10, L20 7/20, all 9/26."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -111 or better.",
+            "next_step": "Pass. Only interesting at -110 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Bam Adebayo",
+      "player_id": "4066261",
+      "team": "Miami Heat",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 19.5,
+      "projection": 20.03,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "11/20",
+        "all": "14/26"
+      },
+      "recent": [
+        30.0,
+        30.0,
+        11.0,
+        20.0,
+        20.0,
+        23.0,
+        8.0,
+        19.0,
+        25.0,
+        17.0
+      ],
+      "ladder": [
+        {
+          "line": 15.5,
+          "p_over": 0.747,
+          "fair_over": -296,
+          "fair_under": 296,
+          "L10": "8/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.715,
+          "fair_over": -251,
+          "fair_under": 251,
+          "L10": "8/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.652,
+          "fair_over": -187,
+          "fair_under": 187,
+          "L10": "7/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.616,
+          "fair_over": -160,
+          "fair_under": 160,
+          "L10": "7/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.549,
+          "fair_over": -122,
+          "fair_under": 122,
+          "L10": "6/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.453,
+          "fair_over": 121,
+          "fair_under": -121,
+          "L10": "4/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.415,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.379,
+          "fair_over": 164,
+          "fair_under": -164,
+          "L10": "4/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.315,
+          "fair_over": 217,
+          "fair_under": -217,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bam Adebayo Over 19.5 pts",
+            "side": "over",
+            "line": 19.5,
+            "odds": -108.0,
+            "model_raw": 0.5491,
+            "model_prob": 0.5253,
+            "market_prob": 0.4896,
+            "fair_odds": -111,
+            "edge": 0.0357,
+            "edge_at_price": 0.0061,
+            "ev": 0.0117,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 19.5: 54.9% before shrink, this book's no-vig 49.0%.",
+              "Projection 20.03 (Normal(sd 6.8)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 14/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -106 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bam Adebayo Under 19.5 pts",
+            "side": "under",
+            "line": 19.5,
+            "odds": -118.0,
+            "model_raw": 0.4509,
+            "model_prob": 0.4747,
+            "market_prob": 0.5104,
+            "fair_odds": 111,
+            "edge": -0.0357,
+            "edge_at_price": -0.0666,
+            "ev": -0.123,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 19.5: 45.1% before shrink, this book's no-vig 51.0%.",
+              "Projection 20.03 (Normal(sd 6.8)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 14/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +115 or better.",
             "proven": false
           }
         }
@@ -1171,18 +1178,18 @@
             "selection": "Brandon Ingram Over 4.5 ast",
             "side": "over",
             "line": 4.5,
-            "odds": 119.0,
+            "odds": 112.0,
             "model_raw": 0.3791,
-            "model_prob": 0.4034,
-            "market_prob": 0.4277,
-            "fair_odds": 148,
-            "edge": -0.0243,
-            "edge_at_price": -0.0532,
-            "ev": -0.1165,
+            "model_prob": 0.4103,
+            "market_prob": 0.4415,
+            "fair_odds": 144,
+            "edge": -0.0312,
+            "edge_at_price": -0.0614,
+            "ev": -0.1302,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 4.5: 37.9% before shrink, this book's no-vig 42.8%.",
+              "Model over 4.5: 37.9% before shrink, this book's no-vig 44.1%.",
               "Projection 4.17 (Poisson).",
               "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 6/24."
             ],
@@ -1193,7 +1200,7 @@
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +153 or better.",
+            "next_step": "Pass. Only interesting at +149 or better.",
             "proven": false
           }
         },
@@ -1203,18 +1210,18 @@
             "selection": "Brandon Ingram Under 4.5 ast",
             "side": "under",
             "line": 4.5,
-            "odds": -157.0,
+            "odds": -148.0,
             "model_raw": 0.6209,
-            "model_prob": 0.5966,
-            "market_prob": 0.5723,
-            "fair_odds": -148,
-            "edge": 0.0243,
-            "edge_at_price": -0.0143,
-            "ev": -0.0234,
+            "model_prob": 0.5897,
+            "market_prob": 0.5585,
+            "fair_odds": -144,
+            "edge": 0.0312,
+            "edge_at_price": -0.0071,
+            "ev": -0.0118,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 4.5: 62.1% before shrink, this book's no-vig 57.2%.",
+              "Model under 4.5: 62.1% before shrink, this book's no-vig 55.9%.",
               "Projection 4.17 (Poisson).",
               "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 6/24."
             ],
@@ -1225,165 +1232,7 @@
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -141 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Brandon Ingram",
-      "player_id": "3913176",
-      "team": "LA Clippers",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 1.5,
-      "projection": 1.24,
-      "hit_rates": {
-        "L5": "3/5",
-        "L10": "4/10",
-        "L20": "9/20",
-        "all": "10/24"
-      },
-      "recent": [
-        1.0,
-        1.0,
-        2.0,
-        2.0,
-        4.0,
-        0.0,
-        0.0,
-        2.0,
-        0.0,
-        0.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.956,
-          "fair_over": -2186,
-          "fair_under": 2186,
-          "L10": "6/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.665,
-          "fair_over": -199,
-          "fair_under": 199,
-          "L10": "6/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.531,
-          "fair_over": -113,
-          "fair_under": 113,
-          "L10": "4/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.374,
-          "fair_over": 168,
-          "fair_under": -168,
-          "L10": "4/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.185,
-          "fair_over": 440,
-          "fair_under": -440,
-          "L10": "1/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.142,
-          "fair_over": 605,
-          "fair_under": -605,
-          "L10": "1/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.085,
-          "fair_over": 1079,
-          "fair_under": -1079,
-          "L10": "1/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.082,
-          "fair_over": 1113,
-          "fair_under": -1113,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 9 games; added 15 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brandon Ingram Over 1.5 threes",
-            "side": "over",
-            "line": 1.5,
-            "odds": -106.0,
-            "model_raw": 0.3737,
-            "model_prob": 0.4277,
-            "market_prob": 0.4817,
-            "fair_odds": 134,
-            "edge": -0.054,
-            "edge_at_price": -0.0868,
-            "ev": -0.1688,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 1.5: 37.4% before shrink, this book's no-vig 48.2%.",
-              "Projection 1.24 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/24."
-            ],
-            "flags": [
-              "current season only 9 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 9 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +138 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brandon Ingram Under 1.5 threes",
-            "side": "under",
-            "line": 1.5,
-            "odds": -124.0,
-            "model_raw": 0.6263,
-            "model_prob": 0.5723,
-            "market_prob": 0.5183,
-            "fair_odds": -134,
-            "edge": 0.054,
-            "edge_at_price": 0.0187,
-            "ev": 0.0338,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 1.5: 62.6% before shrink, this book's no-vig 51.8%.",
-              "Projection 1.24 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/24."
-            ],
-            "flags": [
-              "current season only 9 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
-              "downgraded Medium -> Low",
-              "downgraded Medium -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -128 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at -137 or better.",
             "proven": false
           }
         }
@@ -1492,18 +1341,18 @@
             "selection": "Brandon Ingram Over 5.5 reb",
             "side": "over",
             "line": 5.5,
-            "odds": 110.0,
+            "odds": 104.0,
             "model_raw": 0.3829,
-            "model_prob": 0.4147,
-            "market_prob": 0.4466,
-            "fair_odds": 141,
-            "edge": -0.0318,
-            "edge_at_price": -0.0615,
-            "ev": -0.1291,
+            "model_prob": 0.4205,
+            "market_prob": 0.4581,
+            "fair_odds": 138,
+            "edge": -0.0376,
+            "edge_at_price": -0.0697,
+            "ev": -0.1422,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 5.5: 38.3% before shrink, this book's no-vig 44.7%.",
+              "Model over 5.5: 38.3% before shrink, this book's no-vig 45.8%.",
               "Projection 4.89 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 9/20, all 11/24."
             ],
@@ -1514,7 +1363,7 @@
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +146 or better.",
+            "next_step": "Pass. Only interesting at +143 or better.",
             "proven": false
           }
         },
@@ -1524,18 +1373,18 @@
             "selection": "Brandon Ingram Under 5.5 reb",
             "side": "under",
             "line": 5.5,
-            "odds": -144.0,
+            "odds": -138.0,
             "model_raw": 0.6171,
-            "model_prob": 0.5853,
-            "market_prob": 0.5534,
-            "fair_odds": -141,
-            "edge": 0.0318,
-            "edge_at_price": -0.0049,
-            "ev": -0.0083,
+            "model_prob": 0.5795,
+            "market_prob": 0.5419,
+            "fair_odds": -138,
+            "edge": 0.0376,
+            "edge_at_price": -0.0003,
+            "ev": -0.0006,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 5.5: 61.7% before shrink, this book's no-vig 55.3%.",
+              "Model under 5.5: 61.7% before shrink, this book's no-vig 54.2%.",
               "Projection 4.89 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 9/20, all 11/24."
             ],
@@ -1546,7 +1395,7 @@
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -135 or better.",
+            "next_step": "Pass. Only interesting at -132 or better.",
             "proven": false
           }
         }
@@ -1556,90 +1405,83 @@
       "player": "Brandon Ingram",
       "player_id": "3913176",
       "team": "LA Clippers",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 19.5,
-      "projection": 16.7,
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.24,
       "hit_rates": {
-        "L5": "2/5",
-        "L10": "2/10",
-        "L20": "6/20",
-        "all": "7/24"
+        "L5": "3/5",
+        "L10": "4/10",
+        "L20": "9/20",
+        "all": "10/24"
       },
       "recent": [
-        12.0,
-        22.0,
-        18.0,
-        35.0,
-        18.0,
-        8.0,
-        15.0,
-        18.0,
-        16.0,
-        1.0
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
       ],
       "ladder": [
         {
-          "line": 15.5,
-          "p_over": 0.566,
-          "fair_over": -130,
-          "fair_under": 130,
+          "line": 0.0,
+          "p_over": 0.956,
+          "fair_over": -2186,
+          "fair_under": 2186,
           "L10": "6/10"
         },
         {
-          "line": 16.5,
-          "p_over": 0.506,
-          "fair_over": -102,
-          "fair_under": 102,
-          "L10": "5/10"
+          "line": 0.5,
+          "p_over": 0.665,
+          "fair_over": -199,
+          "fair_under": 199,
+          "L10": "6/10"
         },
         {
-          "line": 17.5,
-          "p_over": 0.475,
-          "fair_over": 110,
-          "fair_under": -110,
-          "L10": "5/10"
+          "line": 1.0,
+          "p_over": 0.531,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "4/10"
         },
         {
-          "line": 18.5,
-          "p_over": 0.358,
-          "fair_over": 180,
-          "fair_under": -180,
-          "L10": "2/10"
+          "line": 1.5,
+          "p_over": 0.374,
+          "fair_over": 168,
+          "fair_under": -168,
+          "L10": "4/10"
         },
         {
-          "line": 19.5,
-          "p_over": 0.328,
-          "fair_over": 205,
-          "fair_under": -205,
-          "L10": "2/10"
-        },
-        {
-          "line": 20.5,
-          "p_over": 0.3,
-          "fair_over": 234,
-          "fair_under": -234,
-          "L10": "2/10"
-        },
-        {
-          "line": 21.5,
-          "p_over": 0.273,
-          "fair_over": 267,
-          "fair_under": -267,
-          "L10": "2/10"
-        },
-        {
-          "line": 22.5,
-          "p_over": 0.218,
-          "fair_over": 358,
-          "fair_under": -358,
+          "line": 2.0,
+          "p_over": 0.185,
+          "fair_over": 440,
+          "fair_under": -440,
           "L10": "1/10"
         },
         {
-          "line": 23.5,
-          "p_over": 0.195,
-          "fair_over": 413,
-          "fair_under": -413,
+          "line": 2.5,
+          "p_over": 0.142,
+          "fair_over": 605,
+          "fair_under": -605,
+          "L10": "1/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.085,
+          "fair_over": 1079,
+          "fair_under": -1079,
+          "L10": "1/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.082,
+          "fair_over": 1113,
+          "fair_under": -1113,
           "L10": "1/10"
         }
       ],
@@ -1652,70 +1494,70 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandon Ingram Over 19.5 pts",
+            "selection": "Brandon Ingram Over 1.5 threes",
             "side": "over",
-            "line": 19.5,
-            "odds": -120.0,
-            "model_raw": 0.328,
-            "model_prob": 0.4213,
-            "market_prob": 0.5146,
-            "fair_odds": 137,
-            "edge": -0.0933,
-            "edge_at_price": -0.1242,
-            "ev": -0.2276,
+            "line": 1.5,
+            "odds": -115.0,
+            "model_raw": 0.3737,
+            "model_prob": 0.4368,
+            "market_prob": 0.5,
+            "fair_odds": 129,
+            "edge": -0.0632,
+            "edge_at_price": -0.098,
+            "ev": -0.1833,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 19.5: 32.8% before shrink, this book's no-vig 51.5%.",
-              "Projection 16.7 (Normal(sd 8.5)).",
-              "Hit rate over L5 2/5, L10 2/10, L20 6/20, all 7/24."
+              "Model over 1.5: 37.4% before shrink, this book's no-vig 50.0%.",
+              "Projection 1.24 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/24."
             ],
             "flags": [
               "current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
-              "model far from market (33% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (33% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +142 or better.",
+            "next_step": "Pass. Only interesting at +134 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandon Ingram Under 19.5 pts",
+            "selection": "Brandon Ingram Under 1.5 threes",
             "side": "under",
-            "line": 19.5,
-            "odds": -106.0,
-            "model_raw": 0.672,
-            "model_prob": 0.5787,
-            "market_prob": 0.4854,
-            "fair_odds": -137,
-            "edge": 0.0933,
-            "edge_at_price": 0.0642,
-            "ev": 0.1247,
+            "line": 1.5,
+            "odds": -115.0,
+            "model_raw": 0.6263,
+            "model_prob": 0.5632,
+            "market_prob": 0.5,
+            "fair_odds": -129,
+            "edge": 0.0632,
+            "edge_at_price": 0.0283,
+            "ev": 0.0528,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 19.5: 67.2% before shrink, this book's no-vig 48.5%.",
-              "Projection 16.7 (Normal(sd 8.5)).",
-              "Hit rate over L5 2/5, L10 2/10, L20 6/20, all 7/24."
+              "Model under 1.5: 62.6% before shrink, this book's no-vig 50.0%.",
+              "Projection 1.24 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/24."
             ],
             "flags": [
               "current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
-              "model far from market (67% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
-              "model far from market (67% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -131 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -123 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -1727,13 +1569,13 @@
       "team": "LA Clippers",
       "stat": "pra",
       "stat_label": "PRA",
-      "line": 29.5,
+      "line": 31.5,
       "projection": 25.75,
       "hit_rates": {
-        "L5": "4/5",
-        "L10": "4/10",
-        "L20": "7/20",
-        "all": "7/24"
+        "L5": "3/5",
+        "L10": "3/10",
+        "L20": "6/20",
+        "all": "6/24"
       },
       "recent": [
         17.0,
@@ -1748,20 +1590,6 @@
         4.0
       ],
       "ladder": [
-        {
-          "line": 25.5,
-          "p_over": 0.536,
-          "fair_over": -115,
-          "fair_under": 115,
-          "L10": "6/10"
-        },
-        {
-          "line": 26.5,
-          "p_over": 0.51,
-          "fair_over": -104,
-          "fair_under": 104,
-          "L10": "6/10"
-        },
         {
           "line": 27.5,
           "p_over": 0.427,
@@ -1810,6 +1638,20 @@
           "fair_over": 329,
           "fair_under": -329,
           "L10": "2/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.186,
+          "fair_over": 439,
+          "fair_under": -439,
+          "L10": "1/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.169,
+          "fair_over": 493,
+          "fair_under": -493,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1821,70 +1663,239 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandon Ingram Over 29.5 pra",
+            "selection": "Brandon Ingram Over 31.5 pra",
             "side": "over",
-            "line": 29.5,
-            "odds": -117.0,
-            "model_raw": 0.3778,
-            "model_prob": 0.4414,
-            "market_prob": 0.5051,
-            "fair_odds": 127,
-            "edge": -0.0636,
-            "edge_at_price": -0.0977,
-            "ev": -0.1813,
+            "line": 31.5,
+            "odds": -105.0,
+            "model_raw": 0.303,
+            "model_prob": 0.3913,
+            "market_prob": 0.4797,
+            "fair_odds": 156,
+            "edge": -0.0883,
+            "edge_at_price": -0.1208,
+            "ev": -0.2359,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 29.5: 37.8% before shrink, this book's no-vig 50.5%.",
+              "Model over 31.5: 30.3% before shrink, this book's no-vig 48.0%.",
               "Projection 25.75 (Normal(sd 10.2)).",
-              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 7/24."
+              "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 6/24."
             ],
             "flags": [
               "current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
-              "model far from market (38% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (38% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (30% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (30% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +131 or better.",
+            "next_step": "Pass. Only interesting at +161 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brandon Ingram Under 29.5 pra",
+            "selection": "Brandon Ingram Under 31.5 pra",
             "side": "under",
-            "line": 29.5,
-            "odds": -112.0,
-            "model_raw": 0.6222,
-            "model_prob": 0.5586,
-            "market_prob": 0.4949,
-            "fair_odds": -127,
-            "edge": 0.0636,
-            "edge_at_price": 0.0303,
-            "ev": 0.0573,
+            "line": 31.5,
+            "odds": -125.0,
+            "model_raw": 0.697,
+            "model_prob": 0.6087,
+            "market_prob": 0.5203,
+            "fair_odds": -156,
+            "edge": 0.0883,
+            "edge_at_price": 0.0531,
+            "ev": 0.0956,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 29.5: 62.2% before shrink, this book's no-vig 49.5%.",
+              "Model under 31.5: 69.7% before shrink, this book's no-vig 52.0%.",
               "Projection 25.75 (Normal(sd 10.2)).",
-              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 7/24."
+              "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 6/24."
             ],
             "flags": [
               "current season only 9 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
               "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
-              "model far from market (62% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (70% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
-              "model far from market (62% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (70% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -121 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -148 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Brandon Ingram",
+      "player_id": "3913176",
+      "team": "LA Clippers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 21.5,
+      "projection": 16.7,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "2/10",
+        "L20": "6/20",
+        "all": "7/24"
+      },
+      "recent": [
+        12.0,
+        22.0,
+        18.0,
+        35.0,
+        18.0,
+        8.0,
+        15.0,
+        18.0,
+        16.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 17.5,
+          "p_over": 0.475,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "5/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.358,
+          "fair_over": 180,
+          "fair_under": -180,
+          "L10": "2/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.328,
+          "fair_over": 205,
+          "fair_under": -205,
+          "L10": "2/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.3,
+          "fair_over": 234,
+          "fair_under": -234,
+          "L10": "2/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.273,
+          "fair_over": 267,
+          "fair_under": -267,
+          "L10": "2/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.218,
+          "fair_over": 358,
+          "fair_under": -358,
+          "L10": "1/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.195,
+          "fair_over": 413,
+          "fair_under": -413,
+          "L10": "1/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.174,
+          "fair_over": 475,
+          "fair_under": -475,
+          "L10": "1/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.155,
+          "fair_over": 545,
+          "fair_under": -545,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 9 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brandon Ingram Over 21.5 pts",
+            "side": "over",
+            "line": 21.5,
+            "odds": -107.0,
+            "model_raw": 0.2727,
+            "model_prob": 0.3796,
+            "market_prob": 0.4866,
+            "fair_odds": 163,
+            "edge": -0.1069,
+            "edge_at_price": -0.1373,
+            "ev": -0.2656,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 21.5: 27.3% before shrink, this book's no-vig 48.7%.",
+              "Projection 16.7 (Normal(sd 8.5)).",
+              "Hit rate over L5 2/5, L10 2/10, L20 6/20, all 7/24."
+            ],
+            "flags": [
+              "current season only 9 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
+              "model far from market (27% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (27% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +169 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brandon Ingram Under 21.5 pts",
+            "side": "under",
+            "line": 21.5,
+            "odds": -120.0,
+            "model_raw": 0.7273,
+            "model_prob": 0.6204,
+            "market_prob": 0.5134,
+            "fair_odds": -163,
+            "edge": 0.1069,
+            "edge_at_price": 0.0749,
+            "ev": 0.1373,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 21.5: 72.7% before shrink, this book's no-vig 51.3%.",
+              "Projection 16.7 (Normal(sd 8.5)).",
+              "Hit rate over L5 2/5, L10 2/10, L20 6/20, all 7/24."
+            ],
+            "flags": [
+              "current season only 9 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 9 games; added 15 from prior season (role/team may differ)",
+              "model far from market (73% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (73% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -155 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -1984,25 +1995,25 @@
             "selection": "Brook Lopez Over 1.5 ast",
             "side": "over",
             "line": 1.5,
-            "odds": 128.0,
+            "odds": 120.0,
             "model_raw": 0.4359,
-            "model_prob": 0.426,
-            "market_prob": 0.4111,
-            "fair_odds": 135,
-            "edge": 0.0149,
-            "edge_at_price": -0.0126,
-            "ev": -0.0288,
+            "model_prob": 0.4319,
+            "market_prob": 0.426,
+            "fair_odds": 132,
+            "edge": 0.0059,
+            "edge_at_price": -0.0226,
+            "ev": -0.0497,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 1.5: 43.6% before shrink, this book's no-vig 41.1%.",
+              "Model over 1.5: 43.6% before shrink, this book's no-vig 42.6%.",
               "Projection 1.51 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 8/20, all 10/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +139 or better.",
+            "next_step": "Pass. Only interesting at +136 or better.",
             "proven": false
           }
         },
@@ -2012,171 +2023,25 @@
             "selection": "Brook Lopez Under 1.5 ast",
             "side": "under",
             "line": 1.5,
-            "odds": -169.0,
+            "odds": -158.0,
             "model_raw": 0.5641,
-            "model_prob": 0.574,
-            "market_prob": 0.5889,
-            "fair_odds": -135,
-            "edge": -0.0149,
-            "edge_at_price": -0.0542,
-            "ev": -0.0863,
+            "model_prob": 0.5681,
+            "market_prob": 0.574,
+            "fair_odds": -132,
+            "edge": -0.0059,
+            "edge_at_price": -0.0444,
+            "ev": -0.0724,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 1.5: 56.4% before shrink, this book's no-vig 58.9%.",
+              "Model under 1.5: 56.4% before shrink, this book's no-vig 57.4%.",
               "Projection 1.51 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 8/20, all 10/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -129 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Brook Lopez",
-      "player_id": "3448",
-      "team": "LA Clippers",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 1.5,
-      "projection": 1.34,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "3/10",
-        "L20": "7/20",
-        "all": "9/25"
-      },
-      "recent": [
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        4.0,
-        2.0,
-        1.0,
-        2.0,
-        1.0,
-        1.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.961,
-          "fair_over": -2471,
-          "fair_under": 2471,
-          "L10": "7/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.714,
-          "fair_over": -249,
-          "fair_under": 249,
-          "L10": "7/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.564,
-          "fair_over": -129,
-          "fair_under": 129,
-          "L10": "3/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.369,
-          "fair_over": 171,
-          "fair_under": -171,
-          "L10": "3/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.2,
-          "fair_over": 399,
-          "fair_under": -399,
-          "L10": "1/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.158,
-          "fair_over": 533,
-          "fair_under": -533,
-          "L10": "1/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.093,
-          "fair_over": 976,
-          "fair_under": -976,
-          "L10": "1/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.089,
-          "fair_over": 1020,
-          "fair_under": -1020,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brook Lopez Over 1.5 threes",
-            "side": "over",
-            "line": 1.5,
-            "odds": 146.0,
-            "model_raw": 0.3693,
-            "model_prob": 0.3741,
-            "market_prob": 0.3812,
-            "fair_odds": 167,
-            "edge": -0.0071,
-            "edge_at_price": -0.0324,
-            "ev": -0.0798,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 1.5: 36.9% before shrink, this book's no-vig 38.1%.",
-              "Projection 1.34 (Poisson).",
-              "Hit rate over L5 1/5, L10 3/10, L20 7/20, all 9/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +173 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brook Lopez Under 1.5 threes",
-            "side": "under",
-            "line": 1.5,
-            "odds": -194.0,
-            "model_raw": 0.6307,
-            "model_prob": 0.6259,
-            "market_prob": 0.6188,
-            "fair_odds": -167,
-            "edge": 0.0071,
-            "edge_at_price": -0.0339,
-            "ev": -0.0514,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 1.5: 63.1% before shrink, this book's no-vig 61.9%.",
-              "Projection 1.34 (Poisson).",
-              "Hit rate over L5 1/5, L10 3/10, L20 7/20, all 9/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -159 or better.",
+            "next_step": "Pass. Only interesting at -126 or better.",
             "proven": false
           }
         }
@@ -2283,18 +2148,18 @@
             "selection": "Brook Lopez Over 4.5 reb",
             "side": "over",
             "line": 4.5,
-            "odds": -105.0,
+            "odds": -104.0,
             "model_raw": 0.4994,
-            "model_prob": 0.4915,
-            "market_prob": 0.4797,
-            "fair_odds": 103,
-            "edge": 0.0118,
-            "edge_at_price": -0.0207,
-            "ev": -0.0404,
+            "model_prob": 0.4907,
+            "market_prob": 0.4776,
+            "fair_odds": 104,
+            "edge": 0.0131,
+            "edge_at_price": -0.0191,
+            "ev": -0.0375,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 4.5: 49.9% before shrink, this book's no-vig 48.0%.",
+              "Model over 4.5: 49.9% before shrink, this book's no-vig 47.8%.",
               "Projection 4.91 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 13/25."
             ],
@@ -2311,25 +2176,25 @@
             "selection": "Brook Lopez Under 4.5 reb",
             "side": "under",
             "line": 4.5,
-            "odds": -125.0,
+            "odds": -126.0,
             "model_raw": 0.5006,
-            "model_prob": 0.5085,
-            "market_prob": 0.5203,
-            "fair_odds": -103,
-            "edge": -0.0118,
-            "edge_at_price": -0.0471,
-            "ev": -0.0847,
+            "model_prob": 0.5093,
+            "market_prob": 0.5224,
+            "fair_odds": -104,
+            "edge": -0.0131,
+            "edge_at_price": -0.0482,
+            "ev": -0.0865,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 4.5: 50.1% before shrink, this book's no-vig 52.0%.",
+              "Model under 4.5: 50.1% before shrink, this book's no-vig 52.2%.",
               "Projection 4.91 (Poisson).",
               "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 13/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +101 or better.",
+            "next_step": "Pass. Only interesting at +100 or better.",
             "proven": false
           }
         }
@@ -2339,91 +2204,84 @@
       "player": "Brook Lopez",
       "player_id": "3448",
       "team": "LA Clippers",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 10.5,
-      "projection": 10.39,
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.34,
       "hit_rates": {
         "L5": "1/5",
         "L10": "3/10",
-        "L20": "10/20",
-        "all": "14/25"
+        "L20": "7/20",
+        "all": "9/25"
       },
       "recent": [
-        7.0,
-        0.0,
-        7.0,
         1.0,
-        26.0,
-        6.0,
-        14.0,
-        17.0,
-        6.0,
-        3.0
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.0,
+        1.0,
+        2.0,
+        1.0,
+        1.0
       ],
       "ladder": [
         {
-          "line": 8.5,
-          "p_over": 0.505,
-          "fair_over": -102,
-          "fair_under": 102,
+          "line": 0.0,
+          "p_over": 0.961,
+          "fair_over": -2471,
+          "fair_under": 2471,
+          "L10": "7/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.714,
+          "fair_over": -249,
+          "fair_under": 249,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.564,
+          "fair_over": -129,
+          "fair_under": 129,
           "L10": "3/10"
         },
         {
-          "line": 9.0,
-          "p_over": 0.491,
-          "fair_over": 104,
-          "fair_under": -104,
+          "line": 1.5,
+          "p_over": 0.369,
+          "fair_over": 171,
+          "fair_under": -171,
           "L10": "3/10"
         },
         {
-          "line": 9.5,
-          "p_over": 0.472,
-          "fair_over": 112,
-          "fair_under": -112,
-          "L10": "3/10"
+          "line": 2.0,
+          "p_over": 0.2,
+          "fair_over": 399,
+          "fair_under": -399,
+          "L10": "1/10"
         },
         {
-          "line": 10.0,
-          "p_over": 0.456,
-          "fair_over": 120,
-          "fair_under": -120,
-          "L10": "3/10"
+          "line": 2.5,
+          "p_over": 0.158,
+          "fair_over": 533,
+          "fair_under": -533,
+          "L10": "1/10"
         },
         {
-          "line": 10.5,
-          "p_over": 0.438,
-          "fair_over": 128,
-          "fair_under": -128,
-          "L10": "3/10"
+          "line": 3.0,
+          "p_over": 0.093,
+          "fair_over": 976,
+          "fair_under": -976,
+          "L10": "1/10"
         },
         {
-          "line": 11.0,
-          "p_over": 0.42,
-          "fair_over": 138,
-          "fair_under": -138,
-          "L10": "3/10"
-        },
-        {
-          "line": 11.5,
-          "p_over": 0.404,
-          "fair_over": 147,
-          "fair_under": -147,
-          "L10": "3/10"
-        },
-        {
-          "line": 12.0,
-          "p_over": 0.385,
-          "fair_over": 160,
-          "fair_under": -160,
-          "L10": "3/10"
-        },
-        {
-          "line": 12.5,
-          "p_over": 0.371,
-          "fair_over": 170,
-          "fair_under": -170,
-          "L10": "3/10"
+          "line": 3.5,
+          "p_over": 0.089,
+          "fair_over": 1020,
+          "fair_under": -1020,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2433,56 +2291,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brook Lopez Over 10.5 pts",
+            "selection": "Brook Lopez Over 1.5 threes",
             "side": "over",
-            "line": 10.5,
-            "odds": -104.0,
-            "model_raw": 0.4379,
-            "model_prob": 0.4549,
-            "market_prob": 0.4803,
-            "fair_odds": 120,
-            "edge": -0.0255,
-            "edge_at_price": -0.0549,
-            "ev": -0.1078,
+            "line": 1.5,
+            "odds": 134.0,
+            "model_raw": 0.3693,
+            "model_prob": 0.3817,
+            "market_prob": 0.4003,
+            "fair_odds": 162,
+            "edge": -0.0186,
+            "edge_at_price": -0.0457,
+            "ev": -0.1068,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 10.5: 43.8% before shrink, this book's no-vig 48.0%.",
-              "Projection 10.39 (Normal(sd 7.6)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 14/25."
+              "Model over 1.5: 36.9% before shrink, this book's no-vig 40.0%.",
+              "Projection 1.34 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 7/20, all 9/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +124 or better.",
+            "next_step": "Pass. Only interesting at +167 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brook Lopez Under 10.5 pts",
+            "selection": "Brook Lopez Under 1.5 threes",
             "side": "under",
-            "line": 10.5,
-            "odds": -123.0,
-            "model_raw": 0.5621,
-            "model_prob": 0.5451,
-            "market_prob": 0.5197,
-            "fair_odds": -120,
-            "edge": 0.0255,
-            "edge_at_price": -0.0064,
-            "ev": -0.0117,
+            "line": 1.5,
+            "odds": -178.0,
+            "model_raw": 0.6307,
+            "model_prob": 0.6183,
+            "market_prob": 0.5997,
+            "fair_odds": -162,
+            "edge": 0.0186,
+            "edge_at_price": -0.022,
+            "ev": -0.0343,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 10.5: 56.2% before shrink, this book's no-vig 52.0%.",
-              "Projection 10.39 (Normal(sd 7.6)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 14/25."
+              "Model under 1.5: 63.1% before shrink, this book's no-vig 60.0%.",
+              "Projection 1.34 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 7/20, all 9/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -115 or better.",
+            "next_step": "Pass. Only interesting at -154 or better.",
             "proven": false
           }
         }
@@ -2494,7 +2352,7 @@
       "team": "LA Clippers",
       "stat": "pra",
       "stat_label": "PRA",
-      "line": 16.5,
+      "line": 15.5,
       "projection": 16.81,
       "hit_rates": {
         "L5": "1/5",
@@ -2515,6 +2373,13 @@
         8.0
       ],
       "ladder": [
+        {
+          "line": 11.5,
+          "p_over": 0.602,
+          "fair_over": -151,
+          "fair_under": 151,
+          "L10": "4/10"
+        },
         {
           "line": 12.5,
           "p_over": 0.55,
@@ -2570,12 +2435,158 @@
           "fair_over": 168,
           "fair_under": -168,
           "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brook Lopez Over 15.5 pra",
+            "side": "over",
+            "line": 15.5,
+            "odds": -119.0,
+            "model_raw": 0.4754,
+            "model_prob": 0.4889,
+            "market_prob": 0.5092,
+            "fair_odds": 105,
+            "edge": -0.0203,
+            "edge_at_price": -0.0545,
+            "ev": -0.1002,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 15.5: 47.5% before shrink, this book's no-vig 50.9%.",
+              "Projection 16.81 (Normal(sd 10.1)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 11/20, all 15/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Brook Lopez Under 15.5 pra",
+            "side": "under",
+            "line": 15.5,
+            "odds": -110.0,
+            "model_raw": 0.5246,
+            "model_prob": 0.5111,
+            "market_prob": 0.4908,
+            "fair_odds": -105,
+            "edge": 0.0203,
+            "edge_at_price": -0.0127,
+            "ev": -0.0243,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 15.5: 52.5% before shrink, this book's no-vig 49.1%.",
+              "Projection 16.81 (Normal(sd 10.1)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 11/20, all 15/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -100 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Brook Lopez",
+      "player_id": "3448",
+      "team": "LA Clippers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 9.5,
+      "projection": 10.39,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "10/20",
+        "all": "14/25"
+      },
+      "recent": [
+        7.0,
+        0.0,
+        7.0,
+        1.0,
+        26.0,
+        6.0,
+        14.0,
+        17.0,
+        6.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 7.5,
+          "p_over": 0.537,
+          "fair_over": -116,
+          "fair_under": 116,
+          "L10": "3/10"
         },
         {
-          "line": 20.5,
-          "p_over": 0.349,
-          "fair_over": 187,
-          "fair_under": -187,
+          "line": 8.0,
+          "p_over": 0.525,
+          "fair_over": -111,
+          "fair_under": 111,
+          "L10": "3/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.505,
+          "fair_over": -102,
+          "fair_under": 102,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.491,
+          "fair_over": 104,
+          "fair_under": -104,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.472,
+          "fair_over": 112,
+          "fair_under": -112,
+          "L10": "3/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.456,
+          "fair_over": 120,
+          "fair_under": -120,
+          "L10": "3/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "3/10"
+        },
+        {
+          "line": 11.0,
+          "p_over": 0.42,
+          "fair_over": 138,
+          "fair_under": -138,
+          "L10": "3/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.404,
+          "fair_over": 147,
+          "fair_under": -147,
           "L10": "3/10"
         }
       ],
@@ -2586,56 +2597,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brook Lopez Over 16.5 pra",
+            "selection": "Brook Lopez Over 9.5 pts",
             "side": "over",
-            "line": 16.5,
-            "odds": -112.0,
-            "model_raw": 0.4497,
-            "model_prob": 0.4678,
-            "market_prob": 0.4949,
-            "fair_odds": 114,
-            "edge": -0.0271,
-            "edge_at_price": -0.0605,
-            "ev": -0.1146,
+            "line": 9.5,
+            "odds": -115.0,
+            "model_raw": 0.4717,
+            "model_prob": 0.4847,
+            "market_prob": 0.5042,
+            "fair_odds": 106,
+            "edge": -0.0195,
+            "edge_at_price": -0.0502,
+            "ev": -0.0939,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 16.5: 45.0% before shrink, this book's no-vig 49.5%.",
-              "Projection 16.81 (Normal(sd 10.1)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 11/20, all 15/25."
+              "Model over 9.5: 47.2% before shrink, this book's no-vig 50.4%.",
+              "Projection 10.39 (Normal(sd 7.6)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 14/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +118 or better.",
+            "next_step": "Pass. Only interesting at +110 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brook Lopez Under 16.5 pra",
+            "selection": "Brook Lopez Under 9.5 pts",
             "side": "under",
-            "line": 16.5,
-            "odds": -117.0,
-            "model_raw": 0.5503,
-            "model_prob": 0.5322,
-            "market_prob": 0.5051,
-            "fair_odds": -114,
-            "edge": 0.0271,
-            "edge_at_price": -0.007,
-            "ev": -0.0129,
+            "line": 9.5,
+            "odds": -111.0,
+            "model_raw": 0.5283,
+            "model_prob": 0.5153,
+            "market_prob": 0.4958,
+            "fair_odds": -106,
+            "edge": 0.0195,
+            "edge_at_price": -0.0107,
+            "ev": -0.0204,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 16.5: 55.0% before shrink, this book's no-vig 50.5%.",
-              "Projection 16.81 (Normal(sd 10.1)).",
-              "Hit rate over L5 1/5, L10 3/10, L20 11/20, all 15/25."
+              "Model under 9.5: 52.8% before shrink, this book's no-vig 49.6%.",
+              "Projection 10.39 (Normal(sd 7.6)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 14/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -109 or better.",
+            "next_step": "Pass. Only interesting at -102 or better.",
             "proven": false
           }
         }
@@ -2742,30 +2753,25 @@
             "selection": "Darius Garland Over 6.5 ast",
             "side": "over",
             "line": 6.5,
-            "odds": 117.0,
+            "odds": -115.0,
             "model_raw": 0.6151,
-            "model_prob": 0.5415,
-            "market_prob": 0.4312,
-            "fair_odds": -118,
-            "edge": 0.1103,
-            "edge_at_price": 0.0807,
-            "ev": 0.1752,
-            "tier": "Low",
+            "model_prob": 0.5691,
+            "market_prob": 0.5,
+            "fair_odds": -132,
+            "edge": 0.0691,
+            "edge_at_price": 0.0342,
+            "ev": 0.0639,
+            "tier": "High",
             "data_quality": "High",
             "reasons": [
-              "Model over 6.5: 61.5% before shrink, this book's no-vig 43.1%.",
+              "Model over 6.5: 61.5% before shrink, this book's no-vig 50.0%.",
               "Projection 6.95 (Poisson).",
               "Hit rate over L5 4/5, L10 8/10, L20 15/20, all 16/25."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (62% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (62% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -113 or better and re-check injuries near start.",
+            "next_step": "Playable at -126 or better (current -115); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
@@ -2775,28 +2781,25 @@
             "selection": "Darius Garland Under 6.5 ast",
             "side": "under",
             "line": 6.5,
-            "odds": -155.0,
+            "odds": -115.0,
             "model_raw": 0.3849,
-            "model_prob": 0.4585,
-            "market_prob": 0.5688,
-            "fair_odds": 118,
-            "edge": -0.1103,
-            "edge_at_price": -0.1494,
-            "ev": -0.2458,
+            "model_prob": 0.4309,
+            "market_prob": 0.5,
+            "fair_odds": 132,
+            "edge": -0.0691,
+            "edge_at_price": -0.1039,
+            "ev": -0.1943,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 6.5: 38.5% before shrink, this book's no-vig 56.9%.",
+              "Model under 6.5: 38.5% before shrink, this book's no-vig 50.0%.",
               "Projection 6.95 (Poisson).",
               "Hit rate over L5 4/5, L10 8/10, L20 15/20, all 16/25."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (38% vs 57%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (38% vs 57%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +122 or better.",
+            "next_step": "Pass. Only interesting at +137 or better.",
             "proven": false
           }
         }

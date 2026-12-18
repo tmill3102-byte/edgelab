@@ -33,13 +33,13 @@
   },
   "lines": {
     "draftkings": {
+      "spread_home": -1.5,
+      "spread_home_odds": 110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -130.0,
       "total": 5.5,
       "over_odds": -130.0,
       "under_odds": 110.0,
-      "spread_away": 1.5,
-      "spread_away_odds": -125.0,
-      "spread_home": -1.5,
-      "spread_home_odds": 105.0,
       "ml_home": -238.0,
       "ml_away": 195.0
     }
@@ -66,6 +66,12 @@
       }
     ],
     "away": [
+      {
+        "name": "Zayne Parekh",
+        "status": "Out",
+        "pos": "D",
+        "key": false
+      },
       {
         "name": "Brennan Othmann",
         "status": "Injured Reserve",
@@ -160,38 +166,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "CGY +1.5",
-              "side": "away",
-              "line": 1.5,
-              "odds": -125.0,
-              "model_raw": 0.5334,
-              "model_prob": 0.5327,
-              "market_prob": 0.5325,
-              "fair_odds": -114,
-              "edge": 0.0003,
-              "edge_at_price": -0.0228,
-              "ev": -0.0411,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model CGY +1.5 covers 53.3% vs market 53.2%.",
-                "Projected margin FLA +1.3 vs line FLA -1.5.",
-                "CGY L5 WWLLL (MOV -1.1), FLA L5 WWWLL (MOV 0.4)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -109 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "home",
           "offers": {
             "draftkings": {
@@ -199,18 +173,18 @@
               "selection": "FLA -1.5",
               "side": "home",
               "line": -1.5,
-              "odds": 105.0,
+              "odds": 110.0,
               "model_raw": 0.4666,
-              "model_prob": 0.4673,
-              "market_prob": 0.4675,
-              "fair_odds": 114,
-              "edge": -0.0003,
-              "edge_at_price": -0.0205,
-              "ev": -0.0421,
+              "model_prob": 0.4598,
+              "market_prob": 0.4573,
+              "fair_odds": 118,
+              "edge": 0.0025,
+              "edge_at_price": -0.0164,
+              "ev": -0.0345,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model FLA -1.5 covers 46.7% vs market 46.8%.",
+                "Model FLA -1.5 covers 46.7% vs market 45.7%.",
                 "Projected margin FLA +1.3 vs line FLA -1.5.",
                 "CGY L5 WWLLL (MOV -1.1), FLA L5 WWWLL (MOV 0.4)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
@@ -220,7 +194,39 @@
                 "injury news: key player status uncertain - Matthew Tkachuk (Day-To-Day)"
               ],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +118 or better.",
+              "next_step": "Pass. Only interesting at +122 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "CGY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -130.0,
+              "model_raw": 0.5334,
+              "model_prob": 0.5402,
+              "market_prob": 0.5427,
+              "fair_odds": -118,
+              "edge": -0.0025,
+              "edge_at_price": -0.025,
+              "ev": -0.0442,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model CGY +1.5 covers 53.3% vs market 54.3%.",
+                "Projected margin FLA +1.3 vs line FLA -1.5.",
+                "CGY L5 WWLLL (MOV -1.1), FLA L5 WWWLL (MOV 0.4)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -113 or better.",
               "proven": true
             }
           }
@@ -239,7 +245,7 @@
               "side": "over",
               "line": 5.5,
               "odds": -130.0,
-              "model_raw": 0.5953,
+              "model_raw": 0.5952,
               "model_prob": 0.5427,
               "market_prob": 0.5427,
               "fair_odds": -119,
@@ -271,7 +277,7 @@
               "side": "under",
               "line": 5.5,
               "odds": 110.0,
-              "model_raw": 0.4047,
+              "model_raw": 0.4048,
               "model_prob": 0.4573,
               "market_prob": 0.4573,
               "fair_odds": 119,

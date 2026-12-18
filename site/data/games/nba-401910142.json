@@ -94,7 +94,7 @@
   "model_summary": "Margin MIN +3.0 \u00b7 total 225.7",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: MIN 69.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: MIN 69.5% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin MIN +3.0, total 225.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -106,18 +106,6 @@
         "key": false
       },
       {
-        "name": "Jonathan Kuminga",
-        "status": "Day-To-Day",
-        "pos": "F",
-        "key": false
-      },
-      {
-        "name": "Bones Hyland",
-        "status": "Day-To-Day",
-        "pos": "G",
-        "key": false
-      },
-      {
         "name": "Joan Beringer",
         "status": "Out",
         "pos": "F",
@@ -125,6 +113,12 @@
       },
       {
         "name": "Donte DiVincenzo",
+        "status": "Out",
+        "pos": "G",
+        "key": false
+      },
+      {
+        "name": "Anthony Edwards",
         "status": "Out",
         "pos": "G",
         "key": false
@@ -887,13 +881,13 @@
       "team": "Los Angeles Lakers",
       "stat": "ast",
       "stat_label": "Assists",
-      "line": 5.5,
+      "line": 4.5,
       "projection": 5.02,
       "hit_rates": {
         "L5": "3/5",
-        "L10": "4/10",
-        "L20": "7/20",
-        "all": "7/20"
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "10/20"
       },
       "recent": [
         4.0,
@@ -908,6 +902,20 @@
         4.0
       ],
       "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.862,
+          "fair_over": -623,
+          "fair_under": 623,
+          "L10": "9/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.849,
+          "fair_over": -561,
+          "fair_under": 561,
+          "L10": "9/10"
+        },
         {
           "line": 3.5,
           "p_over": 0.771,
@@ -956,20 +964,6 @@
           "fair_over": 310,
           "fair_under": -310,
           "L10": "2/10"
-        },
-        {
-          "line": 7.0,
-          "p_over": 0.162,
-          "fair_over": 517,
-          "fair_under": -517,
-          "L10": "1/10"
-        },
-        {
-          "line": 7.5,
-          "p_over": 0.146,
-          "fair_over": 583,
-          "fair_under": -583,
-          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -979,64 +973,209 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Over 5.5 ast",
+            "selection": "Austin Reaves Over 4.5 ast",
             "side": "over",
-            "line": 5.5,
-            "odds": -128.0,
-            "model_raw": 0.3977,
-            "model_prob": 0.4487,
-            "market_prob": 0.5253,
-            "fair_odds": 123,
-            "edge": -0.0765,
-            "edge_at_price": -0.1127,
-            "ev": -0.2007,
+            "line": 4.5,
+            "odds": -162.0,
+            "model_raw": 0.541,
+            "model_prob": 0.5565,
+            "market_prob": 0.5796,
+            "fair_odds": -125,
+            "edge": -0.0232,
+            "edge_at_price": -0.0619,
+            "ev": -0.1001,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 5.5: 39.8% before shrink, this book's no-vig 52.5%.",
+              "Model over 4.5: 54.1% before shrink, this book's no-vig 58.0%.",
               "Projection 5.02 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 7/20, all 7/20."
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 10/20."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (40% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (40% vs 53%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +127 or better.",
+            "next_step": "Pass. Only interesting at -120 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Under 5.5 ast",
+            "selection": "Austin Reaves Under 4.5 ast",
             "side": "under",
-            "line": 5.5,
-            "odds": -103.0,
-            "model_raw": 0.6023,
-            "model_prob": 0.5513,
-            "market_prob": 0.4747,
-            "fair_odds": -123,
-            "edge": 0.0765,
-            "edge_at_price": 0.0439,
-            "ev": 0.0865,
+            "line": 4.5,
+            "odds": 123.0,
+            "model_raw": 0.459,
+            "model_prob": 0.4435,
+            "market_prob": 0.4204,
+            "fair_odds": 125,
+            "edge": 0.0232,
+            "edge_at_price": -0.0049,
+            "ev": -0.0109,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 5.5: 60.2% before shrink, this book's no-vig 47.5%.",
+              "Model under 4.5: 45.9% before shrink, this book's no-vig 42.0%.",
               "Projection 5.02 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 7/20, all 7/20."
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 10/20."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (60% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (60% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -118 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +130 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Austin Reaves",
+      "player_id": "4066457",
+      "team": "Los Angeles Lakers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 3.5,
+      "projection": 4.56,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "10/20",
+        "all": "10/20"
+      },
+      "recent": [
+        10.0,
+        3.0,
+        3.0,
+        5.0,
+        4.0,
+        0.0,
+        8.0,
+        8.0,
+        3.0,
+        5.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.904,
+          "fair_over": -940,
+          "fair_under": 940,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.899,
+          "fair_over": -892,
+          "fair_under": 892,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.833,
+          "fair_over": -499,
+          "fair_under": 499,
+          "L10": "9/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.792,
+          "fair_over": -381,
+          "fair_under": 381,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.638,
+          "fair_over": -176,
+          "fair_under": 176,
+          "L10": "6/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.575,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.487,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "5/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.381,
+          "fair_over": 162,
+          "fair_under": -162,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.316,
+          "fair_over": 216,
+          "fair_under": -216,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Austin Reaves Over 3.5 reb",
+            "side": "over",
+            "line": 3.5,
+            "odds": -160.0,
+            "model_raw": 0.6382,
+            "model_prob": 0.6134,
+            "market_prob": 0.5763,
+            "fair_odds": -159,
+            "edge": 0.0372,
+            "edge_at_price": -0.002,
+            "ev": -0.0032,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 63.8% before shrink, this book's no-vig 57.6%.",
+              "Projection 4.56 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 10/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -151 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Austin Reaves Under 3.5 reb",
+            "side": "under",
+            "line": 3.5,
+            "odds": 121.0,
+            "model_raw": 0.3618,
+            "model_prob": 0.3866,
+            "market_prob": 0.4237,
+            "fair_odds": 159,
+            "edge": -0.0372,
+            "edge_at_price": -0.0659,
+            "ev": -0.1457,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 36.2% before shrink, this book's no-vig 42.4%.",
+              "Projection 4.56 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 10/20, all 10/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +164 or better.",
             "proven": false
           }
         }
@@ -1143,25 +1282,25 @@
             "selection": "Austin Reaves Over 2.5 threes",
             "side": "over",
             "line": 2.5,
-            "odds": 119.0,
+            "odds": 126.0,
             "model_raw": 0.4748,
-            "model_prob": 0.456,
-            "market_prob": 0.4277,
-            "fair_odds": 119,
-            "edge": 0.0282,
-            "edge_at_price": -0.0006,
-            "ev": -0.0014,
+            "model_prob": 0.4508,
+            "market_prob": 0.4149,
+            "fair_odds": 122,
+            "edge": 0.036,
+            "edge_at_price": 0.0084,
+            "ev": 0.0189,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 2.5: 47.5% before shrink, this book's no-vig 42.8%.",
+              "Model over 2.5: 47.5% before shrink, this book's no-vig 41.5%.",
               "Projection 2.52 (Poisson).",
               "Hit rate over L5 1/5, L10 5/10, L20 9/20, all 9/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +124 or better.",
+            "next_step": "Monitor only; if anything, wait for +126 or better and re-check injuries near start.",
             "proven": false
           }
         },
@@ -1171,25 +1310,25 @@
             "selection": "Austin Reaves Under 2.5 threes",
             "side": "under",
             "line": 2.5,
-            "odds": -157.0,
+            "odds": -166.0,
             "model_raw": 0.5252,
-            "model_prob": 0.544,
-            "market_prob": 0.5723,
-            "fair_odds": -119,
-            "edge": -0.0282,
-            "edge_at_price": -0.0669,
-            "ev": -0.1095,
+            "model_prob": 0.5492,
+            "market_prob": 0.5851,
+            "fair_odds": -122,
+            "edge": -0.036,
+            "edge_at_price": -0.0749,
+            "ev": -0.12,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 2.5: 52.5% before shrink, this book's no-vig 57.2%.",
+              "Model under 2.5: 52.5% before shrink, this book's no-vig 58.5%.",
               "Projection 2.52 (Poisson).",
               "Hit rate over L5 1/5, L10 5/10, L20 9/20, all 9/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -114 or better.",
+            "next_step": "Pass. Only interesting at -117 or better.",
             "proven": false
           }
         }
@@ -1199,91 +1338,91 @@
       "player": "Austin Reaves",
       "player_id": "4066457",
       "team": "Los Angeles Lakers",
-      "stat": "reb",
-      "stat_label": "Rebounds",
-      "line": 4.5,
-      "projection": 4.56,
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 33.5,
+      "projection": 36.04,
       "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "6/20",
-        "all": "6/20"
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "10/20",
+        "all": "10/20"
       },
       "recent": [
-        10.0,
-        3.0,
-        3.0,
-        5.0,
-        4.0,
-        0.0,
-        8.0,
-        8.0,
-        3.0,
-        5.0
+        49.0,
+        44.0,
+        44.0,
+        37.0,
+        27.0,
+        22.0,
+        41.0,
+        30.0,
+        26.0,
+        52.0
       ],
       "ladder": [
         {
-          "line": 2.5,
-          "p_over": 0.833,
-          "fair_over": -499,
-          "fair_under": 499,
-          "L10": "9/10"
+          "line": 29.5,
+          "p_over": 0.718,
+          "fair_over": -255,
+          "fair_under": 255,
+          "L10": "7/10"
         },
         {
-          "line": 3.0,
-          "p_over": 0.792,
-          "fair_over": -381,
-          "fair_under": 381,
+          "line": 30.5,
+          "p_over": 0.667,
+          "fair_over": -200,
+          "fair_under": 200,
           "L10": "6/10"
         },
         {
-          "line": 3.5,
-          "p_over": 0.638,
-          "fair_over": -176,
-          "fair_under": 176,
+          "line": 31.5,
+          "p_over": 0.644,
+          "fair_over": -181,
+          "fair_under": 181,
           "L10": "6/10"
         },
         {
-          "line": 4.0,
-          "p_over": 0.575,
-          "fair_over": -135,
-          "fair_under": 135,
+          "line": 32.5,
+          "p_over": 0.62,
+          "fair_over": -163,
+          "fair_under": 163,
+          "L10": "6/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.595,
+          "fair_over": -147,
+          "fair_under": 147,
+          "L10": "6/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.569,
+          "fair_over": -132,
+          "fair_under": 132,
+          "L10": "6/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.543,
+          "fair_over": -119,
+          "fair_under": 119,
+          "L10": "6/10"
+        },
+        {
+          "line": 36.5,
+          "p_over": 0.517,
+          "fair_over": -107,
+          "fair_under": 107,
+          "L10": "6/10"
+        },
+        {
+          "line": 37.5,
+          "p_over": 0.462,
+          "fair_over": 117,
+          "fair_under": -117,
           "L10": "5/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.487,
-          "fair_over": 106,
-          "fair_under": -106,
-          "L10": "5/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.381,
-          "fair_over": 162,
-          "fair_under": -162,
-          "L10": "3/10"
-        },
-        {
-          "line": 5.5,
-          "p_over": 0.316,
-          "fair_over": 216,
-          "fair_under": -216,
-          "L10": "3/10"
-        },
-        {
-          "line": 6.0,
-          "p_over": 0.249,
-          "fair_over": 302,
-          "fair_under": -302,
-          "L10": "3/10"
-        },
-        {
-          "line": 6.5,
-          "p_over": 0.232,
-          "fair_over": 332,
-          "fair_under": -332,
-          "L10": "3/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1293,56 +1432,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Over 4.5 reb",
+            "selection": "Austin Reaves Over 33.5 pra",
             "side": "over",
-            "line": 4.5,
-            "odds": -105.0,
-            "model_raw": 0.4865,
-            "model_prob": 0.4838,
-            "market_prob": 0.4797,
-            "fair_odds": 107,
-            "edge": 0.0041,
-            "edge_at_price": -0.0284,
-            "ev": -0.0555,
-            "tier": "Low",
+            "line": 33.5,
+            "odds": -116.0,
+            "model_raw": 0.5951,
+            "model_prob": 0.5579,
+            "market_prob": 0.502,
+            "fair_odds": -126,
+            "edge": 0.0558,
+            "edge_at_price": 0.0208,
+            "ev": 0.0388,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model over 4.5: 48.6% before shrink, this book's no-vig 48.0%.",
-              "Projection 4.56 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 6/20, all 6/20."
+              "Model over 33.5: 59.5% before shrink, this book's no-vig 50.2%.",
+              "Projection 36.04 (Normal(sd 9.9)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 10/20, all 10/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +111 or better.",
+            "next_step": "Playable at -121 or better (current -116); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Under 4.5 reb",
+            "selection": "Austin Reaves Under 33.5 pra",
             "side": "under",
-            "line": 4.5,
-            "odds": -125.0,
-            "model_raw": 0.5135,
-            "model_prob": 0.5162,
-            "market_prob": 0.5203,
-            "fair_odds": -107,
-            "edge": -0.0041,
-            "edge_at_price": -0.0393,
-            "ev": -0.0708,
+            "line": 33.5,
+            "odds": -114.0,
+            "model_raw": 0.4049,
+            "model_prob": 0.4421,
+            "market_prob": 0.498,
+            "fair_odds": 126,
+            "edge": -0.0558,
+            "edge_at_price": -0.0906,
+            "ev": -0.17,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 4.5: 51.3% before shrink, this book's no-vig 52.0%.",
-              "Projection 4.56 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 6/20, all 6/20."
+              "Model under 33.5: 40.5% before shrink, this book's no-vig 49.8%.",
+              "Projection 36.04 (Normal(sd 9.9)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 10/20, all 10/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -102 or better.",
+            "next_step": "Pass. Only interesting at +131 or better.",
             "proven": false
           }
         }
@@ -1354,13 +1493,13 @@
       "team": "Los Angeles Lakers",
       "stat": "pts",
       "stat_label": "Points",
-      "line": 25.5,
+      "line": 24.5,
       "projection": 26.46,
       "hit_rates": {
         "L5": "4/5",
         "L10": "6/10",
-        "L20": "10/20",
-        "all": "10/20"
+        "L20": "11/20",
+        "all": "11/20"
       },
       "recent": [
         35.0,
@@ -1375,6 +1514,13 @@
         43.0
       ],
       "ladder": [
+        {
+          "line": 20.5,
+          "p_over": 0.734,
+          "fair_over": -276,
+          "fair_under": 276,
+          "L10": "7/10"
+        },
         {
           "line": 21.5,
           "p_over": 0.679,
@@ -1430,13 +1576,6 @@
           "fair_over": 146,
           "fair_under": -146,
           "L10": "4/10"
-        },
-        {
-          "line": 29.5,
-          "p_over": 0.375,
-          "fair_over": 167,
-          "fair_under": -167,
-          "L10": "4/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1446,209 +1585,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Over 25.5 pts",
+            "selection": "Austin Reaves Over 24.5 pts",
             "side": "over",
-            "line": 25.5,
-            "odds": -116.0,
-            "model_raw": 0.56,
-            "model_prob": 0.5385,
-            "market_prob": 0.5062,
-            "fair_odds": -117,
-            "edge": 0.0323,
-            "edge_at_price": 0.0015,
-            "ev": 0.0027,
-            "tier": "Low",
+            "line": 24.5,
+            "odds": -103.0,
+            "model_raw": 0.5917,
+            "model_prob": 0.5463,
+            "market_prob": 0.4782,
+            "fair_odds": -120,
+            "edge": 0.0681,
+            "edge_at_price": 0.0389,
+            "ev": 0.0767,
+            "tier": "High",
             "data_quality": "High",
             "reasons": [
-              "Model over 25.5: 56.0% before shrink, this book's no-vig 50.6%.",
+              "Model over 24.5: 59.2% before shrink, this book's no-vig 47.8%.",
               "Projection 26.46 (Normal(sd 8.0)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 10/20, all 10/20."
+              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 11/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -112 or better and re-check injuries near start.",
+            "next_step": "Playable at -115 or better (current -103); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Austin Reaves Under 25.5 pts",
+            "selection": "Austin Reaves Under 24.5 pts",
             "side": "under",
-            "line": 25.5,
-            "odds": -110.0,
-            "model_raw": 0.44,
-            "model_prob": 0.4615,
-            "market_prob": 0.4938,
-            "fair_odds": 117,
-            "edge": -0.0323,
-            "edge_at_price": -0.0623,
-            "ev": -0.1189,
+            "line": 24.5,
+            "odds": -124.0,
+            "model_raw": 0.4083,
+            "model_prob": 0.4537,
+            "market_prob": 0.5218,
+            "fair_odds": 120,
+            "edge": -0.0681,
+            "edge_at_price": -0.0999,
+            "ev": -0.1804,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 25.5: 44.0% before shrink, this book's no-vig 49.4%.",
+              "Model under 24.5: 40.8% before shrink, this book's no-vig 52.2%.",
               "Projection 26.46 (Normal(sd 8.0)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 10/20, all 10/20."
+              "Hit rate over L5 4/5, L10 6/10, L20 11/20, all 11/20."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +121 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Austin Reaves",
-      "player_id": "4066457",
-      "team": "Los Angeles Lakers",
-      "stat": "pra",
-      "stat_label": "PRA",
-      "line": 36.5,
-      "projection": 36.04,
-      "hit_rates": {
-        "L5": "4/5",
-        "L10": "6/10",
-        "L20": "8/20",
-        "all": "8/20"
-      },
-      "recent": [
-        49.0,
-        44.0,
-        44.0,
-        37.0,
-        27.0,
-        22.0,
-        41.0,
-        30.0,
-        26.0,
-        52.0
-      ],
-      "ladder": [
-        {
-          "line": 32.5,
-          "p_over": 0.62,
-          "fair_over": -163,
-          "fair_under": 163,
-          "L10": "6/10"
-        },
-        {
-          "line": 33.5,
-          "p_over": 0.595,
-          "fair_over": -147,
-          "fair_under": 147,
-          "L10": "6/10"
-        },
-        {
-          "line": 34.5,
-          "p_over": 0.569,
-          "fair_over": -132,
-          "fair_under": 132,
-          "L10": "6/10"
-        },
-        {
-          "line": 35.5,
-          "p_over": 0.543,
-          "fair_over": -119,
-          "fair_under": 119,
-          "L10": "6/10"
-        },
-        {
-          "line": 36.5,
-          "p_over": 0.517,
-          "fair_over": -107,
-          "fair_under": 107,
-          "L10": "6/10"
-        },
-        {
-          "line": 37.5,
-          "p_over": 0.462,
-          "fair_over": 117,
-          "fair_under": -117,
-          "L10": "5/10"
-        },
-        {
-          "line": 38.5,
-          "p_over": 0.436,
-          "fair_over": 129,
-          "fair_under": -129,
-          "L10": "5/10"
-        },
-        {
-          "line": 39.5,
-          "p_over": 0.411,
-          "fair_over": 143,
-          "fair_under": -143,
-          "L10": "5/10"
-        },
-        {
-          "line": 40.5,
-          "p_over": 0.387,
-          "fair_over": 158,
-          "fair_under": -158,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Austin Reaves Over 36.5 pra",
-            "side": "over",
-            "line": 36.5,
-            "odds": -111.0,
-            "model_raw": 0.5171,
-            "model_prob": 0.507,
-            "market_prob": 0.4919,
-            "fair_odds": -103,
-            "edge": 0.0151,
-            "edge_at_price": -0.019,
-            "ev": -0.0362,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 36.5: 51.7% before shrink, this book's no-vig 49.2%.",
-              "Projection 36.04 (Normal(sd 9.9)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 8/20."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +101 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Austin Reaves Under 36.5 pra",
-            "side": "under",
-            "line": 36.5,
-            "odds": -119.0,
-            "model_raw": 0.4829,
-            "model_prob": 0.493,
-            "market_prob": 0.5081,
-            "fair_odds": 103,
-            "edge": -0.0151,
-            "edge_at_price": -0.0504,
-            "ev": -0.0928,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 36.5: 48.3% before shrink, this book's no-vig 50.8%.",
-              "Projection 36.04 (Normal(sd 9.9)).",
-              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 8/20."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +107 or better.",
+            "next_step": "Pass. Only interesting at +125 or better.",
             "proven": false
           }
         }
@@ -1755,25 +1741,25 @@
             "selection": "Ayo Dosunmu Over 3.5 ast",
             "side": "over",
             "line": 3.5,
-            "odds": -169.0,
+            "odds": -145.0,
             "model_raw": 0.4777,
-            "model_prob": 0.5222,
-            "market_prob": 0.5889,
-            "fair_odds": -109,
-            "edge": -0.0667,
-            "edge_at_price": -0.1061,
-            "ev": -0.1688,
+            "model_prob": 0.5083,
+            "market_prob": 0.5541,
+            "fair_odds": -103,
+            "edge": -0.0459,
+            "edge_at_price": -0.0836,
+            "ev": -0.1412,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 47.8% before shrink, this book's no-vig 58.9%.",
+              "Model over 3.5: 47.8% before shrink, this book's no-vig 55.4%.",
               "Projection 3.72 (Poisson).",
               "Hit rate over L5 1/5, L10 4/10, L20 9/20, all 12/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -105 or better.",
+            "next_step": "Pass. Only interesting at +101 or better.",
             "proven": false
           }
         },
@@ -1783,178 +1769,25 @@
             "selection": "Ayo Dosunmu Under 3.5 ast",
             "side": "under",
             "line": 3.5,
-            "odds": 128.0,
+            "odds": 110.0,
             "model_raw": 0.5223,
-            "model_prob": 0.4778,
-            "market_prob": 0.4111,
-            "fair_odds": 109,
-            "edge": 0.0667,
-            "edge_at_price": 0.0392,
-            "ev": 0.0894,
-            "tier": "High",
+            "model_prob": 0.4917,
+            "market_prob": 0.4459,
+            "fair_odds": 103,
+            "edge": 0.0459,
+            "edge_at_price": 0.0155,
+            "ev": 0.0326,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 52.2% before shrink, this book's no-vig 41.1%.",
+              "Model under 3.5: 52.2% before shrink, this book's no-vig 44.6%.",
               "Projection 3.72 (Poisson).",
               "Hit rate over L5 1/5, L10 4/10, L20 9/20, all 12/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Playable at +113 or better (current +128); re-check injuries/line 60 min before start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Ayo Dosunmu",
-      "player_id": "4397002",
-      "team": "Minnesota Timberwolves",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 2.5,
-      "projection": 2.19,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "4/10",
-        "L20": "8/20",
-        "all": "10/28"
-      },
-      "recent": [
-        1.0,
-        2.0,
-        4.0,
-        1.0,
-        2.0,
-        0.0,
-        0.0,
-        4.0,
-        4.0,
-        4.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.84,
-          "fair_over": -524,
-          "fair_under": 524,
-          "L10": "8/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.799,
-          "fair_over": -397,
-          "fair_under": 397,
-          "L10": "6/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.622,
-          "fair_over": -165,
-          "fair_under": 165,
-          "L10": "6/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.508,
-          "fair_over": -103,
-          "fair_under": 103,
-          "L10": "4/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.39,
-          "fair_over": 157,
-          "fair_under": -157,
-          "L10": "4/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.291,
-          "fair_over": 244,
-          "fair_under": -244,
-          "L10": "4/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.262,
-          "fair_over": 281,
-          "fair_under": -281,
-          "L10": "4/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.096,
-          "fair_over": 943,
-          "fair_under": -943,
-          "L10": "0/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.076,
-          "fair_over": 1221,
-          "fair_under": -1221,
-          "L10": "0/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Ayo Dosunmu Over 2.5 threes",
-            "side": "over",
-            "line": 2.5,
-            "odds": 142.0,
-            "model_raw": 0.3896,
-            "model_prob": 0.3886,
-            "market_prob": 0.3872,
-            "fair_odds": 157,
-            "edge": 0.0014,
-            "edge_at_price": -0.0246,
-            "ev": -0.0595,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 39.0% before shrink, this book's no-vig 38.7%.",
-              "Projection 2.19 (Poisson).",
-              "Hit rate over L5 1/5, L10 4/10, L20 8/20, all 10/28."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +162 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Ayo Dosunmu Under 2.5 threes",
-            "side": "under",
-            "line": 2.5,
-            "odds": -189.0,
-            "model_raw": 0.6104,
-            "model_prob": 0.6114,
-            "market_prob": 0.6128,
-            "fair_odds": -157,
-            "edge": -0.0014,
-            "edge_at_price": -0.0426,
-            "ev": -0.0652,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 61.0% before shrink, this book's no-vig 61.3%.",
-              "Projection 2.19 (Poisson).",
-              "Hit rate over L5 1/5, L10 4/10, L20 8/20, all 10/28."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -150 or better.",
+            "next_step": "Playable at +107 or better (current +110); re-check injuries/line 60 min before start.",
             "proven": false
           }
         }
@@ -1966,13 +1799,13 @@
       "team": "Minnesota Timberwolves",
       "stat": "reb",
       "stat_label": "Rebounds",
-      "line": 3.5,
+      "line": 4.5,
       "projection": 4.23,
       "hit_rates": {
-        "L5": "3/5",
-        "L10": "6/10",
-        "L20": "11/20",
-        "all": "16/28"
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "4/20",
+        "all": "9/28"
       },
       "recent": [
         10.0,
@@ -1987,20 +1820,6 @@
         3.0
       ],
       "ladder": [
-        {
-          "line": 1.5,
-          "p_over": 0.922,
-          "fair_over": -1174,
-          "fair_under": 1174,
-          "L10": "10/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.904,
-          "fair_over": -947,
-          "fair_under": 947,
-          "L10": "7/10"
-        },
         {
           "line": 2.5,
           "p_over": 0.75,
@@ -2049,6 +1868,20 @@
           "fair_over": 297,
           "fair_under": -297,
           "L10": "2/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.164,
+          "fair_over": 510,
+          "fair_under": -510,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.147,
+          "fair_over": 580,
+          "fair_under": -580,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2058,56 +1891,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Ayo Dosunmu Over 3.5 reb",
+            "selection": "Ayo Dosunmu Over 4.5 reb",
             "side": "over",
-            "line": 3.5,
-            "odds": -165.0,
-            "model_raw": 0.6013,
-            "model_prob": 0.5942,
-            "market_prob": 0.5835,
-            "fair_odds": -146,
-            "edge": 0.0107,
-            "edge_at_price": -0.0285,
-            "ev": -0.0457,
+            "line": 4.5,
+            "odds": -101.0,
+            "model_raw": 0.3876,
+            "model_prob": 0.4208,
+            "market_prob": 0.4706,
+            "fair_odds": 138,
+            "edge": -0.0498,
+            "edge_at_price": -0.0817,
+            "ev": -0.1625,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 60.1% before shrink, this book's no-vig 58.3%.",
+              "Model over 4.5: 38.8% before shrink, this book's no-vig 47.1%.",
               "Projection 4.23 (Poisson).",
-              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 16/28."
+              "Hit rate over L5 2/5, L10 3/10, L20 4/20, all 9/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -140 or better.",
+            "next_step": "Pass. Only interesting at +142 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Ayo Dosunmu Under 3.5 reb",
+            "selection": "Ayo Dosunmu Under 4.5 reb",
             "side": "under",
-            "line": 3.5,
-            "odds": 125.0,
-            "model_raw": 0.3987,
-            "model_prob": 0.4058,
-            "market_prob": 0.4165,
-            "fair_odds": 146,
-            "edge": -0.0107,
-            "edge_at_price": -0.0386,
-            "ev": -0.0869,
-            "tier": "Low",
+            "line": 4.5,
+            "odds": -130.0,
+            "model_raw": 0.6124,
+            "model_prob": 0.5792,
+            "market_prob": 0.5294,
+            "fair_odds": -138,
+            "edge": 0.0498,
+            "edge_at_price": 0.014,
+            "ev": 0.0247,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 39.9% before shrink, this book's no-vig 41.7%.",
+              "Model under 4.5: 61.2% before shrink, this book's no-vig 52.9%.",
               "Projection 4.23 (Poisson).",
-              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 16/28."
+              "Hit rate over L5 2/5, L10 3/10, L20 4/20, all 9/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +151 or better.",
+            "next_step": "Playable at -131 or better (current -130); re-check injuries/line 60 min before start.",
             "proven": false
           }
         }
@@ -2117,91 +1950,84 @@
       "player": "Ayo Dosunmu",
       "player_id": "4397002",
       "team": "Minnesota Timberwolves",
-      "stat": "pts",
-      "stat_label": "Points",
-      "line": 19.5,
-      "projection": 19.01,
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 2.19,
       "hit_rates": {
         "L5": "3/5",
-        "L10": "5/10",
-        "L20": "11/20",
-        "all": "12/28"
+        "L10": "6/10",
+        "L20": "13/20",
+        "all": "16/28"
       },
       "recent": [
-        28.0,
-        18.0,
-        23.0,
-        21.0,
-        10.0,
-        10.0,
-        6.0,
-        34.0,
-        27.0,
-        16.0
+        1.0,
+        2.0,
+        4.0,
+        1.0,
+        2.0,
+        0.0,
+        0.0,
+        4.0,
+        4.0,
+        4.0
       ],
       "ladder": [
         {
-          "line": 15.5,
-          "p_over": 0.662,
-          "fair_over": -196,
-          "fair_under": 196,
-          "L10": "7/10"
+          "line": 0.0,
+          "p_over": 0.965,
+          "fair_over": -2757,
+          "fair_under": 2757,
+          "L10": "8/10"
         },
         {
-          "line": 16.5,
-          "p_over": 0.604,
-          "fair_over": -153,
-          "fair_under": 153,
+          "line": 0.5,
+          "p_over": 0.84,
+          "fair_over": -524,
+          "fair_under": 524,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.799,
+          "fair_over": -397,
+          "fair_under": 397,
           "L10": "6/10"
         },
         {
-          "line": 17.5,
-          "p_over": 0.575,
-          "fair_over": -135,
-          "fair_under": 135,
+          "line": 1.5,
+          "p_over": 0.622,
+          "fair_over": -165,
+          "fair_under": 165,
           "L10": "6/10"
         },
         {
-          "line": 18.5,
-          "p_over": 0.515,
-          "fair_over": -106,
-          "fair_under": 106,
-          "L10": "5/10"
-        },
-        {
-          "line": 19.5,
-          "p_over": 0.485,
-          "fair_over": 106,
-          "fair_under": -106,
-          "L10": "5/10"
-        },
-        {
-          "line": 20.5,
-          "p_over": 0.455,
-          "fair_over": 120,
-          "fair_under": -120,
-          "L10": "5/10"
-        },
-        {
-          "line": 21.5,
-          "p_over": 0.396,
-          "fair_over": 152,
-          "fair_under": -152,
+          "line": 2.0,
+          "p_over": 0.508,
+          "fair_over": -103,
+          "fair_under": 103,
           "L10": "4/10"
         },
         {
-          "line": 22.5,
-          "p_over": 0.368,
-          "fair_over": 172,
-          "fair_under": -172,
+          "line": 2.5,
+          "p_over": 0.39,
+          "fair_over": 157,
+          "fair_under": -157,
           "L10": "4/10"
         },
         {
-          "line": 23.5,
-          "p_over": 0.311,
-          "fair_over": 221,
-          "fair_under": -221,
-          "L10": "3/10"
+          "line": 3.0,
+          "p_over": 0.291,
+          "fair_over": 244,
+          "fair_under": -244,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.262,
+          "fair_over": 281,
+          "fair_under": -281,
+          "L10": "4/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2211,56 +2037,56 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Ayo Dosunmu Over 19.5 pts",
+            "selection": "Ayo Dosunmu Over 1.5 threes",
             "side": "over",
-            "line": 19.5,
-            "odds": -102.0,
-            "model_raw": 0.4851,
-            "model_prob": 0.4819,
-            "market_prob": 0.477,
-            "fair_odds": 108,
-            "edge": 0.0048,
-            "edge_at_price": -0.0231,
-            "ev": -0.0457,
+            "line": 1.5,
+            "odds": -150.0,
+            "model_raw": 0.6223,
+            "model_prob": 0.5982,
+            "market_prob": 0.5622,
+            "fair_odds": -149,
+            "edge": 0.0361,
+            "edge_at_price": -0.0018,
+            "ev": -0.0029,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 19.5: 48.5% before shrink, this book's no-vig 47.7%.",
-              "Projection 19.01 (Normal(sd 8.5)).",
-              "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 12/28."
+              "Model over 1.5: 62.2% before shrink, this book's no-vig 56.2%.",
+              "Projection 2.19 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 16/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +112 or better.",
+            "next_step": "Pass. Only interesting at -142 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Ayo Dosunmu Under 19.5 pts",
+            "selection": "Ayo Dosunmu Under 1.5 threes",
             "side": "under",
-            "line": 19.5,
-            "odds": -124.0,
-            "model_raw": 0.5149,
-            "model_prob": 0.5181,
-            "market_prob": 0.523,
-            "fair_odds": -108,
-            "edge": -0.0048,
-            "edge_at_price": -0.0354,
-            "ev": -0.064,
+            "line": 1.5,
+            "odds": 114.0,
+            "model_raw": 0.3777,
+            "model_prob": 0.4018,
+            "market_prob": 0.4378,
+            "fair_odds": 149,
+            "edge": -0.0361,
+            "edge_at_price": -0.0655,
+            "ev": -0.1403,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 19.5: 51.5% before shrink, this book's no-vig 52.3%.",
-              "Projection 19.01 (Normal(sd 8.5)).",
-              "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 12/28."
+              "Model under 1.5: 37.8% before shrink, this book's no-vig 43.8%.",
+              "Projection 2.19 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 16/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -103 or better.",
+            "next_step": "Pass. Only interesting at +154 or better.",
             "proven": false
           }
         }
@@ -2367,25 +2193,25 @@
             "selection": "Ayo Dosunmu Over 27.5 pra",
             "side": "over",
             "line": 27.5,
-            "odds": -111.0,
+            "odds": -104.0,
             "model_raw": 0.4881,
-            "model_prob": 0.4896,
-            "market_prob": 0.4919,
-            "fair_odds": 104,
-            "edge": -0.0023,
-            "edge_at_price": -0.0364,
-            "ev": -0.0693,
+            "model_prob": 0.4839,
+            "market_prob": 0.4776,
+            "fair_odds": 107,
+            "edge": 0.0063,
+            "edge_at_price": -0.0259,
+            "ev": -0.0508,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 27.5: 48.8% before shrink, this book's no-vig 49.2%.",
+              "Model over 27.5: 48.8% before shrink, this book's no-vig 47.8%.",
               "Projection 26.97 (Normal(sd 11.7)).",
               "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 14/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +108 or better.",
+            "next_step": "Pass. Only interesting at +111 or better.",
             "proven": false
           }
         },
@@ -2395,25 +2221,178 @@
             "selection": "Ayo Dosunmu Under 27.5 pra",
             "side": "under",
             "line": 27.5,
-            "odds": -119.0,
+            "odds": -126.0,
             "model_raw": 0.5119,
-            "model_prob": 0.5104,
-            "market_prob": 0.5081,
-            "fair_odds": -104,
-            "edge": 0.0023,
-            "edge_at_price": -0.033,
-            "ev": -0.0607,
+            "model_prob": 0.5161,
+            "market_prob": 0.5224,
+            "fair_odds": -107,
+            "edge": -0.0063,
+            "edge_at_price": -0.0414,
+            "ev": -0.0743,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 27.5: 51.2% before shrink, this book's no-vig 50.8%.",
+              "Model under 27.5: 51.2% before shrink, this book's no-vig 52.2%.",
               "Projection 26.97 (Normal(sd 11.7)).",
               "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 14/28."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -100 or better.",
+            "next_step": "Pass. Only interesting at -102 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Ayo Dosunmu",
+      "player_id": "4397002",
+      "team": "Minnesota Timberwolves",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 18.5,
+      "projection": 19.01,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "12/20",
+        "all": "14/28"
+      },
+      "recent": [
+        28.0,
+        18.0,
+        23.0,
+        21.0,
+        10.0,
+        10.0,
+        6.0,
+        34.0,
+        27.0,
+        16.0
+      ],
+      "ladder": [
+        {
+          "line": 14.5,
+          "p_over": 0.689,
+          "fair_over": -222,
+          "fair_under": 222,
+          "L10": "7/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.662,
+          "fair_over": -196,
+          "fair_under": 196,
+          "L10": "7/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.604,
+          "fair_over": -153,
+          "fair_under": 153,
+          "L10": "6/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.575,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "6/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.515,
+          "fair_over": -106,
+          "fair_under": 106,
+          "L10": "5/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.485,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "5/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.455,
+          "fair_over": 120,
+          "fair_under": -120,
+          "L10": "5/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.396,
+          "fair_over": 152,
+          "fair_under": -152,
+          "L10": "4/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.368,
+          "fair_over": 172,
+          "fair_under": -172,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ayo Dosunmu Over 18.5 pts",
+            "side": "over",
+            "line": 18.5,
+            "odds": -111.0,
+            "model_raw": 0.5154,
+            "model_prob": 0.508,
+            "market_prob": 0.4969,
+            "fair_odds": -103,
+            "edge": 0.0111,
+            "edge_at_price": -0.0181,
+            "ev": -0.0344,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 18.5: 51.5% before shrink, this book's no-vig 49.7%.",
+              "Projection 19.01 (Normal(sd 8.5)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 12/20, all 14/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +101 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Ayo Dosunmu Under 18.5 pts",
+            "side": "under",
+            "line": 18.5,
+            "odds": -114.0,
+            "model_raw": 0.4846,
+            "model_prob": 0.492,
+            "market_prob": 0.5031,
+            "fair_odds": 103,
+            "edge": -0.0111,
+            "edge_at_price": -0.0407,
+            "ev": -0.0764,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 18.5: 48.5% before shrink, this book's no-vig 50.3%.",
+              "Projection 19.01 (Normal(sd 8.5)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 12/20, all 14/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +107 or better.",
             "proven": false
           }
         }
@@ -2425,13 +2404,13 @@
       "team": "Minnesota Timberwolves",
       "stat": "ast",
       "stat_label": "Assists",
-      "line": 3.5,
+      "line": 4.5,
       "projection": 3.93,
       "hit_rates": {
-        "L5": "3/5",
-        "L10": "7/10",
-        "L20": "11/20",
-        "all": "12/27"
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "7/27"
       },
       "recent": [
         5.0,
@@ -2446,20 +2425,6 @@
         6.0
       ],
       "ladder": [
-        {
-          "line": 1.5,
-          "p_over": 0.879,
-          "fair_over": -724,
-          "fair_under": 724,
-          "L10": "9/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.862,
-          "fair_over": -625,
-          "fair_under": 625,
-          "L10": "8/10"
-        },
         {
           "line": 2.5,
           "p_over": 0.751,
@@ -2508,234 +2473,79 @@
           "fair_over": 301,
           "fair_under": -301,
           "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.145,
+          "fair_over": 591,
+          "fair_under": -591,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.125,
+          "fair_over": 697,
+          "fair_under": -697,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+      "status": null,
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bones Hyland Over 3.5 ast",
+            "selection": "Bones Hyland Over 4.5 ast",
             "side": "over",
-            "line": 3.5,
-            "odds": -108.0,
-            "model_raw": 0.5924,
-            "model_prob": 0.5498,
-            "market_prob": 0.4858,
-            "fair_odds": -122,
-            "edge": 0.064,
-            "edge_at_price": 0.0305,
-            "ev": 0.0588,
+            "line": 4.5,
+            "odds": 121.0,
+            "model_raw": 0.378,
+            "model_prob": 0.3963,
+            "market_prob": 0.4237,
+            "fair_odds": 152,
+            "edge": -0.0274,
+            "edge_at_price": -0.0562,
+            "ev": -0.1242,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 59.2% before shrink, this book's no-vig 48.6%.",
+              "Model over 4.5: 37.8% before shrink, this book's no-vig 42.4%.",
               "Projection 3.93 (Poisson).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 12/27."
+              "Hit rate over L5 2/5, L10 4/10, L20 6/20, all 7/27."
             ],
             "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "downgraded High -> Medium",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -117 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +157 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bones Hyland Under 3.5 ast",
+            "selection": "Bones Hyland Under 4.5 ast",
             "side": "under",
-            "line": 3.5,
-            "odds": -122.0,
-            "model_raw": 0.4076,
-            "model_prob": 0.4502,
-            "market_prob": 0.5142,
-            "fair_odds": 122,
-            "edge": -0.064,
-            "edge_at_price": -0.0993,
-            "ev": -0.1807,
+            "line": 4.5,
+            "odds": -160.0,
+            "model_raw": 0.622,
+            "model_prob": 0.6037,
+            "market_prob": 0.5763,
+            "fair_odds": -152,
+            "edge": 0.0274,
+            "edge_at_price": -0.0117,
+            "ev": -0.019,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 40.8% before shrink, this book's no-vig 51.4%.",
+              "Model under 4.5: 62.2% before shrink, this book's no-vig 57.6%.",
               "Projection 3.93 (Poisson).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 12/27."
+              "Hit rate over L5 2/5, L10 4/10, L20 6/20, all 7/27."
             ],
             "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers."
-            ],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +127 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Bones Hyland",
-      "player_id": "4592492",
-      "team": "Minnesota Timberwolves",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 2.5,
-      "projection": 3.65,
-      "hit_rates": {
-        "L5": "5/5",
-        "L10": "9/10",
-        "L20": "13/20",
-        "all": "15/27"
-      },
-      "recent": [
-        4.0,
-        7.0,
-        6.0,
-        3.0,
-        8.0,
-        3.0,
-        3.0,
-        4.0,
-        1.0,
-        4.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.954,
-          "fair_over": -2068,
-          "fair_under": 2068,
-          "L10": "10/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.949,
-          "fair_over": -1878,
-          "fair_under": 1878,
-          "L10": "9/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.863,
-          "fair_over": -629,
-          "fair_under": 629,
-          "L10": "9/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.846,
-          "fair_over": -551,
-          "fair_under": 551,
-          "L10": "9/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.75,
-          "fair_over": -300,
-          "fair_under": 300,
-          "L10": "9/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.68,
-          "fair_over": -212,
-          "fair_under": 212,
-          "L10": "6/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.526,
-          "fair_over": -111,
-          "fair_under": 111,
-          "L10": "6/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.399,
-          "fair_over": 151,
-          "fair_under": -151,
-          "L10": "3/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.313,
-          "fair_over": 219,
-          "fair_under": -219,
-          "L10": "3/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": "Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bones Hyland Over 2.5 threes",
-            "side": "over",
-            "line": 2.5,
-            "odds": 109.0,
-            "model_raw": 0.7502,
-            "model_prob": 0.6295,
-            "market_prob": 0.4484,
-            "fair_odds": -170,
-            "edge": 0.1811,
-            "edge_at_price": 0.151,
-            "ev": 0.3157,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 75.0% before shrink, this book's no-vig 44.8%.",
-              "Projection 3.65 (Poisson).",
-              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
-            ],
-            "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (75% vs 45%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low",
-              "model far from market (75% vs 45%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -161 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bones Hyland Under 2.5 threes",
-            "side": "under",
-            "line": 2.5,
-            "odds": -143.0,
-            "model_raw": 0.2498,
-            "model_prob": 0.3705,
-            "market_prob": 0.5516,
-            "fair_odds": 170,
-            "edge": -0.1811,
-            "edge_at_price": -0.218,
-            "ev": -0.3704,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 25.0% before shrink, this book's no-vig 55.2%.",
-              "Projection 3.65 (Poisson).",
-              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
-            ],
-            "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (25% vs 55%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (25% vs 55%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +175 or better.",
+            "next_step": "Pass. Only interesting at -145 or better.",
             "proven": false
           }
         }
@@ -2834,7 +2644,7 @@
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+      "status": null,
       "sides": {
         "over": {
           "draftkings": {
@@ -2842,31 +2652,25 @@
             "selection": "Bones Hyland Over 2.5 reb",
             "side": "over",
             "line": 2.5,
-            "odds": 131.0,
+            "odds": -128.0,
             "model_raw": 0.6423,
-            "model_prob": 0.5475,
-            "market_prob": 0.4054,
-            "fair_odds": -121,
-            "edge": 0.1422,
-            "edge_at_price": 0.1146,
-            "ev": 0.2648,
-            "tier": "Low",
+            "model_prob": 0.5955,
+            "market_prob": 0.5253,
+            "fair_odds": -147,
+            "edge": 0.0702,
+            "edge_at_price": 0.0341,
+            "ev": 0.0607,
+            "tier": "High",
             "data_quality": "High",
             "reasons": [
-              "Model over 2.5: 64.2% before shrink, this book's no-vig 40.5%.",
+              "Model over 2.5: 64.2% before shrink, this book's no-vig 52.5%.",
               "Projection 3.24 (Poisson).",
               "Hit rate over L5 4/5, L10 7/10, L20 8/20, all 9/27."
             ],
             "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (64% vs 41%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low",
-              "model far from market (64% vs 41%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -116 or better and re-check injuries near start.",
+            "next_step": "Playable at -140 or better (current -128); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
@@ -2876,29 +2680,347 @@
             "selection": "Bones Hyland Under 2.5 reb",
             "side": "under",
             "line": 2.5,
-            "odds": -174.0,
+            "odds": -103.0,
             "model_raw": 0.3577,
-            "model_prob": 0.4525,
-            "market_prob": 0.5946,
-            "fair_odds": 121,
-            "edge": -0.1422,
-            "edge_at_price": -0.1826,
-            "ev": -0.2875,
+            "model_prob": 0.4045,
+            "market_prob": 0.4747,
+            "fair_odds": 147,
+            "edge": -0.0702,
+            "edge_at_price": -0.1029,
+            "ev": -0.2028,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 2.5: 35.8% before shrink, this book's no-vig 59.5%.",
+              "Model under 2.5: 35.8% before shrink, this book's no-vig 47.5%.",
               "Projection 3.24 (Poisson).",
               "Hit rate over L5 4/5, L10 7/10, L20 8/20, all 9/27."
             ],
             "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +152 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Bones Hyland",
+      "player_id": "4592492",
+      "team": "Minnesota Timberwolves",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 3.65,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "9/10",
+        "L20": "13/20",
+        "all": "15/27"
+      },
+      "recent": [
+        4.0,
+        7.0,
+        6.0,
+        3.0,
+        8.0,
+        3.0,
+        3.0,
+        4.0,
+        1.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.954,
+          "fair_over": -2068,
+          "fair_under": 2068,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.949,
+          "fair_over": -1878,
+          "fair_under": 1878,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.863,
+          "fair_over": -629,
+          "fair_under": 629,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.846,
+          "fair_over": -551,
+          "fair_under": 551,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.75,
+          "fair_over": -300,
+          "fair_under": 300,
+          "L10": "9/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.68,
+          "fair_over": -212,
+          "fair_under": 212,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.526,
+          "fair_over": -111,
+          "fair_under": 111,
+          "L10": "6/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.399,
+          "fair_over": 151,
+          "fair_under": -151,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.313,
+          "fair_over": 219,
+          "fair_under": -219,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bones Hyland Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": -128.0,
+            "model_raw": 0.7502,
+            "model_prob": 0.6602,
+            "market_prob": 0.5253,
+            "fair_odds": -194,
+            "edge": 0.135,
+            "edge_at_price": 0.0988,
+            "ev": 0.176,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 75.0% before shrink, this book's no-vig 52.5%.",
+              "Projection 3.65 (Poisson).",
+              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
+            ],
+            "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (36% vs 59%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (36% vs 59%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (75% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (75% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -183 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bones Hyland Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -103.0,
+            "model_raw": 0.2498,
+            "model_prob": 0.3398,
+            "market_prob": 0.4747,
+            "fair_odds": 194,
+            "edge": -0.135,
+            "edge_at_price": -0.1676,
+            "ev": -0.3304,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 25.0% before shrink, this book's no-vig 47.5%.",
+              "Projection 3.65 (Poisson).",
+              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (25% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (25% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +125 or better.",
+            "next_step": "Pass. Only interesting at +200 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Bones Hyland",
+      "player_id": "4592492",
+      "team": "Minnesota Timberwolves",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 22.5,
+      "projection": 23.62,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "8/10",
+        "L20": "10/20",
+        "all": "11/27"
+      },
+      "recent": [
+        33.0,
+        39.0,
+        25.0,
+        26.0,
+        37.0,
+        29.0,
+        23.0,
+        24.0,
+        12.0,
+        22.0
+      ],
+      "ladder": [
+        {
+          "line": 18.5,
+          "p_over": 0.781,
+          "fair_over": -356,
+          "fair_under": 356,
+          "L10": "9/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.752,
+          "fair_over": -303,
+          "fair_under": 303,
+          "L10": "9/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.721,
+          "fair_over": -259,
+          "fair_under": 259,
+          "L10": "9/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.689,
+          "fair_over": -222,
+          "fair_under": 222,
+          "L10": "9/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.626,
+          "fair_over": -167,
+          "fair_under": 167,
+          "L10": "8/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.563,
+          "fair_over": -129,
+          "fair_under": 129,
+          "L10": "7/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.499,
+          "fair_over": 100,
+          "fair_under": -100,
+          "L10": "6/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.436,
+          "fair_over": 129,
+          "fair_under": -129,
+          "L10": "5/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.374,
+          "fair_over": 167,
+          "fair_under": -167,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bones Hyland Over 22.5 pra",
+            "side": "over",
+            "line": 22.5,
+            "odds": -107.0,
+            "model_raw": 0.6261,
+            "model_prob": 0.5692,
+            "market_prob": 0.4838,
+            "fair_odds": -132,
+            "edge": 0.0854,
+            "edge_at_price": 0.0523,
+            "ev": 0.1011,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 22.5: 62.6% before shrink, this book's no-vig 48.4%.",
+              "Projection 23.62 (Normal(sd 7.5)).",
+              "Hit rate over L5 5/5, L10 8/10, L20 10/20, all 11/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (63% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (63% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -126 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Bones Hyland Under 22.5 pra",
+            "side": "under",
+            "line": 22.5,
+            "odds": -123.0,
+            "model_raw": 0.3739,
+            "model_prob": 0.4308,
+            "market_prob": 0.5162,
+            "fair_odds": 132,
+            "edge": -0.0854,
+            "edge_at_price": -0.1207,
+            "ev": -0.2189,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 22.5: 37.4% before shrink, this book's no-vig 51.6%.",
+              "Projection 23.62 (Normal(sd 7.5)).",
+              "Hit rate over L5 5/5, L10 8/10, L20 10/20, all 11/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (37% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (37% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +137 or better.",
             "proven": false
           }
         }
@@ -2910,13 +3032,13 @@
       "team": "Minnesota Timberwolves",
       "stat": "pts",
       "stat_label": "Points",
-      "line": 12.5,
+      "line": 14.5,
       "projection": 16.45,
       "hit_rates": {
         "L5": "5/5",
-        "L10": "9/10",
-        "L20": "13/20",
-        "all": "15/27"
+        "L10": "8/10",
+        "L20": "10/20",
+        "all": "11/27"
       },
       "recent": [
         20.0,
@@ -2931,20 +3053,6 @@
         14.0
       ],
       "ladder": [
-        {
-          "line": 8.5,
-          "p_over": 0.9,
-          "fair_over": -898,
-          "fair_under": 898,
-          "L10": "10/10"
-        },
-        {
-          "line": 9.5,
-          "p_over": 0.85,
-          "fair_over": -567,
-          "fair_under": 567,
-          "L10": "9/10"
-        },
         {
           "line": 10.5,
           "p_over": 0.826,
@@ -2993,238 +3101,87 @@
           "fair_over": 101,
           "fair_under": -101,
           "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": "Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bones Hyland Over 12.5 pts",
-            "side": "over",
-            "line": 12.5,
-            "odds": -104.0,
-            "model_raw": 0.7658,
-            "model_prob": 0.652,
-            "market_prob": 0.4812,
-            "fair_odds": -187,
-            "edge": 0.1707,
-            "edge_at_price": 0.1422,
-            "ev": 0.2789,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 12.5: 76.6% before shrink, this book's no-vig 48.1%.",
-              "Projection 16.45 (Normal(sd 6.5)).",
-              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
-            ],
-            "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (77% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low",
-              "model far from market (77% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -177 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Bones Hyland Under 12.5 pts",
-            "side": "under",
-            "line": 12.5,
-            "odds": -122.0,
-            "model_raw": 0.2342,
-            "model_prob": 0.348,
-            "market_prob": 0.5188,
-            "fair_odds": 187,
-            "edge": -0.1707,
-            "edge_at_price": -0.2015,
-            "ev": -0.3667,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 12.5: 23.4% before shrink, this book's no-vig 51.9%.",
-              "Projection 16.45 (Normal(sd 6.5)).",
-              "Hit rate over L5 5/5, L10 9/10, L20 13/20, all 15/27."
-            ],
-            "flags": [],
-            "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (23% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (23% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +193 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Bones Hyland",
-      "player_id": "4592492",
-      "team": "Minnesota Timberwolves",
-      "stat": "pra",
-      "stat_label": "PRA",
-      "line": 18.5,
-      "projection": 23.62,
-      "hit_rates": {
-        "L5": "5/5",
-        "L10": "9/10",
-        "L20": "11/20",
-        "all": "12/27"
-      },
-      "recent": [
-        33.0,
-        39.0,
-        25.0,
-        26.0,
-        37.0,
-        29.0,
-        23.0,
-        24.0,
-        12.0,
-        22.0
-      ],
-      "ladder": [
-        {
-          "line": 14.5,
-          "p_over": 0.869,
-          "fair_over": -662,
-          "fair_under": 662,
-          "L10": "9/10"
-        },
-        {
-          "line": 15.5,
-          "p_over": 0.851,
-          "fair_over": -570,
-          "fair_under": 570,
-          "L10": "9/10"
-        },
-        {
-          "line": 16.5,
-          "p_over": 0.83,
-          "fair_over": -489,
-          "fair_under": 489,
-          "L10": "9/10"
         },
         {
           "line": 17.5,
-          "p_over": 0.807,
-          "fair_over": -418,
-          "fair_under": 418,
-          "L10": "9/10"
+          "p_over": 0.429,
+          "fair_over": 133,
+          "fair_under": -133,
+          "L10": "4/10"
         },
         {
           "line": 18.5,
-          "p_over": 0.781,
-          "fair_over": -356,
-          "fair_under": 356,
-          "L10": "9/10"
-        },
-        {
-          "line": 19.5,
-          "p_over": 0.752,
-          "fair_over": -303,
-          "fair_under": 303,
-          "L10": "9/10"
-        },
-        {
-          "line": 20.5,
-          "p_over": 0.721,
-          "fair_over": -259,
-          "fair_under": 259,
-          "L10": "9/10"
-        },
-        {
-          "line": 21.5,
-          "p_over": 0.689,
-          "fair_over": -222,
-          "fair_under": 222,
-          "L10": "9/10"
-        },
-        {
-          "line": 22.5,
-          "p_over": 0.626,
-          "fair_over": -167,
-          "fair_under": 167,
-          "L10": "8/10"
+          "p_over": 0.39,
+          "fair_over": 156,
+          "fair_under": -156,
+          "L10": "4/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [],
-      "status": "Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+      "status": null,
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bones Hyland Over 18.5 pra",
+            "selection": "Bones Hyland Over 14.5 pts",
             "side": "over",
-            "line": 18.5,
-            "odds": -106.0,
-            "model_raw": 0.7807,
-            "model_prob": 0.6611,
-            "market_prob": 0.4817,
-            "fair_odds": -195,
-            "edge": 0.1794,
-            "edge_at_price": 0.1466,
-            "ev": 0.2848,
+            "line": 14.5,
+            "odds": -124.0,
+            "model_raw": 0.6646,
+            "model_prob": 0.6075,
+            "market_prob": 0.5218,
+            "fair_odds": -155,
+            "edge": 0.0857,
+            "edge_at_price": 0.0539,
+            "ev": 0.0974,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 18.5: 78.1% before shrink, this book's no-vig 48.2%.",
-              "Projection 23.62 (Normal(sd 7.5)).",
-              "Hit rate over L5 5/5, L10 9/10, L20 11/20, all 12/27."
+              "Model over 14.5: 66.5% before shrink, this book's no-vig 52.2%.",
+              "Projection 16.45 (Normal(sd 6.5)).",
+              "Hit rate over L5 5/5, L10 8/10, L20 10/20, all 11/27."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (78% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low",
-              "model far from market (78% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (66% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (66% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded High -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -184 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -147 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Bones Hyland Under 18.5 pra",
+            "selection": "Bones Hyland Under 14.5 pts",
             "side": "under",
-            "line": 18.5,
-            "odds": -124.0,
-            "model_raw": 0.2193,
-            "model_prob": 0.3389,
-            "market_prob": 0.5183,
-            "fair_odds": 195,
-            "edge": -0.1794,
-            "edge_at_price": -0.2147,
-            "ev": -0.3878,
+            "line": 14.5,
+            "odds": -103.0,
+            "model_raw": 0.3354,
+            "model_prob": 0.3925,
+            "market_prob": 0.4782,
+            "fair_odds": 155,
+            "edge": -0.0857,
+            "edge_at_price": -0.1149,
+            "ev": -0.2264,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 18.5: 21.9% before shrink, this book's no-vig 51.8%.",
-              "Projection 23.62 (Normal(sd 7.5)).",
-              "Hit rate over L5 5/5, L10 9/10, L20 11/20, all 12/27."
+              "Model under 14.5: 33.5% before shrink, this book's no-vig 47.8%.",
+              "Projection 16.45 (Normal(sd 6.5)).",
+              "Hit rate over L5 5/5, L10 8/10, L20 10/20, all 11/27."
             ],
             "flags": [],
             "caution": [
-              "injury news: listed Day-To-Day: Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-              "model far from market (22% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (22% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (34% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (34% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +201 or better.",
+            "next_step": "Pass. Only interesting at +160 or better.",
             "proven": false
           }
         }
@@ -3331,25 +3288,25 @@
             "selection": "Jaden McDaniels Over 3.5 ast",
             "side": "over",
             "line": 3.5,
-            "odds": -131.0,
+            "odds": -138.0,
             "model_raw": 0.6434,
-            "model_prob": 0.5986,
-            "market_prob": 0.5314,
-            "fair_odds": -149,
-            "edge": 0.0672,
-            "edge_at_price": 0.0315,
-            "ev": 0.0556,
-            "tier": "High",
+            "model_prob": 0.6033,
+            "market_prob": 0.5431,
+            "fair_odds": -152,
+            "edge": 0.0602,
+            "edge_at_price": 0.0234,
+            "ev": 0.0404,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 64.3% before shrink, this book's no-vig 53.1%.",
+              "Model over 3.5: 64.3% before shrink, this book's no-vig 54.3%.",
               "Projection 4.35 (Poisson).",
               "Hit rate over L5 5/5, L10 7/10, L20 12/20, all 15/27."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Playable at -142 or better (current -131); re-check injuries/line 60 min before start.",
+            "next_step": "Playable at -145 or better (current -138); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
@@ -3359,25 +3316,25 @@
             "selection": "Jaden McDaniels Under 3.5 ast",
             "side": "under",
             "line": 3.5,
-            "odds": 100.0,
+            "odds": 105.0,
             "model_raw": 0.3566,
-            "model_prob": 0.4014,
-            "market_prob": 0.4686,
-            "fair_odds": 149,
-            "edge": -0.0672,
-            "edge_at_price": -0.0986,
-            "ev": -0.1972,
+            "model_prob": 0.3967,
+            "market_prob": 0.4569,
+            "fair_odds": 152,
+            "edge": -0.0602,
+            "edge_at_price": -0.0911,
+            "ev": -0.1867,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 35.7% before shrink, this book's no-vig 46.9%.",
+              "Model under 3.5: 35.7% before shrink, this book's no-vig 45.7%.",
               "Projection 4.35 (Poisson).",
               "Hit rate over L5 5/5, L10 7/10, L20 12/20, all 15/27."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +154 or better.",
+            "next_step": "Pass. Only interesting at +157 or better.",
             "proven": false
           }
         }

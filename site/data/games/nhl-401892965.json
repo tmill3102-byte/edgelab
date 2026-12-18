@@ -23,7 +23,7 @@
     "id": "19"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,26 +33,69 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -175.0,
-      "ml_away": 145.0,
-      "spread_home": -1.5,
-      "spread_home_odds": 142.0,
       "spread_away": 1.5,
-      "spread_away_odds": -170.0,
+      "spread_away_odds": -180.0,
+      "spread_home": -1.5,
+      "spread_home_odds": 150.0,
+      "ml_home": -166.0,
+      "ml_away": 140.0,
       "total": 6.5,
       "over_odds": -112.0,
       "under_odds": -108.0
     }
   },
   "badge": null,
-  "model_summary": null,
+  "model_summary": "Margin WSH +0.7 \u00b7 total 6.3",
   "flags": [],
-  "notes": [],
+  "notes": [
+    "v2 ratings: margin WSH +0.7, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+      {
+        "name": "Boone Jenner",
+        "status": "Out",
+        "pos": "C",
+        "key": false
+      },
+      {
+        "name": "Jakob Chychrun",
+        "status": "Injured Reserve",
+        "pos": "D",
+        "key": false
+      }
+    ],
+    "away": [
+      {
+        "name": "Pavel Buchnevich",
+        "status": "Day-To-Day",
+        "pos": "LW",
+        "key": false
+      },
+      {
+        "name": "Tyler Tucker",
+        "status": "Injured Reserve",
+        "pos": "D",
+        "key": false
+      },
+      {
+        "name": "Dillon Dube",
+        "status": "Injured Reserve",
+        "pos": "C",
+        "key": false
+      },
+      {
+        "name": "Torey Krug",
+        "status": "Injured Reserve",
+        "pos": "D",
+        "key": false
+      }
+    ]
   },
-  "form": {},
+  "form": {
+    "home": "L5 WWWWL",
+    "away": "L5 LLLLW"
+  },
   "markets": [
     {
       "market": "ML",
@@ -65,27 +108,27 @@
               "selection": "WSH ML",
               "side": "home",
               "line": null,
-              "odds": -175.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -166.0,
+              "model_raw": 0.6006,
+              "model_prob": 0.5996,
+              "market_prob": 0.5996,
+              "fair_odds": -150,
+              "edge": 0.0,
+              "edge_at_price": -0.0244,
+              "ev": -0.0391,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model WSH win 60.1% vs market no-vig 60.0%.",
+                "v2 projected margin WSH +0.7 (ratings WSH +0.3, STL +0.0, home edge 0.4); raw model 60.1%.",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Market makes WSH 60%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -143 or better.",
+              "proven": false
             }
           }
         },
@@ -97,27 +140,27 @@
               "selection": "STL ML",
               "side": "away",
               "line": null,
-              "odds": 145.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 140.0,
+              "model_raw": 0.3994,
+              "model_prob": 0.4004,
+              "market_prob": 0.4004,
+              "fair_odds": 150,
+              "edge": 0.0,
+              "edge_at_price": -0.0163,
+              "ev": -0.0391,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model STL win 39.9% vs market no-vig 40.0%.",
+                "v2 projected margin WSH +0.7 (ratings WSH +0.3, STL +0.0, home edge 0.4); raw model 39.9%.",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Market makes STL 40%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +155 or better.",
+              "proven": false
             }
           }
         }
@@ -127,38 +170,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "WSH -1.5",
-              "side": "home",
-              "line": -1.5,
-              "odds": 142.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -166,27 +177,59 @@
               "selection": "STL +1.5",
               "side": "away",
               "line": 1.5,
-              "odds": -170.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -180.0,
+              "model_raw": 0.6374,
+              "model_prob": 0.6222,
+              "market_prob": 0.6164,
+              "fair_odds": -165,
+              "edge": 0.0057,
+              "edge_at_price": -0.0207,
+              "ev": -0.0322,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model STL +1.5 covers 63.7% vs market 61.6%.",
+                "Projected margin WSH +0.7 vs line WSH -1.5.",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
-              "flags": [
-                "!not modeled this refresh"
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -156 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "WSH -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": 150.0,
+              "model_raw": 0.3626,
+              "model_prob": 0.3778,
+              "market_prob": 0.3836,
+              "fair_odds": 165,
+              "edge": -0.0057,
+              "edge_at_price": -0.0222,
+              "ev": -0.0554,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model WSH -1.5 covers 36.3% vs market 38.4%.",
+                "Projected margin WSH +0.7 vs line WSH -1.5.",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +170 or better.",
+              "proven": true
             }
           }
         }
@@ -204,26 +247,26 @@
               "side": "over",
               "line": 6.5,
               "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4485,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 6.5: 44.8% vs market 50.4%.",
+                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
             }
           }
         },
@@ -236,26 +279,26 @@
               "side": "under",
               "line": 6.5,
               "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5515,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 6.5: 55.2% vs market 49.6%.",
+                "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
+                "STL L5 LLLLW (MOV -0.0), WSH L5 WWWWL (MOV 0.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
             }
           }
         }
