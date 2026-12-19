@@ -13,7 +13,7 @@
   "home": {
     "abbr": "NJ",
     "name": "New Jersey Devils",
-    "record": "26-9-0",
+    "record": "27-9-0",
     "id": "11"
   },
   "away": {
@@ -33,10 +33,10 @@
   },
   "lines": {
     "draftkings": {
-      "spread_home": -1.5,
-      "spread_home_odds": 164.0,
       "spread_away": 1.5,
       "spread_away_odds": -198.0,
+      "spread_home": -1.5,
+      "spread_home_odds": 164.0,
       "ml_home": -155.0,
       "ml_away": 130.0,
       "total": 6.5,
@@ -45,10 +45,10 @@
     }
   },
   "badge": null,
-  "model_summary": "Margin NJ +0.8 \u00b7 total 6.3",
+  "model_summary": "Margin NJ +0.5 \u00b7 total 6.3",
   "flags": [],
   "notes": [
-    "v2 ratings: margin NJ +0.8, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin NJ +0.5, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -74,7 +74,7 @@
     "away": []
   },
   "form": {
-    "home": "L5 WWWLW",
+    "home": "L5 WWLWW",
     "away": "L5 LWWLW"
   },
   "markets": [
@@ -90,7 +90,7 @@
               "side": "home",
               "line": null,
               "odds": -155.0,
-              "model_raw": 0.6236,
+              "model_raw": 0.5755,
               "model_prob": 0.583,
               "market_prob": 0.583,
               "fair_odds": -140,
@@ -100,9 +100,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NJ win 62.4% vs market no-vig 58.3%.",
-                "v2 projected margin NJ +0.8 (ratings NJ +0.4, NSH -0.0, home edge 0.4); raw model 62.4%.",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
+                "Model NJ win 57.6% vs market no-vig 58.3%.",
+                "v2 projected margin NJ +0.5 (ratings NJ +0.4, NSH -0.0, home edge 0.4); raw model 57.6%.",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
+                "rest/back-to-back adjustment -0.35 to NJ's margin (home b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -122,7 +123,7 @@
               "side": "away",
               "line": null,
               "odds": 130.0,
-              "model_raw": 0.3764,
+              "model_raw": 0.4245,
               "model_prob": 0.417,
               "market_prob": 0.417,
               "fair_odds": 140,
@@ -132,9 +133,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NSH win 37.6% vs market no-vig 41.7%.",
-                "v2 projected margin NJ +0.8 (ratings NJ +0.4, NSH -0.0, home edge 0.4); raw model 37.6%.",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
+                "Model NSH win 42.4% vs market no-vig 41.7%.",
+                "v2 projected margin NJ +0.5 (ratings NJ +0.4, NSH -0.0, home edge 0.4); raw model 42.4%.",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
+                "rest/back-to-back adjustment -0.35 to NJ's margin (home b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -151,38 +153,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "NJ -1.5",
-              "side": "home",
-              "line": -1.5,
-              "odds": 164.0,
-              "model_raw": 0.3852,
-              "model_prob": 0.369,
-              "market_prob": 0.3631,
-              "fair_odds": 171,
-              "edge": 0.0059,
-              "edge_at_price": -0.0098,
-              "ev": -0.0258,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model NJ -1.5 covers 38.5% vs market 36.3%.",
-                "Projected margin NJ +0.8 vs line NJ -1.5.",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +176 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -191,25 +161,59 @@
               "side": "away",
               "line": 1.5,
               "odds": -198.0,
-              "model_raw": 0.6148,
-              "model_prob": 0.631,
+              "model_raw": 0.662,
+              "model_prob": 0.6438,
               "market_prob": 0.6369,
-              "fair_odds": -171,
-              "edge": -0.0059,
-              "edge_at_price": -0.0334,
-              "ev": -0.0503,
+              "fair_odds": -181,
+              "edge": 0.0069,
+              "edge_at_price": -0.0207,
+              "ev": -0.0311,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NSH +1.5 covers 61.5% vs market 63.7%.",
-                "Projected margin NJ +0.8 vs line NJ -1.5.",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
+                "Model NSH +1.5 covers 66.2% vs market 63.7%.",
+                "Projected margin NJ +0.5 vs line NJ -1.5.",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
+                "rest/back-to-back adjustment -0.35 to NJ's margin (home b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -162 or better.",
+              "next_step": "Pass. Only interesting at -171 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "NJ -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": 164.0,
+              "model_raw": 0.338,
+              "model_prob": 0.3562,
+              "market_prob": 0.3631,
+              "fair_odds": 181,
+              "edge": -0.0069,
+              "edge_at_price": -0.0226,
+              "ev": -0.0595,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model NJ -1.5 covers 33.8% vs market 36.3%.",
+                "Projected margin NJ +0.5 vs line NJ -1.5.",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
+                "rest/back-to-back adjustment -0.35 to NJ's margin (home b2b)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +186 or better.",
               "proven": true
             }
           }
@@ -228,7 +232,7 @@
               "side": "over",
               "line": 6.5,
               "odds": 100.0,
-              "model_raw": 0.4455,
+              "model_raw": 0.4456,
               "model_prob": 0.4783,
               "market_prob": 0.4783,
               "fair_odds": 109,
@@ -240,7 +244,7 @@
               "reasons": [
                 "Model over 6.5: 44.6% vs market 47.8%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -260,7 +264,7 @@
               "side": "under",
               "line": 6.5,
               "odds": -120.0,
-              "model_raw": 0.5545,
+              "model_raw": 0.5544,
               "model_prob": 0.5217,
               "market_prob": 0.5217,
               "fair_odds": -109,
@@ -272,7 +276,7 @@
               "reasons": [
                 "Model under 6.5: 55.4% vs market 52.2%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWWLW (MOV 1.3)",
+                "NSH L5 LWWLW (MOV 0.3), NJ L5 WWLWW (MOV 1.3)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
