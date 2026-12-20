@@ -19,7 +19,7 @@
   "away": {
     "abbr": "LA",
     "name": "Los Angeles Kings",
-    "record": "14-16-2",
+    "record": "14-16-3",
     "id": "8"
   },
   "score": null,
@@ -45,10 +45,10 @@
     }
   },
   "badge": null,
-  "model_summary": "Margin BUF +0.9 \u00b7 total 6.3",
+  "model_summary": "Margin BUF +1.2 \u00b7 total 6.3",
   "flags": [],
   "notes": [
-    "v2 ratings: margin BUF +0.9, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin BUF +1.2, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -69,12 +69,6 @@
         "status": "Injured Reserve",
         "pos": "C",
         "key": false
-      },
-      {
-        "name": "Matt Grzelcyk",
-        "status": "Injured Reserve",
-        "pos": "D",
-        "key": false
       }
     ],
     "away": [
@@ -88,7 +82,7 @@
   },
   "form": {
     "home": "L5 LWWWW",
-    "away": "L5 WLLLW"
+    "away": "L5 LLLWL"
   },
   "markets": [
     {
@@ -103,7 +97,7 @@
               "side": "home",
               "line": null,
               "odds": -162.0,
-              "model_raw": 0.6355,
+              "model_raw": 0.6868,
               "model_prob": 0.5934,
               "market_prob": 0.5934,
               "fair_odds": -146,
@@ -113,9 +107,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model BUF win 63.5% vs market no-vig 59.3%.",
-                "v2 projected margin BUF +0.9 (ratings BUF +0.2, LA -0.2, home edge 0.4); raw model 63.5%.",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "Model BUF win 68.7% vs market no-vig 59.3%.",
+                "v2 projected margin BUF +1.2 (ratings BUF +0.2, LA -0.2, home edge 0.4); raw model 68.7%.",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "rest/back-to-back adjustment +0.35 to BUF's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -135,7 +130,7 @@
               "side": "away",
               "line": null,
               "odds": 136.0,
-              "model_raw": 0.3645,
+              "model_raw": 0.3132,
               "model_prob": 0.4066,
               "market_prob": 0.4066,
               "fair_odds": 146,
@@ -145,9 +140,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model LA win 36.5% vs market no-vig 40.7%.",
-                "v2 projected margin BUF +0.9 (ratings BUF +0.2, LA -0.2, home edge 0.4); raw model 36.5%.",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "Model LA win 31.3% vs market no-vig 40.7%.",
+                "v2 projected margin BUF +1.2 (ratings BUF +0.2, LA -0.2, home edge 0.4); raw model 31.3%.",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "rest/back-to-back adjustment +0.35 to BUF's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -172,25 +168,26 @@
               "side": "home",
               "line": -1.5,
               "odds": 154.0,
-              "model_raw": 0.3969,
-              "model_prob": 0.3827,
+              "model_raw": 0.4524,
+              "model_prob": 0.3973,
               "market_prob": 0.3775,
-              "fair_odds": 161,
-              "edge": 0.0052,
-              "edge_at_price": -0.011,
-              "ev": -0.0279,
+              "fair_odds": 152,
+              "edge": 0.0198,
+              "edge_at_price": 0.0036,
+              "ev": 0.0092,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model BUF -1.5 covers 39.7% vs market 37.8%.",
-                "Projected margin BUF +0.9 vs line BUF -1.5.",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "Model BUF -1.5 covers 45.2% vs market 37.8%.",
+                "Projected margin BUF +1.2 vs line BUF -1.5.",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "rest/back-to-back adjustment +0.35 to BUF's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +167 or better.",
+              "next_step": "Monitor only; if anything, wait for +157 or better and re-check injuries near start.",
               "proven": true
             }
           }
@@ -204,25 +201,26 @@
               "side": "away",
               "line": 1.5,
               "odds": -185.0,
-              "model_raw": 0.6031,
-              "model_prob": 0.6173,
+              "model_raw": 0.5476,
+              "model_prob": 0.6027,
               "market_prob": 0.6225,
-              "fair_odds": -161,
-              "edge": -0.0052,
-              "edge_at_price": -0.0319,
-              "ev": -0.0491,
+              "fair_odds": -152,
+              "edge": -0.0198,
+              "edge_at_price": -0.0464,
+              "ev": -0.0716,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model LA +1.5 covers 60.3% vs market 62.2%.",
-                "Projected margin BUF +0.9 vs line BUF -1.5.",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "Model LA +1.5 covers 54.8% vs market 62.2%.",
+                "Projected margin BUF +1.2 vs line BUF -1.5.",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "rest/back-to-back adjustment +0.35 to BUF's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -153 or better.",
+              "next_step": "Pass. Only interesting at -144 or better.",
               "proven": true
             }
           }
@@ -241,7 +239,7 @@
               "side": "over",
               "line": 6.5,
               "odds": 105.0,
-              "model_raw": 0.4411,
+              "model_raw": 0.443,
               "model_prob": 0.4675,
               "market_prob": 0.4675,
               "fair_odds": 114,
@@ -251,9 +249,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 6.5: 44.1% vs market 46.8%.",
+                "Model over 6.5: 44.3% vs market 46.8%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -273,7 +271,7 @@
               "side": "under",
               "line": 6.5,
               "odds": -125.0,
-              "model_raw": 0.5589,
+              "model_raw": 0.557,
               "model_prob": 0.5325,
               "market_prob": 0.5325,
               "fair_odds": -114,
@@ -283,9 +281,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 6.5: 55.9% vs market 53.2%.",
+                "Model under 6.5: 55.7% vs market 53.2%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "LA L5 WLLLW (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
+                "LA L5 LLLWL (MOV -0.3), BUF L5 LWWWW (MOV -0.1)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
