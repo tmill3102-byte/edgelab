@@ -24,35 +24,146 @@
   },
   "score": null,
   "analyzed": true,
-  "odds_feed": "espn",
+  "odds_feed": "oddsapi",
   "books": [
-    "draftkings"
+    "betmgm",
+    "betonlineag",
+    "betrivers",
+    "betus",
+    "bovada",
+    "draftkings",
+    "fanduel",
+    "lowvig",
+    "mybookieag"
   ],
   "event_urls": {
-    "draftkings": "https://sportsbook.draftkings.com/event/35223355"
+    "draftkings": "https://sportsbook.draftkings.com/event/35223355",
+    "fanduel": "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-%40-cleveland-cavaliers-36453791",
+    "betmgm": "https://sports.oh.betmgm.com/en/sports/events/new-york-knicks-@-cleveland-cavaliers-6%3A53344",
+    "betrivers": "https://oh.betrivers.com/?page=sportsbook#event/1028754476"
   },
   "lines": {
     "draftkings": {
-      "ml_away": 110.0,
-      "ml_home": -130.0,
+      "ml_away": 102.0,
+      "ml_home": -121.0,
+      "total": 218.5,
+      "over_odds": -115.0,
+      "under_odds": -105.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -110.0
+    },
+    "fanduel": {
+      "ml_away": 100.0,
+      "ml_home": -118.0,
       "total": 219.5,
-      "over_odds": -108.0,
+      "over_odds": -105.0,
+      "under_odds": -115.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -112.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -108.0
+    },
+    "mybookieag": {
+      "ml_away": 106.0,
+      "ml_home": -125.0,
+      "total": 219.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -110.0
+    },
+    "betonlineag": {
+      "ml_away": 102.0,
+      "ml_home": -122.0,
+      "total": 219.5,
+      "over_odds": -107.0,
+      "under_odds": -113.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -112.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -108.0
+    },
+    "lowvig": {
+      "ml_away": 104.0,
+      "ml_home": -120.0,
+      "total": 219.5,
+      "over_odds": -104.0,
+      "under_odds": -110.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -108.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -104.0
+    },
+    "betmgm": {
+      "ml_away": 105.0,
+      "ml_home": -125.0,
+      "total": 219.5,
+      "over_odds": -105.0,
       "under_odds": -112.0,
-      "spread_home": -2.5,
-      "spread_home_odds": -106.0,
-      "spread_away": 2.5,
-      "spread_away_odds": -114.0
+      "spread_home": -1.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -108.0
+    },
+    "betrivers": {
+      "ml_away": 102.0,
+      "ml_home": -124.0,
+      "total": 219.5,
+      "over_odds": -112.0,
+      "under_odds": -110.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -109.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -113.0
+    },
+    "bovada": {
+      "ml_away": 100.0,
+      "ml_home": -120.0,
+      "total": 219.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -110.0
+    },
+    "betus": {
+      "ml_away": 100.0,
+      "ml_home": -120.0,
+      "total": 219.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -110.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -110.0
     }
   },
-  "badge": null,
+  "badge": {
+    "tier": "Medium",
+    "edge": 0.0286,
+    "selection": "NY ML",
+    "market": "ML",
+    "book": "draftkings"
+  },
   "model_summary": "Margin CLE -5.6 \u00b7 total 221.2",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: CLE 48.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: CLE 48.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin CLE -5.6, total 221.2; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Peyton Watson",
+        "status": "Day-To-Day",
+        "pos": "G",
+        "key": false
+      },
       {
         "name": "Nae'Qwan Tomlin",
         "status": "Out",
@@ -109,33 +220,242 @@
               "selection": "NY ML",
               "side": "away",
               "line": null,
-              "odds": 110.0,
+              "odds": 102.0,
               "model_raw": 0.6721,
-              "model_prob": 0.4883,
-              "market_prob": 0.4573,
-              "fair_odds": 105,
-              "edge": 0.031,
-              "edge_at_price": 0.0121,
-              "ev": 0.0254,
-              "tier": "Low",
+              "model_prob": 0.5035,
+              "market_prob": 0.4748,
+              "fair_odds": -101,
+              "edge": 0.0286,
+              "edge_at_price": 0.0084,
+              "ev": 0.017,
+              "tier": "Medium",
               "data_quality": "High",
               "reasons": [
-                "Model NY win 67.2% vs market no-vig 45.7%.",
-                "v2 projected margin CLE -5.6 (ratings CLE -1.6, NY +1.9, home edge 1.5); raw model 67.2%.",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "pace: projected total -0.7 vs these teams' rating-only total (recent shot volume)",
-                "rest/back-to-back adjustment -3.50 to CLE's margin (home b2b)",
-                "NY key player(s) out: Jalen Brunson (not in the rating; the market has usually priced this)",
+                "Raw model NY ML: 67.2%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "Note: model far from market (67% vs 46%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
-              "caution": [
-                "injury: Jalen Brunson out for this side and the rating doesn't know it",
-                "downgraded Medium -> Low"
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +103 or better (current +102); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 100.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5081,
+              "market_prob": 0.4802,
+              "fair_odds": -103,
+              "edge": 0.0279,
+              "edge_at_price": 0.0081,
+              "ev": 0.0161,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
-              "case_against": "Market makes NY 46%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
-              "next_step": "Monitor only; if anything, wait for +109 or better and re-check injuries near start.",
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +101 or better (current +100); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "mybookieag": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 106.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.4961,
+              "market_prob": 0.4663,
+              "fair_odds": 102,
+              "edge": 0.0298,
+              "edge_at_price": 0.0107,
+              "ev": 0.022,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +106 or better (current +106); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 102.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5027,
+              "market_prob": 0.4739,
+              "fair_odds": -101,
+              "edge": 0.0288,
+              "edge_at_price": 0.0076,
+              "ev": 0.0154,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +103 or better (current +102); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "lowvig": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 104.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5022,
+              "market_prob": 0.4733,
+              "fair_odds": -101,
+              "edge": 0.0288,
+              "edge_at_price": 0.012,
+              "ev": 0.0244,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +103 or better (current +104); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 105.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.4972,
+              "market_prob": 0.4675,
+              "fair_odds": 101,
+              "edge": 0.0296,
+              "edge_at_price": 0.0094,
+              "ev": 0.0192,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +105 or better (current +105); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 102.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5011,
+              "market_prob": 0.4721,
+              "fair_odds": -100,
+              "edge": 0.029,
+              "edge_at_price": 0.006,
+              "ev": 0.0122,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 47%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +104 or better (current +102); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "bovada": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 100.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5064,
+              "market_prob": 0.4783,
+              "fair_odds": -103,
+              "edge": 0.0282,
+              "edge_at_price": 0.0064,
+              "ev": 0.0128,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +101 or better (current +100); re-check injuries/line 60 min before start.",
+              "proven": true
+            },
+            "betus": {
+              "market": "ML",
+              "selection": "NY ML",
+              "side": "away",
+              "line": null,
+              "odds": 100.0,
+              "model_raw": 0.6721,
+              "model_prob": 0.5064,
+              "market_prob": 0.4783,
+              "fair_odds": -103,
+              "edge": 0.0282,
+              "edge_at_price": 0.0064,
+              "ev": 0.0128,
+              "tier": "Medium",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY ML: 67.2%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (67% vs 48%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Playable at +101 or better (current +100); re-check injuries/line 60 min before start.",
               "proven": true
             }
           }
@@ -148,30 +468,242 @@
               "selection": "CLE ML",
               "side": "home",
               "line": null,
-              "odds": -130.0,
+              "odds": -121.0,
               "model_raw": 0.3279,
-              "model_prob": 0.5117,
-              "market_prob": 0.5427,
-              "fair_odds": -105,
-              "edge": -0.031,
-              "edge_at_price": -0.0535,
-              "ev": -0.0946,
+              "model_prob": 0.4965,
+              "market_prob": 0.5252,
+              "fair_odds": 101,
+              "edge": -0.0286,
+              "edge_at_price": -0.051,
+              "ev": -0.0931,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model CLE win 32.8% vs market no-vig 54.3%.",
-                "v2 projected margin CLE -5.6 (ratings CLE -1.6, NY +1.9, home edge 1.5); raw model 32.8%.",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "pace: projected total -0.7 vs these teams' rating-only total (recent shot volume)",
-                "rest/back-to-back adjustment -3.50 to CLE's margin (home b2b)",
-                "NY key player(s) out: Jalen Brunson (not in the rating; the market has usually priced this)",
+                "Raw model CLE ML: 32.8%.",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
-                "Note: model far from market (33% vs 54%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
-              "case_against": "Market makes CLE 54%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
-              "next_step": "Pass. Only interesting at -101 or better.",
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -118.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4919,
+              "market_prob": 0.5198,
+              "fair_odds": 103,
+              "edge": -0.0279,
+              "edge_at_price": -0.0493,
+              "ev": -0.0912,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
+              "proven": true
+            },
+            "mybookieag": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -125.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.5039,
+              "market_prob": 0.5337,
+              "fair_odds": -102,
+              "edge": -0.0298,
+              "edge_at_price": -0.0517,
+              "ev": -0.093,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -122.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4973,
+              "market_prob": 0.5261,
+              "fair_odds": 101,
+              "edge": -0.0288,
+              "edge_at_price": -0.0522,
+              "ev": -0.095,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": true
+            },
+            "lowvig": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -120.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4978,
+              "market_prob": 0.5267,
+              "fair_odds": 101,
+              "edge": -0.0288,
+              "edge_at_price": -0.0476,
+              "ev": -0.0873,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -125.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.5028,
+              "market_prob": 0.5325,
+              "fair_odds": -101,
+              "edge": -0.0296,
+              "edge_at_price": -0.0527,
+              "ev": -0.0949,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -124.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4989,
+              "market_prob": 0.5279,
+              "fair_odds": 100,
+              "edge": -0.029,
+              "edge_at_price": -0.0547,
+              "ev": -0.0988,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 53%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "bovada": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -120.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4936,
+              "market_prob": 0.5217,
+              "fair_odds": 103,
+              "edge": -0.0282,
+              "edge_at_price": -0.0519,
+              "ev": -0.0951,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
+              "proven": true
+            },
+            "betus": {
+              "market": "ML",
+              "selection": "CLE ML",
+              "side": "home",
+              "line": null,
+              "odds": -120.0,
+              "model_raw": 0.3279,
+              "model_prob": 0.4936,
+              "market_prob": 0.5217,
+              "fair_odds": 103,
+              "edge": -0.0282,
+              "edge_at_price": -0.0519,
+              "ev": -0.0951,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE ML: 32.8%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (33% vs 52%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
               "proven": true
             }
           }
@@ -186,33 +718,245 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "CLE -2.5",
+              "selection": "CLE -1.5",
               "side": "home",
-              "line": -2.5,
-              "odds": -106.0,
-              "model_raw": 0.2593,
-              "model_prob": 0.4913,
-              "market_prob": 0.4913,
-              "fair_odds": 104,
+              "line": -1.5,
+              "odds": -110.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
               "edge": 0.0,
-              "edge_at_price": -0.0232,
-              "ev": -0.0451,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model CLE -2.5 covers 25.9% vs market 49.1%.",
-                "Projected margin CLE -5.6 vs line CLE -2.5.",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "pace: projected total -0.7 vs these teams' rating-only total (recent shot volume)",
-                "rest/back-to-back adjustment -3.50 to CLE's margin (home b2b)",
-                "NY key player(s) out: Jalen Brunson (not in the rating; the market has usually priced this)",
+                "Raw model CLE -1.5: 28.6%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (26% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
               "caution": [],
-              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +108 or better.",
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -112.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "mybookieag": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -110.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -112.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -108.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5046,
+              "market_prob": 0.5046,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.0147,
+              "ev": -0.0282,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -110.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5022,
+              "market_prob": 0.5022,
+              "fair_odds": -101,
+              "edge": -0.0,
+              "edge_at_price": -0.0216,
+              "ev": -0.0413,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -109.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0258,
+              "ev": -0.0495,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "bovada": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -110.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "Spread",
+              "selection": "CLE -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -110.0,
+              "model_raw": 0.2858,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model CLE -1.5: 28.6%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
               "proven": false
             }
           }
@@ -222,35 +966,245 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "NY +2.5",
+              "selection": "NY +1.5",
               "side": "away",
-              "line": 2.5,
-              "odds": -114.0,
-              "model_raw": 0.7407,
-              "model_prob": 0.5087,
-              "market_prob": 0.5087,
-              "fair_odds": -104,
+              "line": 1.5,
+              "odds": -110.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
               "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.0451,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NY +2.5 covers 74.1% vs market 50.9%.",
-                "Projected margin CLE -5.6 vs line CLE -2.5.",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "pace: projected total -0.7 vs these teams' rating-only total (recent shot volume)",
-                "rest/back-to-back adjustment -3.50 to CLE's margin (home b2b)",
-                "NY key player(s) out: Jalen Brunson (not in the rating; the market has usually priced this)",
+                "Raw model NY +1.5: 71.4%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (74% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [],
-              "caution": [
-                "injury: Jalen Brunson out for this side and the rating doesn't know it"
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "fanduel": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -108.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
-              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +101 or better.",
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "mybookieag": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -110.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betonlineag": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -108.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "lowvig": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -104.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.4954,
+              "market_prob": 0.4954,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0144,
+              "ev": -0.0282,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
+            },
+            "betmgm": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -108.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.4978,
+              "market_prob": 0.4978,
+              "fair_odds": 101,
+              "edge": -0.0,
+              "edge_at_price": -0.0214,
+              "ev": -0.0413,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": false
+            },
+            "betrivers": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -113.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.0262,
+              "ev": -0.0495,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            },
+            "bovada": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -110.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            },
+            "betus": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -110.0,
+              "model_raw": 0.7142,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model NY +1.5: 71.4%.",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "v2 margin CLE -5.6, total 221.23.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
               "proven": false
             }
           }
@@ -265,29 +1219,236 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 219.5",
+              "selection": "Over 218.5",
               "side": "over",
-              "line": 219.5,
-              "odds": -108.0,
-              "model_raw": 0.5356,
-              "model_prob": 0.5025,
-              "market_prob": 0.4957,
-              "fair_odds": -101,
-              "edge": 0.0068,
-              "edge_at_price": -0.0168,
-              "ev": -0.0323,
+              "line": 218.5,
+              "odds": -115.0,
+              "model_raw": 0.5562,
+              "model_prob": 0.5186,
+              "market_prob": 0.5108,
+              "fair_odds": -108,
+              "edge": 0.0077,
+              "edge_at_price": -0.0163,
+              "ev": -0.0305,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 219.5: 53.6% vs market 49.6%.",
-                "Projected total 221.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
+                "Raw model Over 218.5: 55.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
               ],
               "flags": [],
               "caution": [],
-              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +103 or better.",
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -103 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -105.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.4971,
+              "market_prob": 0.4892,
+              "fair_odds": 101,
+              "edge": 0.0079,
+              "edge_at_price": -0.0151,
+              "ev": -0.0295,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": true
+            },
+            "mybookieag": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.5061,
+              "market_prob": 0.5,
+              "fair_odds": -102,
+              "edge": 0.0061,
+              "edge_at_price": -0.0177,
+              "ev": -0.0339,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -107.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.5007,
+              "market_prob": 0.4935,
+              "fair_odds": -100,
+              "edge": 0.0072,
+              "edge_at_price": -0.0162,
+              "ev": -0.0314,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "lowvig": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -104.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.5004,
+              "market_prob": 0.4932,
+              "fair_odds": -100,
+              "edge": 0.0072,
+              "edge_at_price": -0.0094,
+              "ev": -0.0183,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -105.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.4996,
+              "market_prob": 0.4923,
+              "fair_odds": 100,
+              "edge": 0.0074,
+              "edge_at_price": -0.0125,
+              "ev": -0.0245,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -112.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.5078,
+              "market_prob": 0.5021,
+              "fair_odds": -103,
+              "edge": 0.0057,
+              "edge_at_price": -0.0205,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +101 or better.",
+              "proven": true
+            },
+            "bovada": {
+              "market": "Total",
+              "selection": "Over 219",
+              "side": "over",
+              "line": 219.0,
+              "odds": -110.0,
+              "model_raw": 0.5459,
+              "model_prob": 0.5078,
+              "market_prob": 0.5,
+              "fair_odds": -103,
+              "edge": 0.0078,
+              "edge_at_price": -0.016,
+              "ev": -0.0305,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219: 54.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +101 or better.",
+              "proven": true
+            },
+            "betus": {
+              "market": "Total",
+              "selection": "Over 219.5",
+              "side": "over",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.5357,
+              "model_prob": 0.5061,
+              "market_prob": 0.5,
+              "fair_odds": -102,
+              "edge": 0.0061,
+              "edge_at_price": -0.0177,
+              "ev": -0.0339,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 219.5: 53.6%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +102 or better.",
               "proven": true
             }
           }
@@ -297,29 +1458,236 @@
           "offers": {
             "draftkings": {
               "market": "Total",
+              "selection": "Under 218.5",
+              "side": "under",
+              "line": 218.5,
+              "odds": -105.0,
+              "model_raw": 0.4438,
+              "model_prob": 0.4814,
+              "market_prob": 0.4892,
+              "fair_odds": 108,
+              "edge": -0.0077,
+              "edge_at_price": -0.0308,
+              "ev": -0.0601,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 218.5: 44.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +112 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -115.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.5029,
+              "market_prob": 0.5108,
+              "fair_odds": -101,
+              "edge": -0.0079,
+              "edge_at_price": -0.032,
+              "ev": -0.0598,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": true
+            },
+            "mybookieag": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.4939,
+              "market_prob": 0.5,
+              "fair_odds": 102,
+              "edge": -0.0061,
+              "edge_at_price": -0.0299,
+              "ev": -0.057,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
+              "proven": true
+            },
+            "betonlineag": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -113.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.4993,
+              "market_prob": 0.5065,
+              "fair_odds": 100,
+              "edge": -0.0072,
+              "edge_at_price": -0.0312,
+              "ev": -0.0588,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "lowvig": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.4996,
+              "market_prob": 0.5068,
+              "fair_odds": 100,
+              "edge": -0.0072,
+              "edge_at_price": -0.0243,
+              "ev": -0.0463,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "Total",
               "selection": "Under 219.5",
               "side": "under",
               "line": 219.5,
               "odds": -112.0,
-              "model_raw": 0.4644,
-              "model_prob": 0.4975,
-              "market_prob": 0.5043,
-              "fair_odds": 101,
-              "edge": -0.0068,
-              "edge_at_price": -0.0308,
-              "ev": -0.0582,
+              "model_raw": 0.4643,
+              "model_prob": 0.5004,
+              "market_prob": 0.5077,
+              "fair_odds": -100,
+              "edge": -0.0074,
+              "edge_at_price": -0.028,
+              "ev": -0.0529,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 219.5: 46.4% vs market 50.4%.",
-                "Projected total 221.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "NY L5 WLWWL (MOV 2.8), CLE L5 LLWLW (MOV -2.3)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
               ],
               "flags": [],
               "caution": [],
-              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +105 or better.",
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.4922,
+              "market_prob": 0.4979,
+              "fair_odds": 103,
+              "edge": -0.0057,
+              "edge_at_price": -0.0317,
+              "ev": -0.0604,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
+              "proven": true
+            },
+            "bovada": {
+              "market": "Total",
+              "selection": "Under 219",
+              "side": "under",
+              "line": 219.0,
+              "odds": -110.0,
+              "model_raw": 0.4541,
+              "model_prob": 0.4922,
+              "market_prob": 0.5,
+              "fair_odds": 103,
+              "edge": -0.0078,
+              "edge_at_price": -0.0316,
+              "ev": -0.0604,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219: 45.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
+              "proven": true
+            },
+            "betus": {
+              "market": "Total",
+              "selection": "Under 219.5",
+              "side": "under",
+              "line": 219.5,
+              "odds": -110.0,
+              "model_raw": 0.4643,
+              "model_prob": 0.4939,
+              "market_prob": 0.5,
+              "fair_odds": 102,
+              "edge": -0.0061,
+              "edge_at_price": -0.0299,
+              "ev": -0.057,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 219.5: 46.4%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin CLE -5.6, total 221.23."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +107 or better.",
               "proven": true
             }
           }
@@ -327,5 +1695,2471 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Donovan Mitchell",
+      "player_id": "3908809",
+      "team": "Cleveland Cavaliers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 4.07,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "11/28"
+      },
+      "recent": [
+        2.0,
+        3.0,
+        3.0,
+        6.0,
+        4.0,
+        5.0,
+        5.0,
+        6.0,
+        1.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.764,
+          "fair_over": -324,
+          "fair_under": 324,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.711,
+          "fair_over": -247,
+          "fair_under": 247,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.581,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "6/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.486,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.396,
+          "fair_over": 153,
+          "fair_under": -153,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.279,
+          "fair_over": 258,
+          "fair_under": -258,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.234,
+          "fair_over": 327,
+          "fair_under": -327,
+          "L10": "2/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.121,
+          "fair_over": 727,
+          "fair_under": -727,
+          "L10": "0/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.106,
+          "fair_over": 845,
+          "fair_under": -845,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": 109.0,
+            "model_raw": 0.3958,
+            "model_prob": 0.4166,
+            "market_prob": 0.4477,
+            "fair_odds": 140,
+            "edge": -0.0312,
+            "edge_at_price": -0.0619,
+            "ev": -0.1294,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 39.6% before shrink, this book's no-vig 44.8%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 6/20, all 11/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +145 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": -144.0,
+            "model_raw": 0.6042,
+            "model_prob": 0.5834,
+            "market_prob": 0.5523,
+            "fair_odds": -140,
+            "edge": 0.0312,
+            "edge_at_price": -0.0067,
+            "ev": -0.0114,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 60.4% before shrink, this book's no-vig 55.2%.",
+              "Projection 4.07 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 6/20, all 11/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -134 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Donovan Mitchell",
+      "player_id": "3908809",
+      "team": "Cleveland Cavaliers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.8,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "9/28"
+      },
+      "recent": [
+        5.0,
+        2.0,
+        3.0,
+        2.0,
+        6.0,
+        2.0,
+        4.0,
+        2.0,
+        1.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.931,
+          "fair_over": -1353,
+          "fair_under": 1353,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.92,
+          "fair_over": -1156,
+          "fair_under": 1156,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.791,
+          "fair_over": -379,
+          "fair_under": 379,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.702,
+          "fair_over": -236,
+          "fair_under": 236,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.49,
+          "fair_over": 104,
+          "fair_under": -104,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.384,
+          "fair_over": 160,
+          "fair_under": -160,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.316,
+          "fair_over": 216,
+          "fair_under": -216,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.212,
+          "fair_over": 371,
+          "fair_under": -371,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.186,
+          "fair_over": 437,
+          "fair_under": -437,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": -123.0,
+            "model_raw": 0.4902,
+            "model_prob": 0.5006,
+            "market_prob": 0.5162,
+            "fair_odds": -100,
+            "edge": -0.0156,
+            "edge_at_price": -0.051,
+            "ev": -0.0924,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 49.0% before shrink, this book's no-vig 51.6%.",
+              "Projection 2.8 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 6/20, all 9/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +104 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -107.0,
+            "model_raw": 0.5098,
+            "model_prob": 0.4994,
+            "market_prob": 0.4838,
+            "fair_odds": 100,
+            "edge": 0.0156,
+            "edge_at_price": -0.0175,
+            "ev": -0.0339,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 51.0% before shrink, this book's no-vig 48.4%.",
+              "Projection 2.8 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 6/20, all 9/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +104 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Donovan Mitchell",
+      "player_id": "3908809",
+      "team": "Cleveland Cavaliers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 4.5,
+      "projection": 5.18,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "8/20",
+        "all": "12/28"
+      },
+      "recent": [
+        4.0,
+        3.0,
+        7.0,
+        7.0,
+        4.0,
+        3.0,
+        8.0,
+        4.0,
+        3.0,
+        9.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.899,
+          "fair_over": -890,
+          "fair_under": 890,
+          "L10": "10/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.879,
+          "fair_over": -723,
+          "fair_under": 723,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.727,
+          "fair_over": -266,
+          "fair_under": 266,
+          "L10": "7/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.656,
+          "fair_over": -191,
+          "fair_under": 191,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.529,
+          "fair_over": -112,
+          "fair_under": 112,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.473,
+          "fair_over": 111,
+          "fair_under": -111,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.416,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.348,
+          "fair_over": 187,
+          "fair_under": -187,
+          "L10": "4/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.318,
+          "fair_over": 215,
+          "fair_under": -215,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Over 4.5 ast",
+            "side": "over",
+            "line": 4.5,
+            "odds": -113.0,
+            "model_raw": 0.5293,
+            "model_prob": 0.516,
+            "market_prob": 0.496,
+            "fair_odds": -107,
+            "edge": 0.02,
+            "edge_at_price": -0.0146,
+            "ev": -0.0274,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 52.9% before shrink, this book's no-vig 49.6%.",
+              "Projection 5.18 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 8/20, all 12/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -102 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Under 4.5 ast",
+            "side": "under",
+            "line": 4.5,
+            "odds": -117.0,
+            "model_raw": 0.4707,
+            "model_prob": 0.484,
+            "market_prob": 0.504,
+            "fair_odds": 107,
+            "edge": -0.02,
+            "edge_at_price": -0.0551,
+            "ev": -0.1023,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 47.1% before shrink, this book's no-vig 50.4%.",
+              "Projection 5.18 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 8/20, all 12/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +111 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Donovan Mitchell",
+      "player_id": "3908809",
+      "team": "Cleveland Cavaliers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 34.5,
+      "projection": 34.99,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "12/20",
+        "all": "15/28"
+      },
+      "recent": [
+        34.0,
+        32.0,
+        28.0,
+        36.0,
+        46.0,
+        28.0,
+        44.0,
+        32.0,
+        31.0,
+        40.0
+      ],
+      "ladder": [
+        {
+          "line": 30.5,
+          "p_over": 0.765,
+          "fair_over": -325,
+          "fair_under": 325,
+          "L10": "8/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.701,
+          "fair_over": -234,
+          "fair_under": 234,
+          "L10": "7/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.604,
+          "fair_over": -153,
+          "fair_under": 153,
+          "L10": "5/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.564,
+          "fair_over": -129,
+          "fair_under": 129,
+          "L10": "5/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.492,
+          "fair_over": 103,
+          "fair_under": -103,
+          "L10": "4/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.449,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "4/10"
+        },
+        {
+          "line": 36.5,
+          "p_over": 0.377,
+          "fair_over": 165,
+          "fair_under": -165,
+          "L10": "3/10"
+        },
+        {
+          "line": 37.5,
+          "p_over": 0.336,
+          "fair_over": 197,
+          "fair_under": -197,
+          "L10": "3/10"
+        },
+        {
+          "line": 38.5,
+          "p_over": 0.298,
+          "fair_over": 235,
+          "fair_under": -235,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Over 34.5 pra",
+            "side": "over",
+            "line": 34.5,
+            "odds": -107.0,
+            "model_raw": 0.4919,
+            "model_prob": 0.4887,
+            "market_prob": 0.4838,
+            "fair_odds": 105,
+            "edge": 0.0049,
+            "edge_at_price": -0.0283,
+            "ev": -0.0547,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 34.5: 49.2% before shrink, this book's no-vig 48.4%.",
+              "Projection 34.99 (Normal(sd 6.0)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Under 34.5 pra",
+            "side": "under",
+            "line": 34.5,
+            "odds": -123.0,
+            "model_raw": 0.5081,
+            "model_prob": 0.5113,
+            "market_prob": 0.5162,
+            "fair_odds": -105,
+            "edge": -0.0049,
+            "edge_at_price": -0.0402,
+            "ev": -0.0729,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 34.5: 50.8% before shrink, this book's no-vig 51.6%.",
+              "Projection 34.99 (Normal(sd 6.0)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -101 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Donovan Mitchell",
+      "player_id": "3908809",
+      "team": "Cleveland Cavaliers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 24.5,
+      "projection": 25.74,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "15/28"
+      },
+      "recent": [
+        28.0,
+        26.0,
+        18.0,
+        23.0,
+        38.0,
+        20.0,
+        31.0,
+        22.0,
+        27.0,
+        27.0
+      ],
+      "ladder": [
+        {
+          "line": 20.5,
+          "p_over": 0.803,
+          "fair_over": -406,
+          "fair_under": 406,
+          "L10": "8/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.77,
+          "fair_over": -335,
+          "fair_under": 335,
+          "L10": "8/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.703,
+          "fair_over": -237,
+          "fair_under": 237,
+          "L10": "7/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.632,
+          "fair_over": -172,
+          "fair_under": 172,
+          "L10": "6/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.588,
+          "fair_over": -142,
+          "fair_under": 142,
+          "L10": "6/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.541,
+          "fair_over": -118,
+          "fair_under": 118,
+          "L10": "6/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.464,
+          "fair_over": 115,
+          "fair_under": -115,
+          "L10": "5/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.36,
+          "fair_over": 178,
+          "fair_under": -178,
+          "L10": "3/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.287,
+          "fair_over": 248,
+          "fair_under": -248,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Over 24.5 pts",
+            "side": "over",
+            "line": 24.5,
+            "odds": -120.0,
+            "model_raw": 0.5875,
+            "model_prob": 0.5583,
+            "market_prob": 0.5146,
+            "fair_odds": -126,
+            "edge": 0.0438,
+            "edge_at_price": 0.0129,
+            "ev": 0.0236,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 58.8% before shrink, this book's no-vig 51.5%.",
+              "Projection 25.74 (Normal(sd 5.5)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -121 or better (current -120); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Donovan Mitchell Under 24.5 pts",
+            "side": "under",
+            "line": 24.5,
+            "odds": -106.0,
+            "model_raw": 0.4125,
+            "model_prob": 0.4417,
+            "market_prob": 0.4854,
+            "fair_odds": 126,
+            "edge": -0.0438,
+            "edge_at_price": -0.0729,
+            "ev": -0.1417,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 41.2% before shrink, this book's no-vig 48.5%.",
+              "Projection 25.74 (Normal(sd 5.5)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +131 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Evan Mobley",
+      "player_id": "4432158",
+      "team": "Cleveland Cavaliers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 8.5,
+      "projection": 7.47,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "4/10",
+        "L20": "8/18",
+        "all": "8/18"
+      },
+      "recent": [
+        9.0,
+        6.0,
+        12.0,
+        8.0,
+        10.0,
+        6.0,
+        5.0,
+        2.0,
+        9.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 6.5,
+          "p_over": 0.576,
+          "fair_over": -136,
+          "fair_under": 136,
+          "L10": "5/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.534,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "5/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.481,
+          "fair_over": 108,
+          "fair_under": -108,
+          "L10": "5/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.41,
+          "fair_over": 144,
+          "fair_under": -144,
+          "L10": "4/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.363,
+          "fair_over": 176,
+          "fair_under": -176,
+          "L10": "4/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.266,
+          "fair_over": 275,
+          "fair_under": -275,
+          "L10": "2/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.231,
+          "fair_over": 334,
+          "fair_under": -334,
+          "L10": "2/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.16,
+          "fair_over": 527,
+          "fair_under": -527,
+          "L10": "1/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.146,
+          "fair_over": 584,
+          "fair_under": -584,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Over 8.5 reb",
+            "side": "over",
+            "line": 8.5,
+            "odds": 102.0,
+            "model_raw": 0.3628,
+            "model_prob": 0.4031,
+            "market_prob": 0.4637,
+            "fair_odds": 148,
+            "edge": -0.0605,
+            "edge_at_price": -0.0919,
+            "ev": -0.1856,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 8.5: 36.3% before shrink, this book's no-vig 46.4%.",
+              "Projection 7.47 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 8/18, all 8/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +153 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Under 8.5 reb",
+            "side": "under",
+            "line": 8.5,
+            "odds": -134.0,
+            "model_raw": 0.6372,
+            "model_prob": 0.5969,
+            "market_prob": 0.5363,
+            "fair_odds": -148,
+            "edge": 0.0605,
+            "edge_at_price": 0.0242,
+            "ev": 0.0423,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 8.5: 63.7% before shrink, this book's no-vig 53.6%.",
+              "Projection 7.47 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 8/18, all 8/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -141 or better (current -134); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Evan Mobley",
+      "player_id": "4432158",
+      "team": "Cleveland Cavaliers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.53,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "9/18",
+        "all": "9/18"
+      },
+      "recent": [
+        2.0,
+        0.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0,
+        0.0,
+        2.0,
+        1.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.961,
+          "fair_over": -2471,
+          "fair_under": 2471,
+          "L10": "7/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.742,
+          "fair_over": -288,
+          "fair_under": 288,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.649,
+          "fair_over": -185,
+          "fair_under": 185,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.469,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.289,
+          "fair_over": 246,
+          "fair_under": -246,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.216,
+          "fair_over": 362,
+          "fair_under": -362,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.087,
+          "fair_over": 1053,
+          "fair_under": -1053,
+          "L10": "0/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.074,
+          "fair_over": 1247,
+          "fair_under": -1247,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 135.0,
+            "model_raw": 0.4687,
+            "model_prob": 0.4407,
+            "market_prob": 0.3988,
+            "fair_odds": 127,
+            "edge": 0.042,
+            "edge_at_price": 0.0152,
+            "ev": 0.0357,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 46.9% before shrink, this book's no-vig 39.9%.",
+              "Projection 1.53 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 9/18, all 9/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at +131 or better (current +135); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -179.0,
+            "model_raw": 0.5313,
+            "model_prob": 0.5593,
+            "market_prob": 0.6012,
+            "fair_odds": -127,
+            "edge": -0.042,
+            "edge_at_price": -0.0823,
+            "ev": -0.1283,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 53.1% before shrink, this book's no-vig 60.1%.",
+              "Projection 1.53 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 9/18, all 9/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -121 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Evan Mobley",
+      "player_id": "4432158",
+      "team": "Cleveland Cavaliers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 2.5,
+      "projection": 3.17,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "13/18",
+        "all": "13/18"
+      },
+      "recent": [
+        1.0,
+        4.0,
+        2.0,
+        4.0,
+        4.0,
+        1.0,
+        3.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.944,
+          "fair_over": -1672,
+          "fair_under": 1672,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.934,
+          "fair_over": -1405,
+          "fair_under": 1405,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.799,
+          "fair_over": -397,
+          "fair_under": 397,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.76,
+          "fair_over": -317,
+          "fair_under": 317,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.632,
+          "fair_over": -172,
+          "fair_under": 172,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.537,
+          "fair_over": -116,
+          "fair_under": 116,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.429,
+          "fair_over": 133,
+          "fair_under": -133,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.257,
+          "fair_over": 290,
+          "fair_under": -290,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.198,
+          "fair_over": 406,
+          "fair_under": -406,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Over 2.5 ast",
+            "side": "over",
+            "line": 2.5,
+            "odds": -176.0,
+            "model_raw": 0.6325,
+            "model_prob": 0.6186,
+            "market_prob": 0.5977,
+            "fair_odds": -162,
+            "edge": 0.0209,
+            "edge_at_price": -0.0191,
+            "ev": -0.0299,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 63.2% before shrink, this book's no-vig 59.8%.",
+              "Projection 3.17 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 13/18, all 13/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -154 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Under 2.5 ast",
+            "side": "under",
+            "line": 2.5,
+            "odds": 133.0,
+            "model_raw": 0.3675,
+            "model_prob": 0.3814,
+            "market_prob": 0.4023,
+            "fair_odds": 162,
+            "edge": -0.0209,
+            "edge_at_price": -0.0478,
+            "ev": -0.1113,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 36.8% before shrink, this book's no-vig 40.2%.",
+              "Projection 3.17 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 13/18, all 13/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +167 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Evan Mobley",
+      "player_id": "4432158",
+      "team": "Cleveland Cavaliers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 27.5,
+      "projection": 25.57,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "9/18",
+        "all": "9/18"
+      },
+      "recent": [
+        23.0,
+        22.0,
+        38.0,
+        24.0,
+        39.0,
+        9.0,
+        18.0,
+        14.0,
+        26.0,
+        32.0
+      ],
+      "ladder": [
+        {
+          "line": 23.5,
+          "p_over": 0.558,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "5/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.501,
+          "fair_over": -100,
+          "fair_under": 100,
+          "L10": "4/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.473,
+          "fair_over": 112,
+          "fair_under": -112,
+          "L10": "4/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.415,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "3/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.388,
+          "fair_over": 158,
+          "fair_under": -158,
+          "L10": "3/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.361,
+          "fair_over": 177,
+          "fair_under": -177,
+          "L10": "3/10"
+        },
+        {
+          "line": 29.5,
+          "p_over": 0.334,
+          "fair_over": 199,
+          "fair_under": -199,
+          "L10": "3/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.309,
+          "fair_over": 223,
+          "fair_under": -223,
+          "L10": "3/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.286,
+          "fair_over": 250,
+          "fair_under": -250,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Over 27.5 pra",
+            "side": "over",
+            "line": 27.5,
+            "odds": -113.0,
+            "model_raw": 0.3878,
+            "model_prob": 0.4311,
+            "market_prob": 0.496,
+            "fair_odds": 132,
+            "edge": -0.0649,
+            "edge_at_price": -0.0995,
+            "ev": -0.1875,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 27.5: 38.8% before shrink, this book's no-vig 49.6%.",
+              "Projection 25.57 (Normal(sd 9.2)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/18, all 9/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +137 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Under 27.5 pra",
+            "side": "under",
+            "line": 27.5,
+            "odds": -117.0,
+            "model_raw": 0.6122,
+            "model_prob": 0.5689,
+            "market_prob": 0.504,
+            "fair_odds": -132,
+            "edge": 0.0649,
+            "edge_at_price": 0.0298,
+            "ev": 0.0552,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 27.5: 61.2% before shrink, this book's no-vig 50.4%.",
+              "Projection 25.57 (Normal(sd 9.2)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/18, all 9/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -126 or better (current -117); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Evan Mobley",
+      "player_id": "4432158",
+      "team": "Cleveland Cavaliers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 15.5,
+      "projection": 14.93,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "10/18",
+        "all": "10/18"
+      },
+      "recent": [
+        13.0,
+        12.0,
+        24.0,
+        12.0,
+        25.0,
+        2.0,
+        10.0,
+        9.0,
+        12.0,
+        22.0
+      ],
+      "ladder": [
+        {
+          "line": 13.5,
+          "p_over": 0.495,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "3/10"
+        },
+        {
+          "line": 14.0,
+          "p_over": 0.478,
+          "fair_over": 109,
+          "fair_under": -109,
+          "L10": "3/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.458,
+          "fair_over": 119,
+          "fair_under": -119,
+          "L10": "3/10"
+        },
+        {
+          "line": 15.0,
+          "p_over": 0.439,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "3/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.42,
+          "fair_over": 138,
+          "fair_under": -138,
+          "L10": "3/10"
+        },
+        {
+          "line": 16.0,
+          "p_over": 0.399,
+          "fair_over": 150,
+          "fair_under": -150,
+          "L10": "3/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.383,
+          "fair_over": 161,
+          "fair_under": -161,
+          "L10": "3/10"
+        },
+        {
+          "line": 17.0,
+          "p_over": 0.361,
+          "fair_over": 177,
+          "fair_under": -177,
+          "L10": "3/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.348,
+          "fair_over": 188,
+          "fair_under": -188,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Over 15.5 pts",
+            "side": "over",
+            "line": 15.5,
+            "odds": -120.0,
+            "model_raw": 0.4203,
+            "model_prob": 0.458,
+            "market_prob": 0.5146,
+            "fair_odds": 118,
+            "edge": -0.0566,
+            "edge_at_price": -0.0874,
+            "ev": -0.1603,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 15.5: 42.0% before shrink, this book's no-vig 51.5%.",
+              "Projection 14.93 (Normal(sd 6.9)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 10/18, all 10/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +123 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Evan Mobley Under 15.5 pts",
+            "side": "under",
+            "line": 15.5,
+            "odds": -106.0,
+            "model_raw": 0.5797,
+            "model_prob": 0.542,
+            "market_prob": 0.4854,
+            "fair_odds": -118,
+            "edge": 0.0566,
+            "edge_at_price": 0.0274,
+            "ev": 0.0533,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 15.5: 58.0% before shrink, this book's no-vig 48.5%.",
+              "Projection 14.93 (Normal(sd 6.9)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 10/18, all 10/18."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -113 or better (current -106); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "James Harden",
+      "player_id": "3992",
+      "team": "Cleveland Cavaliers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 4.45,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "11/20",
+        "all": "15/27"
+      },
+      "recent": [
+        4.0,
+        7.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.825,
+          "fair_over": -471,
+          "fair_under": 471,
+          "L10": "9/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.795,
+          "fair_over": -389,
+          "fair_under": 389,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.684,
+          "fair_over": -217,
+          "fair_under": 217,
+          "L10": "8/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.601,
+          "fair_over": -151,
+          "fair_under": 151,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.473,
+          "fair_over": 112,
+          "fair_under": -112,
+          "L10": "5/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.313,
+          "fair_over": 220,
+          "fair_under": -220,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.246,
+          "fair_over": 307,
+          "fair_under": -307,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.179,
+          "fair_over": 459,
+          "fair_under": -459,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.164,
+          "fair_over": 511,
+          "fair_under": -511,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": -103.0,
+            "model_raw": 0.4725,
+            "model_prob": 0.4734,
+            "market_prob": 0.4747,
+            "fair_odds": 111,
+            "edge": -0.0013,
+            "edge_at_price": -0.034,
+            "ev": -0.067,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 47.2% before shrink, this book's no-vig 47.5%.",
+              "Projection 4.45 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 11/20, all 15/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +115 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": -128.0,
+            "model_raw": 0.5275,
+            "model_prob": 0.5266,
+            "market_prob": 0.5253,
+            "fair_odds": -111,
+            "edge": 0.0013,
+            "edge_at_price": -0.0348,
+            "ev": -0.062,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 52.8% before shrink, this book's no-vig 52.5%.",
+              "Projection 4.45 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 11/20, all 15/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -107 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "James Harden",
+      "player_id": "3992",
+      "team": "Cleveland Cavaliers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.82,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "17/27"
+      },
+      "recent": [
+        2.0,
+        3.0,
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0,
+        4.0,
+        2.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.932,
+          "fair_over": -1373,
+          "fair_under": 1373,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.922,
+          "fair_over": -1176,
+          "fair_under": 1176,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.794,
+          "fair_over": -385,
+          "fair_under": 385,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.728,
+          "fair_over": -268,
+          "fair_under": 268,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.552,
+          "fair_over": -123,
+          "fair_under": 123,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.417,
+          "fair_over": 140,
+          "fair_under": -140,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.32,
+          "fair_over": 213,
+          "fair_under": -213,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.159,
+          "fair_over": 529,
+          "fair_under": -529,
+          "L10": "0/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.13,
+          "fair_over": 668,
+          "fair_under": -668,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": -129.0,
+            "model_raw": 0.5522,
+            "model_prob": 0.5422,
+            "market_prob": 0.5273,
+            "fair_odds": -118,
+            "edge": 0.0149,
+            "edge_at_price": -0.0211,
+            "ev": -0.0374,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 55.2% before shrink, this book's no-vig 52.7%.",
+              "Projection 2.82 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 12/20, all 17/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -113 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -102.0,
+            "model_raw": 0.4478,
+            "model_prob": 0.4578,
+            "market_prob": 0.4727,
+            "fair_odds": 118,
+            "edge": -0.0149,
+            "edge_at_price": -0.0472,
+            "ev": -0.0935,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 44.8% before shrink, this book's no-vig 47.3%.",
+              "Projection 2.82 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 12/20, all 17/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +123 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "James Harden",
+      "player_id": "3992",
+      "team": "Cleveland Cavaliers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 6.5,
+      "projection": 6.94,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "7/10",
+        "L20": "10/20",
+        "all": "13/27"
+      },
+      "recent": [
+        8.0,
+        7.0,
+        7.0,
+        9.0,
+        9.0,
+        4.0,
+        5.0,
+        9.0,
+        9.0,
+        5.0
+      ],
+      "ladder": [
+        {
+          "line": 4.5,
+          "p_over": 0.826,
+          "fair_over": -474,
+          "fair_under": 474,
+          "L10": "9/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.797,
+          "fair_over": -392,
+          "fair_under": 392,
+          "L10": "7/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.683,
+          "fair_over": -215,
+          "fair_under": 215,
+          "L10": "7/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.648,
+          "fair_over": -184,
+          "fair_under": 184,
+          "L10": "7/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.585,
+          "fair_over": -141,
+          "fair_under": 141,
+          "L10": "7/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.51,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "5/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.43,
+          "fair_over": 132,
+          "fair_under": -132,
+          "L10": "5/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.356,
+          "fair_over": 181,
+          "fair_under": -181,
+          "L10": "4/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.317,
+          "fair_over": 215,
+          "fair_under": -215,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Over 6.5 ast",
+            "side": "over",
+            "line": 6.5,
+            "odds": -113.0,
+            "model_raw": 0.5854,
+            "model_prob": 0.5496,
+            "market_prob": 0.496,
+            "fair_odds": -122,
+            "edge": 0.0537,
+            "edge_at_price": 0.0191,
+            "ev": 0.036,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 6.5: 58.5% before shrink, this book's no-vig 49.6%.",
+              "Projection 6.94 (Poisson).",
+              "Hit rate over L5 5/5, L10 7/10, L20 10/20, all 13/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -117 or better (current -113); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Under 6.5 ast",
+            "side": "under",
+            "line": 6.5,
+            "odds": -117.0,
+            "model_raw": 0.4146,
+            "model_prob": 0.4504,
+            "market_prob": 0.504,
+            "fair_odds": 122,
+            "edge": -0.0537,
+            "edge_at_price": -0.0888,
+            "ev": -0.1647,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 6.5: 41.5% before shrink, this book's no-vig 50.4%.",
+              "Projection 6.94 (Poisson).",
+              "Hit rate over L5 5/5, L10 7/10, L20 10/20, all 13/27."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +126 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "James Harden",
+      "player_id": "3992",
+      "team": "Cleveland Cavaliers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 29.5,
+      "projection": 31.02,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "11/20",
+        "all": "13/27"
+      },
+      "recent": [
+        34.0,
+        27.0,
+        37.0,
+        38.0,
+        28.0,
+        29.0,
+        22.0,
+        33.0,
+        33.0,
+        34.0
+      ],
+      "ladder": [
+        {
+          "line": 25.5,
+          "p_over": 0.864,
+          "fair_over": -637,
+          "fair_under": 637,
+          "L10": "9/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.833,
+          "fair_over": -500,
+          "fair_under": 500,
+          "L10": "9/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.766,
+          "fair_over": -327,
+          "fair_under": 327,
+          "L10": "8/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.692,
+          "fair_over": -224,
+          "fair_under": 224,
+          "L10": "7/10"
+        },
+        {
+          "line": 29.5,
+          "p_over": 0.612,
+          "fair_over": -158,
+          "fair_under": 158,
+          "L10": "6/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.558,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "6/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.503,
+          "fair_over": -101,
+          "fair_under": 101,
+          "L10": "6/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.448,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "6/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.339,
+          "fair_over": 195,
+          "fair_under": -195,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Over 29.5 pra",
+            "side": "over",
+            "line": 29.5,
+            "odds": -105.0,
+            "model_raw": 0.6119,
+            "model_prob": 0.559,
+            "market_prob": 0.4797,
+            "fair_odds": -127,
+            "edge": 0.0793,
+            "edge_at_price": 0.0468,
+            "ev": 0.0914,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 29.5: 61.2% before shrink, this book's no-vig 48.0%.",
+              "Projection 31.02 (Normal(sd 4.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 13/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (61% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (61% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -121 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Under 29.5 pra",
+            "side": "under",
+            "line": 29.5,
+            "odds": -125.0,
+            "model_raw": 0.3881,
+            "model_prob": 0.441,
+            "market_prob": 0.5203,
+            "fair_odds": 127,
+            "edge": -0.0793,
+            "edge_at_price": -0.1146,
+            "ev": -0.2062,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 29.5: 38.8% before shrink, this book's no-vig 52.0%.",
+              "Projection 31.02 (Normal(sd 4.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 13/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (39% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (39% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +131 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "James Harden",
+      "player_id": "3992",
+      "team": "Cleveland Cavaliers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 17.5,
+      "projection": 19.63,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "12/20",
+        "all": "14/27"
+      },
+      "recent": [
+        22.0,
+        13.0,
+        26.0,
+        24.0,
+        16.0,
+        20.0,
+        12.0,
+        19.0,
+        20.0,
+        28.0
+      ],
+      "ladder": [
+        {
+          "line": 13.5,
+          "p_over": 0.841,
+          "fair_over": -529,
+          "fair_under": 529,
+          "L10": "8/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.813,
+          "fair_over": -436,
+          "fair_under": 436,
+          "L10": "8/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.78,
+          "fair_over": -354,
+          "fair_under": 354,
+          "L10": "8/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.711,
+          "fair_over": -246,
+          "fair_under": 246,
+          "L10": "7/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.666,
+          "fair_over": -199,
+          "fair_under": 199,
+          "L10": "7/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.616,
+          "fair_over": -161,
+          "fair_under": 161,
+          "L10": "7/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.536,
+          "fair_over": -115,
+          "fair_under": 115,
+          "L10": "6/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.426,
+          "fair_over": 135,
+          "fair_under": -135,
+          "L10": "4/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.376,
+          "fair_over": 166,
+          "fair_under": -166,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Over 17.5 pts",
+            "side": "over",
+            "line": 17.5,
+            "odds": -116.0,
+            "model_raw": 0.6655,
+            "model_prob": 0.6018,
+            "market_prob": 0.5062,
+            "fair_odds": -151,
+            "edge": 0.0956,
+            "edge_at_price": 0.0648,
+            "ev": 0.1206,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 17.5: 66.5% before shrink, this book's no-vig 50.6%.",
+              "Projection 19.63 (Normal(sd 5.0)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 12/20, all 14/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -144 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "James Harden Under 17.5 pts",
+            "side": "under",
+            "line": 17.5,
+            "odds": -110.0,
+            "model_raw": 0.3345,
+            "model_prob": 0.3982,
+            "market_prob": 0.4938,
+            "fair_odds": 151,
+            "edge": -0.0956,
+            "edge_at_price": -0.1256,
+            "ev": -0.2398,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 17.5: 33.5% before shrink, this book's no-vig 49.4%.",
+              "Projection 19.63 (Normal(sd 5.0)).",
+              "Hit rate over L5 3/5, L10 7/10, L20 12/20, all 14/27."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +156 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Josh Hart",
+      "player_id": "3062679",
+      "team": "New York Knicks",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 7.5,
+      "projection": 6.47,
+      "hit_rates": {
+        "L5": "0/5",
+        "L10": "3/10",
+        "L20": "5/20",
+        "all": "7/23"
+      },
+      "recent": [
+        7.0,
+        4.0,
+        7.0,
+        5.0,
+        2.0,
+        8.0,
+        5.0,
+        9.0,
+        7.0,
+        11.0
+      ],
+      "ladder": [
+        {
+          "line": 5.5,
+          "p_over": 0.612,
+          "fair_over": -158,
+          "fair_under": 158,
+          "L10": "6/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.566,
+          "fair_over": -131,
+          "fair_under": 131,
+          "L10": "6/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.509,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "6/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.402,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "3/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.327,
+          "fair_over": 206,
+          "fair_under": -206,
+          "L10": "3/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.247,
+          "fair_over": 305,
+          "fair_under": -305,
+          "L10": "2/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.221,
+          "fair_over": 353,
+          "fair_under": -353,
+          "L10": "2/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.149,
+          "fair_over": 570,
+          "fair_under": -570,
+          "L10": "1/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.137,
+          "fair_over": 632,
+          "fair_under": -632,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Josh Hart Over 7.5 reb",
+            "side": "over",
+            "line": 7.5,
+            "odds": 102.0,
+            "model_raw": 0.3269,
+            "model_prob": 0.3816,
+            "market_prob": 0.4637,
+            "fair_odds": 162,
+            "edge": -0.0821,
+            "edge_at_price": -0.1134,
+            "ev": -0.2292,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 32.7% before shrink, this book's no-vig 46.4%.",
+              "Projection 6.47 (Poisson).",
+              "Hit rate over L5 0/5, L10 3/10, L20 5/20, all 7/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 46%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 46%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +167 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Josh Hart Under 7.5 reb",
+            "side": "under",
+            "line": 7.5,
+            "odds": -134.0,
+            "model_raw": 0.6731,
+            "model_prob": 0.6184,
+            "market_prob": 0.5363,
+            "fair_odds": -162,
+            "edge": 0.0821,
+            "edge_at_price": 0.0457,
+            "ev": 0.0799,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 67.3% before shrink, this book's no-vig 53.6%.",
+              "Projection 6.47 (Poisson).",
+              "Hit rate over L5 0/5, L10 3/10, L20 5/20, all 7/23."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 54%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -154 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }
