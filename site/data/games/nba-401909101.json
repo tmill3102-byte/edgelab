@@ -19,23 +19,37 @@
   "away": {
     "abbr": "DEN",
     "name": "Denver Nuggets",
-    "record": "14-12",
+    "record": "15-12",
     "id": "7"
   },
   "score": null,
   "analyzed": true,
-  "odds_feed": "none",
-  "books": [],
+  "odds_feed": "espn",
+  "books": [
+    "draftkings"
+  ],
   "event_urls": {
     "draftkings": "https://sportsbook.draftkings.com/event/34510099"
   },
-  "lines": {},
+  "lines": {
+    "draftkings": {
+      "total": 236.5,
+      "under_odds": -110.0,
+      "over_odds": -110.0,
+      "ml_away": -103.0,
+      "ml_home": -115.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -105.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -115.0
+    }
+  },
   "badge": null,
-  "model_summary": "Margin GS +1.1 \u00b7 total 230.8",
+  "model_summary": "Margin GS +0.1 \u00b7 total 229.9",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: GS 50.9% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin GS +1.1, total 230.8; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "ESPN matchup predictor: GS 49.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin GS +0.1, total 229.9; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -81,8 +95,233 @@
   },
   "form": {
     "home": "L5 WLLLW",
-    "away": "L5 LWWLL"
+    "away": "L5 WWLLW"
   },
-  "markets": [],
+  "markets": [
+    {
+      "market": "ML",
+      "sides": [
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "DEN ML",
+              "side": "away",
+              "line": null,
+              "odds": -103.0,
+              "model_raw": 0.4965,
+              "model_prob": 0.4882,
+              "market_prob": 0.4868,
+              "fair_odds": 105,
+              "edge": 0.0014,
+              "edge_at_price": -0.0192,
+              "ev": -0.0379,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model DEN win 49.7% vs market no-vig 48.7%.",
+                "v2 projected margin GS +0.1 (ratings GS -1.5, DEN -0.1, home edge 1.5); raw model 49.7%.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "pace: projected total +0.3 vs these teams' rating-only total (recent shot volume)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
+              ],
+              "flags": [],
+              "caution": [
+                "line move: price drifted against this side (-135 -> -103)"
+              ],
+              "case_against": "Market makes DEN 49%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "GS ML",
+              "side": "home",
+              "line": null,
+              "odds": -115.0,
+              "model_raw": 0.5035,
+              "model_prob": 0.5118,
+              "market_prob": 0.5132,
+              "fair_odds": -105,
+              "edge": -0.0014,
+              "edge_at_price": -0.0231,
+              "ev": -0.0431,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model GS win 50.3% vs market no-vig 51.3%.",
+                "v2 projected margin GS +0.1 (ratings GS -1.5, DEN -0.1, home edge 1.5); raw model 50.3%.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "pace: projected total +0.3 vs these teams' rating-only total (recent shot volume)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
+              ],
+              "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Draymond Green (Day-To-Day)"
+              ],
+              "case_against": "Market makes GS 51%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -101 or better.",
+              "proven": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Spread",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "GS -1.5",
+              "side": "home",
+              "line": -1.5,
+              "odds": -105.0,
+              "model_raw": 0.4557,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model GS -1.5 covers 45.6% vs market 48.9%.",
+                "Projected margin GS +0.1 vs line GS -1.5.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "pace: projected total +0.3 vs these teams' rating-only total (recent shot volume)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Draymond Green (Day-To-Day)",
+                "line move: spread moved against this side (+2.5 -> -1.5)"
+              ],
+              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "DEN +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -115.0,
+              "model_raw": 0.5443,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model DEN +1.5 covers 54.4% vs market 51.1%.",
+                "Projected margin GS +0.1 vs line GS -1.5.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "pace: projected total +0.3 vs these teams' rating-only total (recent shot volume)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -100 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Total",
+      "sides": [
+        {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 236.5",
+              "side": "under",
+              "line": 236.5,
+              "odds": -110.0,
+              "model_raw": 0.6331,
+              "model_prob": 0.5232,
+              "market_prob": 0.5,
+              "fair_odds": -110,
+              "edge": 0.0232,
+              "edge_at_price": -0.0006,
+              "ev": -0.0012,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model under 236.5: 63.3% vs market 50.0%.",
+                "Projected total 229.9 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 233.5 -> 236.5.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "Note: model far from market (63% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: market moved against the under (233.5 -> 236.5)"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -105 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 236.5",
+              "side": "over",
+              "line": 236.5,
+              "odds": -110.0,
+              "model_raw": 0.3669,
+              "model_prob": 0.4768,
+              "market_prob": 0.5,
+              "fair_odds": 110,
+              "edge": -0.0232,
+              "edge_at_price": -0.047,
+              "ev": -0.0897,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model over 236.5: 36.7% vs market 50.0%.",
+                "Projected total 229.9 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 233.5 -> 236.5.",
+                "DEN L5 WWLLW (MOV 0.5), GS L5 WLLLW (MOV 0.0)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "Note: model far from market (37% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: total already moved toward over (233.5 -> 236.5); value may be gone"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +114 or better.",
+              "proven": true
+            }
+          }
+        }
+      ]
+    }
+  ],
   "props": []
 }
