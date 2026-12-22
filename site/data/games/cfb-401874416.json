@@ -23,7 +23,7 @@
     "id": "21"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,21 +33,27 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -130.0,
-      "ml_away": 110.0,
+      "ml_home": -135.0,
+      "ml_away": 114.0,
+      "total": 50.5,
+      "over_odds": -120.0,
+      "under_odds": 100.0,
       "spread_home": -2.5,
-      "spread_home_odds": -108.0,
+      "spread_home_odds": -112.0,
       "spread_away": 2.5,
-      "spread_away_odds": -112.0,
-      "total": 51.5,
-      "over_odds": 100.0,
-      "under_odds": -120.0
+      "spread_away_odds": -108.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin UNLV -0.5 \u00b7 total 51.7",
+  "flags": [
+    "!no completed games this season for at least one team",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: UNLV 56.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin UNLV -0.5, total 51.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
@@ -65,27 +71,32 @@
               "selection": "UNLV ML",
               "side": "home",
               "line": null,
-              "odds": -130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -135.0,
+              "model_raw": 0.4882,
+              "model_prob": 0.5514,
+              "market_prob": 0.5514,
+              "fair_odds": -123,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.0401,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UNLV win 48.8% vs market no-vig 55.1%.",
+                "v2 projected margin UNLV -0.5 (ratings UNLV -16.9, SDSU -16.5, home edge 0.0); raw model 48.8%.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes UNLV 55%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -118 or better.",
+              "proven": false
             }
           }
         },
@@ -97,27 +108,32 @@
               "selection": "SDSU ML",
               "side": "away",
               "line": null,
-              "odds": 110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 114.0,
+              "model_raw": 0.5118,
+              "model_prob": 0.4486,
+              "market_prob": 0.4486,
+              "fair_odds": 123,
+              "edge": -0.0,
+              "edge_at_price": -0.0187,
+              "ev": -0.0401,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SDSU win 51.2% vs market no-vig 44.9%.",
+                "v2 projected margin UNLV -0.5 (ratings UNLV -16.9, SDSU -16.5, home edge 0.0); raw model 51.2%.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes SDSU 45%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +127 or better.",
+              "proven": false
             }
           }
         }
@@ -134,27 +150,33 @@
               "selection": "UNLV -2.5",
               "side": "home",
               "line": -2.5,
-              "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -112.0,
+              "model_raw": 0.4243,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UNLV -2.5 covers 42.4% vs market 50.4%.",
+                "Projected margin UNLV -0.5 vs line UNLV -2.5.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (-1.5 -> -2.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
             }
           }
         },
@@ -166,27 +188,32 @@
               "selection": "SDSU +2.5",
               "side": "away",
               "line": 2.5,
-              "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -108.0,
+              "model_raw": 0.5757,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model SDSU +2.5 covers 57.6% vs market 49.6%.",
+                "Projected margin UNLV -0.5 vs line UNLV -2.5.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
             }
           }
         }
@@ -200,30 +227,36 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 51.5",
+              "selection": "Over 50.5",
               "side": "over",
-              "line": 51.5,
-              "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 50.5,
+              "odds": -120.0,
+              "model_raw": 0.5294,
+              "model_prob": 0.5217,
+              "market_prob": 0.5217,
+              "fair_odds": -109,
+              "edge": 0.0,
+              "edge_at_price": -0.0237,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 50.5: 52.9% vs market 52.2%.",
+                "Projected total 51.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 51.5 -> 50.5.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: market moved against the over (51.5 -> 50.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -105 or better.",
+              "proven": false
             }
           }
         },
@@ -232,30 +265,36 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 51.5",
+              "selection": "Under 50.5",
               "side": "under",
-              "line": 51.5,
-              "odds": -120.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 50.5,
+              "odds": 100.0,
+              "model_raw": 0.4706,
+              "model_prob": 0.4783,
+              "market_prob": 0.4783,
+              "fair_odds": 109,
+              "edge": 0.0,
+              "edge_at_price": -0.0217,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 50.5: 47.1% vs market 47.8%.",
+                "Projected total 51.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 51.5 -> 50.5.",
+                "SDSU L5 - (MOV None), UNLV L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: total already moved toward under (51.5 -> 50.5); value may be gone"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +113 or better.",
+              "proven": false
             }
           }
         }
