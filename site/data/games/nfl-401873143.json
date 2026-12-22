@@ -153,6 +153,18 @@
   "injuries": {
     "home": [
       {
+        "name": "Nehemiah Pritchett",
+        "status": "Questionable",
+        "pos": "CB",
+        "key": false
+      },
+      {
+        "name": "DeMarcus Lawrence",
+        "status": "Questionable",
+        "pos": "LB",
+        "key": false
+      },
+      {
         "name": "Julian Neal",
         "status": "Injured Reserve",
         "pos": "CB",
@@ -169,31 +181,19 @@
         "status": "Out",
         "pos": "S",
         "key": false
-      },
-      {
-        "name": "Nehemiah Pritchett",
-        "status": "Out",
-        "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "DeMarcus Lawrence",
-        "status": "Out",
-        "pos": "LB",
-        "key": false
       }
     ],
     "away": [
       {
-        "name": "Omar Speights",
-        "status": "Out",
-        "pos": "LB",
+        "name": "Josh Wallace",
+        "status": "Questionable",
+        "pos": "CB",
         "key": false
       },
       {
-        "name": "Josh Wallace",
-        "status": "Out",
-        "pos": "CB",
+        "name": "Omar Speights",
+        "status": "Doubtful",
+        "pos": "LB",
         "key": false
       },
       {
@@ -2570,6 +2570,148 @@
       "player": "Matthew Stafford",
       "player_id": "12483",
       "team": "Los Angeles Rams",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 0.5,
+      "projection": 0.71,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "2/10",
+        "L20": "7/20",
+        "all": "10/29"
+      },
+      "recent": [
+        -2.0,
+        -4.0,
+        12.0,
+        0.0,
+        -2.0,
+        1.0,
+        0.0,
+        -3.0,
+        0.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.781,
+          "fair_over": -357,
+          "fair_under": 357,
+          "L10": "2/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.419,
+          "fair_over": 139,
+          "fair_under": -139,
+          "L10": "2/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.224,
+          "fair_over": 347,
+          "fair_under": -347,
+          "L10": "1/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.163,
+          "fair_over": 515,
+          "fair_under": -515,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.085,
+          "fair_over": 1078,
+          "fair_under": -1078,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.082,
+          "fair_over": 1126,
+          "fair_under": -1126,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 14 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Matthew Stafford Over 0.5 rush_yds",
+            "side": "over",
+            "line": 0.5,
+            "odds": 104.0,
+            "model_raw": 0.4189,
+            "model_prob": 0.4413,
+            "market_prob": 0.4636,
+            "fair_odds": 127,
+            "edge": -0.0224,
+            "edge_at_price": -0.0489,
+            "ev": -0.0998,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 41.9% before shrink, this book's no-vig 46.4%.",
+              "Projection 0.71 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 10/29."
+            ],
+            "flags": [
+              "current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +131 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Matthew Stafford Under 0.5 rush_yds",
+            "side": "under",
+            "line": 0.5,
+            "odds": -131.0,
+            "model_raw": 0.5811,
+            "model_prob": 0.5587,
+            "market_prob": 0.5364,
+            "fair_odds": -127,
+            "edge": 0.0224,
+            "edge_at_price": -0.0084,
+            "ev": -0.0148,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 0.5: 58.1% before shrink, this book's no-vig 53.6%.",
+              "Projection 0.71 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 10/29."
+            ],
+            "flags": [
+              "current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -121 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Matthew Stafford",
+      "player_id": "12483",
+      "team": "Los Angeles Rams",
       "stat": "pass_yds",
       "stat_label": "Pass yds",
       "line": 205.5,
@@ -2726,311 +2868,6 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +123 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Matthew Stafford",
-      "player_id": "12483",
-      "team": "Los Angeles Rams",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 0.5,
-      "projection": 0.71,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "2/10",
-        "L20": "7/20",
-        "all": "10/29"
-      },
-      "recent": [
-        -2.0,
-        -4.0,
-        12.0,
-        0.0,
-        -2.0,
-        1.0,
-        0.0,
-        -3.0,
-        0.0,
-        0.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.781,
-          "fair_over": -357,
-          "fair_under": 357,
-          "L10": "2/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.419,
-          "fair_over": 139,
-          "fair_under": -139,
-          "L10": "2/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.224,
-          "fair_over": 347,
-          "fair_under": -347,
-          "L10": "1/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.163,
-          "fair_over": 515,
-          "fair_under": -515,
-          "L10": "1/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.085,
-          "fair_over": 1078,
-          "fair_under": -1078,
-          "L10": "1/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.082,
-          "fair_over": 1126,
-          "fair_under": -1126,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 14 games; added 15 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Matthew Stafford Over 0.5 rush_yds",
-            "side": "over",
-            "line": 0.5,
-            "odds": 104.0,
-            "model_raw": 0.4189,
-            "model_prob": 0.4413,
-            "market_prob": 0.4636,
-            "fair_odds": 127,
-            "edge": -0.0224,
-            "edge_at_price": -0.0489,
-            "ev": -0.0998,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 0.5: 41.9% before shrink, this book's no-vig 46.4%.",
-              "Projection 0.71 (Poisson).",
-              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 10/29."
-            ],
-            "flags": [
-              "current season only 14 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +131 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Matthew Stafford Under 0.5 rush_yds",
-            "side": "under",
-            "line": 0.5,
-            "odds": -131.0,
-            "model_raw": 0.5811,
-            "model_prob": 0.5587,
-            "market_prob": 0.5364,
-            "fair_odds": -127,
-            "edge": 0.0224,
-            "edge_at_price": -0.0084,
-            "ev": -0.0148,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 0.5: 58.1% before shrink, this book's no-vig 53.6%.",
-              "Projection 0.71 (Poisson).",
-              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 10/29."
-            ],
-            "flags": [
-              "current season only 14 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -121 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Sam Darnold",
-      "player_id": "3912547",
-      "team": "Seattle Seahawks",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 219.5,
-      "projection": 224.62,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "9/20",
-        "all": "13/26"
-      },
-      "recent": [
-        221.0,
-        234.0,
-        137.0,
-        211.0,
-        188.0,
-        257.0,
-        278.0,
-        195.0,
-        168.0,
-        379.0
-      ],
-      "ladder": [
-        {
-          "line": 211.5,
-          "p_over": 0.553,
-          "fair_over": -124,
-          "fair_under": 124,
-          "L10": "5/10"
-        },
-        {
-          "line": 213.5,
-          "p_over": 0.545,
-          "fair_over": -120,
-          "fair_under": 120,
-          "L10": "5/10"
-        },
-        {
-          "line": 215.5,
-          "p_over": 0.537,
-          "fair_over": -116,
-          "fair_under": 116,
-          "L10": "5/10"
-        },
-        {
-          "line": 217.5,
-          "p_over": 0.529,
-          "fair_over": -112,
-          "fair_under": 112,
-          "L10": "5/10"
-        },
-        {
-          "line": 219.5,
-          "p_over": 0.521,
-          "fair_over": -109,
-          "fair_under": 109,
-          "L10": "5/10"
-        },
-        {
-          "line": 221.5,
-          "p_over": 0.483,
-          "fair_over": 107,
-          "fair_under": -107,
-          "L10": "4/10"
-        },
-        {
-          "line": 223.5,
-          "p_over": 0.475,
-          "fair_over": 110,
-          "fair_under": -110,
-          "L10": "4/10"
-        },
-        {
-          "line": 225.5,
-          "p_over": 0.467,
-          "fair_over": 114,
-          "fair_under": -114,
-          "L10": "4/10"
-        },
-        {
-          "line": 227.5,
-          "p_over": 0.459,
-          "fair_over": 118,
-          "fair_under": -118,
-          "L10": "4/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 11 games; added 15 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Sam Darnold Over 219.5 pass_yds",
-            "side": "over",
-            "line": 219.5,
-            "odds": -113.0,
-            "model_raw": 0.5207,
-            "model_prob": 0.5114,
-            "market_prob": 0.5021,
-            "fair_odds": -105,
-            "edge": 0.0093,
-            "edge_at_price": -0.0191,
-            "ev": -0.036,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 219.5: 52.1% before shrink, this book's no-vig 50.2%.",
-              "Projection 224.62 (Normal(sd 64.1)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 13/26."
-            ],
-            "flags": [
-              "current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -101 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Sam Darnold Under 219.5 pass_yds",
-            "side": "under",
-            "line": 219.5,
-            "odds": -111.0,
-            "model_raw": 0.4793,
-            "model_prob": 0.4886,
-            "market_prob": 0.4979,
-            "fair_odds": 105,
-            "edge": -0.0093,
-            "edge_at_price": -0.0375,
-            "ev": -0.0712,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 219.5: 47.9% before shrink, this book's no-vig 49.8%.",
-              "Projection 224.62 (Normal(sd 64.1)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 13/26."
-            ],
-            "flags": [
-              "current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +109 or better.",
             "proven": false
           }
         }
@@ -3200,6 +3037,169 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +164 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Sam Darnold",
+      "player_id": "3912547",
+      "team": "Seattle Seahawks",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 219.5,
+      "projection": 224.62,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "9/20",
+        "all": "13/26"
+      },
+      "recent": [
+        221.0,
+        234.0,
+        137.0,
+        211.0,
+        188.0,
+        257.0,
+        278.0,
+        195.0,
+        168.0,
+        379.0
+      ],
+      "ladder": [
+        {
+          "line": 211.5,
+          "p_over": 0.553,
+          "fair_over": -124,
+          "fair_under": 124,
+          "L10": "5/10"
+        },
+        {
+          "line": 213.5,
+          "p_over": 0.545,
+          "fair_over": -120,
+          "fair_under": 120,
+          "L10": "5/10"
+        },
+        {
+          "line": 215.5,
+          "p_over": 0.537,
+          "fair_over": -116,
+          "fair_under": 116,
+          "L10": "5/10"
+        },
+        {
+          "line": 217.5,
+          "p_over": 0.529,
+          "fair_over": -112,
+          "fair_under": 112,
+          "L10": "5/10"
+        },
+        {
+          "line": 219.5,
+          "p_over": 0.521,
+          "fair_over": -109,
+          "fair_under": 109,
+          "L10": "5/10"
+        },
+        {
+          "line": 221.5,
+          "p_over": 0.483,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "4/10"
+        },
+        {
+          "line": 223.5,
+          "p_over": 0.475,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "4/10"
+        },
+        {
+          "line": 225.5,
+          "p_over": 0.467,
+          "fair_over": 114,
+          "fair_under": -114,
+          "L10": "4/10"
+        },
+        {
+          "line": 227.5,
+          "p_over": 0.459,
+          "fair_over": 118,
+          "fair_under": -118,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Sam Darnold Over 219.5 pass_yds",
+            "side": "over",
+            "line": 219.5,
+            "odds": -113.0,
+            "model_raw": 0.5207,
+            "model_prob": 0.5114,
+            "market_prob": 0.5021,
+            "fair_odds": -105,
+            "edge": 0.0093,
+            "edge_at_price": -0.0191,
+            "ev": -0.036,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 219.5: 52.1% before shrink, this book's no-vig 50.2%.",
+              "Projection 224.62 (Normal(sd 64.1)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 13/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -101 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Sam Darnold Under 219.5 pass_yds",
+            "side": "under",
+            "line": 219.5,
+            "odds": -111.0,
+            "model_raw": 0.4793,
+            "model_prob": 0.4886,
+            "market_prob": 0.4979,
+            "fair_odds": 105,
+            "edge": -0.0093,
+            "edge_at_price": -0.0375,
+            "ev": -0.0712,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 219.5: 47.9% before shrink, this book's no-vig 49.8%.",
+              "Projection 224.62 (Normal(sd 64.1)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 13/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +109 or better.",
             "proven": false
           }
         }

@@ -153,6 +153,24 @@
   "injuries": {
     "home": [
       {
+        "name": "Jack Sawyer",
+        "status": "Questionable",
+        "pos": "LB",
+        "key": false
+      },
+      {
+        "name": "Sean Murphy-Bunting",
+        "status": "Questionable",
+        "pos": "CB",
+        "key": false
+      },
+      {
+        "name": "Chris Boswell",
+        "status": "Questionable",
+        "pos": "PK",
+        "key": false
+      },
+      {
         "name": "Keeanu Benton",
         "status": "Questionable",
         "pos": "DT",
@@ -163,27 +181,27 @@
         "status": "Out",
         "pos": "QB",
         "key": true
-      },
-      {
-        "name": "Jack Sawyer",
-        "status": "Out",
-        "pos": "LB",
-        "key": false
-      },
-      {
-        "name": "Sean Murphy-Bunting",
-        "status": "Out",
-        "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "Chris Boswell",
-        "status": "Out",
-        "pos": "PK",
-        "key": false
       }
     ],
     "away": [
+      {
+        "name": "Darren Waller",
+        "status": "Questionable",
+        "pos": "TE",
+        "key": false
+      },
+      {
+        "name": "Devin Lloyd",
+        "status": "Doubtful",
+        "pos": "LB",
+        "key": true
+      },
+      {
+        "name": "Patrick Jones II",
+        "status": "Questionable",
+        "pos": "LB",
+        "key": false
+      },
       {
         "name": "Ikem Ekwonu",
         "status": "Out",
@@ -194,24 +212,6 @@
         "name": "Jaycee Horn",
         "status": "Injured Reserve",
         "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "Darren Waller",
-        "status": "Out",
-        "pos": "TE",
-        "key": false
-      },
-      {
-        "name": "Devin Lloyd",
-        "status": "Out",
-        "pos": "LB",
-        "key": true
-      },
-      {
-        "name": "Patrick Jones II",
-        "status": "Out",
-        "pos": "LB",
         "key": false
       }
     ]
@@ -1845,6 +1845,118 @@
       "player": "Chuba Hubbard",
       "player_id": "4241416",
       "team": "Carolina Panthers",
+      "stat": "anytime_td",
+      "stat_label": "Anytime TD",
+      "line": 0.5,
+      "projection": 1.17,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "12/20",
+        "all": "14/29"
+      },
+      "recent": [
+        2.0,
+        3.0,
+        0.0,
+        3.0,
+        2.0,
+        2.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.961,
+          "fair_over": -2471,
+          "fair_under": 2471,
+          "L10": "7/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.682,
+          "fair_over": -214,
+          "fair_under": 214,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.544,
+          "fair_over": -119,
+          "fair_under": 119,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.387,
+          "fair_over": 158,
+          "fair_under": -158,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.211,
+          "fair_over": 374,
+          "fair_under": -374,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.162,
+          "fair_over": 518,
+          "fair_under": -518,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 14 games; added 15 from prior season (role/team may differ)",
+        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Chuba Hubbard Anytime TD",
+            "side": "over",
+            "line": 0.5,
+            "odds": -180.0,
+            "model_raw": 0.6818,
+            "model_prob": 0.6485,
+            "market_prob": 0.6152,
+            "fair_odds": -184,
+            "edge": 0.0333,
+            "edge_at_price": 0.0056,
+            "ev": 0.0088,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 0.5: 68.2% before shrink, this book's no-vig 61.5%.",
+              "Projection 1.17 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 12/20, all 14/29."
+            ],
+            "flags": [
+              "current season only 14 games; added 15 from prior season (role/team may differ)",
+              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -175 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Chuba Hubbard",
+      "player_id": "4241416",
+      "team": "Carolina Panthers",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 84.5,
@@ -2005,73 +2117,73 @@
       }
     },
     {
-      "player": "Chuba Hubbard",
-      "player_id": "4241416",
-      "team": "Carolina Panthers",
+      "player": "DK Metcalf",
+      "player_id": "4047650",
+      "team": "Pittsburgh Steelers",
       "stat": "anytime_td",
       "stat_label": "Anytime TD",
       "line": 0.5,
-      "projection": 1.17,
+      "projection": 0.26,
       "hit_rates": {
-        "L5": "4/5",
-        "L10": "7/10",
-        "L20": "12/20",
-        "all": "14/29"
+        "L5": "1/5",
+        "L10": "2/10",
+        "L20": "5/20",
+        "all": "10/29"
       },
       "recent": [
-        2.0,
-        3.0,
         0.0,
-        3.0,
-        2.0,
-        2.0,
+        0.0,
         0.0,
         1.0,
         0.0,
-        1.0
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "ladder": [
         {
           "line": 0.0,
-          "p_over": 0.961,
-          "fair_over": -2471,
-          "fair_under": 2471,
-          "L10": "7/10"
+          "p_over": 0.912,
+          "fair_over": -1043,
+          "fair_under": 1043,
+          "L10": "2/10"
         },
         {
           "line": 0.5,
-          "p_over": 0.682,
-          "fair_over": -214,
-          "fair_under": 214,
-          "L10": "7/10"
+          "p_over": 0.235,
+          "fair_over": 325,
+          "fair_under": -325,
+          "L10": "2/10"
         },
         {
           "line": 1.0,
-          "p_over": 0.544,
-          "fair_over": -119,
-          "fair_under": 119,
-          "L10": "5/10"
+          "p_over": 0.058,
+          "fair_over": 1631,
+          "fair_under": -1631,
+          "L10": "0/10"
         },
         {
           "line": 1.5,
-          "p_over": 0.387,
-          "fair_over": 158,
-          "fair_under": -158,
-          "L10": "5/10"
+          "p_over": 0.047,
+          "fair_over": 2009,
+          "fair_under": -2009,
+          "L10": "0/10"
         },
         {
           "line": 2.0,
-          "p_over": 0.211,
-          "fair_over": 374,
-          "fair_under": -374,
-          "L10": "2/10"
+          "p_over": 0.031,
+          "fair_over": 3153,
+          "fair_under": -3153,
+          "L10": "0/10"
         },
         {
           "line": 2.5,
-          "p_over": 0.162,
-          "fair_over": 518,
-          "fair_under": -518,
-          "L10": "2/10"
+          "p_over": 0.031,
+          "fair_over": 3157,
+          "fair_under": -3157,
+          "L10": "0/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2084,23 +2196,23 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Chuba Hubbard Anytime TD",
+            "selection": "DK Metcalf Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": -180.0,
-            "model_raw": 0.6818,
-            "model_prob": 0.6485,
-            "market_prob": 0.6152,
-            "fair_odds": -184,
-            "edge": 0.0333,
-            "edge_at_price": 0.0056,
-            "ev": 0.0088,
+            "odds": 260.0,
+            "model_raw": 0.2353,
+            "model_prob": 0.2505,
+            "market_prob": 0.2658,
+            "fair_odds": 299,
+            "edge": -0.0152,
+            "edge_at_price": -0.0272,
+            "ev": -0.098,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 68.2% before shrink, this book's no-vig 61.5%.",
-              "Projection 1.17 (Poisson).",
-              "Hit rate over L5 4/5, L10 7/10, L20 12/20, all 14/29."
+              "Model over 0.5: 23.5% before shrink, this book's no-vig 26.6%.",
+              "Projection 0.26 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 5/20, all 10/29."
             ],
             "flags": [
               "current season only 14 games; added 15 from prior season (role/team may differ)",
@@ -2110,7 +2222,7 @@
               "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -175 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +307 or better.",
             "proven": false
           }
         }
@@ -2280,18 +2392,18 @@
       }
     },
     {
-      "player": "DK Metcalf",
-      "player_id": "4047650",
-      "team": "Pittsburgh Steelers",
+      "player": "Jalen Coker",
+      "player_id": "4695883",
+      "team": "Carolina Panthers",
       "stat": "anytime_td",
       "stat_label": "Anytime TD",
       "line": 0.5,
-      "projection": 0.26,
+      "projection": 0.25,
       "hit_rates": {
         "L5": "1/5",
         "L10": "2/10",
-        "L20": "5/20",
-        "all": "10/29"
+        "L20": "7/20",
+        "all": "7/25"
       },
       "recent": [
         0.0,
@@ -2299,9 +2411,9 @@
         0.0,
         1.0,
         0.0,
+        0.0,
+        0.0,
         1.0,
-        0.0,
-        0.0,
         0.0,
         0.0
       ],
@@ -2315,43 +2427,43 @@
         },
         {
           "line": 0.5,
-          "p_over": 0.235,
-          "fair_over": 325,
-          "fair_under": -325,
+          "p_over": 0.23,
+          "fair_over": 334,
+          "fair_under": -334,
           "L10": "2/10"
         },
         {
           "line": 1.0,
-          "p_over": 0.058,
-          "fair_over": 1631,
-          "fair_under": -1631,
+          "p_over": 0.056,
+          "fair_over": 1684,
+          "fair_under": -1684,
           "L10": "0/10"
         },
         {
           "line": 1.5,
-          "p_over": 0.047,
-          "fair_over": 2009,
-          "fair_under": -2009,
+          "p_over": 0.046,
+          "fair_over": 2067,
+          "fair_under": -2067,
           "L10": "0/10"
         },
         {
           "line": 2.0,
           "p_over": 0.031,
-          "fair_over": 3153,
-          "fair_under": -3153,
+          "fair_over": 3171,
+          "fair_under": -3171,
           "L10": "0/10"
         },
         {
           "line": 2.5,
           "p_over": 0.031,
-          "fair_over": 3157,
-          "fair_under": -3157,
+          "fair_over": 3174,
+          "fair_under": -3174,
           "L10": "0/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [
-        "current season only 14 games; added 15 from prior season (role/team may differ)",
+        "current season only 13 games; added 12 from prior season (role/team may differ)",
         "only one side's price given; market no-vig assumes a standard ~4.5% hold"
       ],
       "status": null,
@@ -2359,33 +2471,33 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "DK Metcalf Anytime TD",
+            "selection": "Jalen Coker Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": 260.0,
-            "model_raw": 0.2353,
-            "model_prob": 0.2505,
-            "market_prob": 0.2658,
-            "fair_odds": 299,
-            "edge": -0.0152,
-            "edge_at_price": -0.0272,
-            "ev": -0.098,
+            "odds": 250.0,
+            "model_raw": 0.2303,
+            "model_prob": 0.2519,
+            "market_prob": 0.2734,
+            "fair_odds": 297,
+            "edge": -0.0215,
+            "edge_at_price": -0.0339,
+            "ev": -0.1185,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 23.5% before shrink, this book's no-vig 26.6%.",
-              "Projection 0.26 (Poisson).",
-              "Hit rate over L5 1/5, L10 2/10, L20 5/20, all 10/29."
+              "Model over 0.5: 23.0% before shrink, this book's no-vig 27.3%.",
+              "Projection 0.25 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 7/25."
             ],
             "flags": [
-              "current season only 14 games; added 15 from prior season (role/team may differ)",
+              "current season only 13 games; added 12 from prior season (role/team may differ)",
               "only one side's price given; market no-vig assumes a standard ~4.5% hold"
             ],
             "caution": [
-              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+              "thin data: current season only 13 games; added 12 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +307 or better.",
+            "next_step": "Pass. Only interesting at +305 or better.",
             "proven": false
           }
         }
@@ -2549,118 +2661,6 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at -105 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Jalen Coker",
-      "player_id": "4695883",
-      "team": "Carolina Panthers",
-      "stat": "anytime_td",
-      "stat_label": "Anytime TD",
-      "line": 0.5,
-      "projection": 0.25,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "2/10",
-        "L20": "7/20",
-        "all": "7/25"
-      },
-      "recent": [
-        0.0,
-        0.0,
-        0.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "ladder": [
-        {
-          "line": 0.0,
-          "p_over": 0.912,
-          "fair_over": -1043,
-          "fair_under": 1043,
-          "L10": "2/10"
-        },
-        {
-          "line": 0.5,
-          "p_over": 0.23,
-          "fair_over": 334,
-          "fair_under": -334,
-          "L10": "2/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.056,
-          "fair_over": 1684,
-          "fair_under": -1684,
-          "L10": "0/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.046,
-          "fair_over": 2067,
-          "fair_under": -2067,
-          "L10": "0/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.031,
-          "fair_over": 3171,
-          "fair_under": -3171,
-          "L10": "0/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.031,
-          "fair_over": 3174,
-          "fair_under": -3174,
-          "L10": "0/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 13 games; added 12 from prior season (role/team may differ)",
-        "only one side's price given; market no-vig assumes a standard ~4.5% hold"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Jalen Coker Anytime TD",
-            "side": "over",
-            "line": 0.5,
-            "odds": 250.0,
-            "model_raw": 0.2303,
-            "model_prob": 0.2519,
-            "market_prob": 0.2734,
-            "fair_odds": 297,
-            "edge": -0.0215,
-            "edge_at_price": -0.0339,
-            "ev": -0.1185,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 0.5: 23.0% before shrink, this book's no-vig 27.3%.",
-              "Projection 0.25 (Poisson).",
-              "Hit rate over L5 1/5, L10 2/10, L20 7/20, all 7/25."
-            ],
-            "flags": [
-              "current season only 13 games; added 12 from prior season (role/team may differ)",
-              "only one side's price given; market no-vig assumes a standard ~4.5% hold"
-            ],
-            "caution": [
-              "thin data: current season only 13 games; added 12 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +305 or better.",
             "proven": false
           }
         }
