@@ -41,66 +41,66 @@
   },
   "lines": {
     "draftkings": {
+      "total": 224.5,
+      "over_odds": -113.0,
+      "under_odds": -107.0,
       "ml_away": 125.0,
       "ml_home": -148.0,
       "spread_home": -3.5,
       "spread_home_odds": -105.0,
       "spread_away": 3.5,
-      "spread_away_odds": -115.0,
-      "total": 224.5,
-      "over_odds": -113.0,
-      "under_odds": -107.0
+      "spread_away_odds": -115.0
     },
     "fanduel": {
+      "total": 224.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
       "ml_away": 118.0,
       "ml_home": -138.0,
       "spread_home": -2.5,
       "spread_home_odds": -115.0,
       "spread_away": 2.5,
-      "spread_away_odds": -105.0,
-      "total": 224.5,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "spread_away_odds": -105.0
     },
     "betrivers": {
+      "total": 224.5,
+      "over_odds": -113.0,
+      "under_odds": -109.0,
       "ml_away": 115.0,
       "ml_home": -141.0,
       "spread_home": -1.5,
       "spread_home_odds": -122.0,
       "spread_away": 1.5,
-      "spread_away_odds": 100.0,
-      "total": 224.5,
-      "over_odds": -113.0,
-      "under_odds": -109.0
+      "spread_away_odds": 100.0
+    },
+    "betonlineag": {
+      "total": 225.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
+      "spread_home": -3.0,
+      "spread_home_odds": -115.0,
+      "spread_away": 3.0,
+      "spread_away_odds": -105.0
+    },
+    "lowvig": {
+      "total": 225.0,
+      "over_odds": -107.0,
+      "under_odds": -107.0,
+      "spread_home": -3.0,
+      "spread_home_odds": -111.0,
+      "spread_away": 3.0,
+      "spread_away_odds": -101.0
     },
     "betmgm": {
+      "total": 224.5,
+      "over_odds": -110.0,
+      "under_odds": -108.0,
       "ml_away": 125.0,
       "ml_home": -150.0,
       "spread_home": -3.5,
       "spread_home_odds": -105.0,
       "spread_away": 3.5,
-      "spread_away_odds": -115.0,
-      "total": 224.5,
-      "over_odds": -110.0,
-      "under_odds": -108.0
-    },
-    "betonlineag": {
-      "spread_home": -3.0,
-      "spread_home_odds": -115.0,
-      "spread_away": 3.0,
-      "spread_away_odds": -105.0,
-      "total": 225.0,
-      "over_odds": -110.0,
-      "under_odds": -110.0
-    },
-    "lowvig": {
-      "spread_home": -3.0,
-      "spread_home_odds": -111.0,
-      "spread_away": 3.0,
-      "spread_away_odds": -101.0,
-      "total": 225.0,
-      "over_odds": -107.0,
-      "under_odds": -107.0
+      "spread_away_odds": -115.0
     }
   },
   "badge": null,
@@ -112,6 +112,12 @@
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Miles Bridges",
+        "status": "Day-To-Day",
+        "pos": "F",
+        "key": true
+      },
       {
         "name": "Dillon Brooks",
         "status": "Out",
@@ -139,6 +145,12 @@
     ],
     "away": [
       {
+        "name": "Kelly Oubre Jr.",
+        "status": "Day-To-Day",
+        "pos": "G",
+        "key": false
+      },
+      {
         "name": "T.J. McConnell",
         "status": "Day-To-Day",
         "pos": "G",
@@ -161,12 +173,6 @@
         "status": "Day-To-Day",
         "pos": "C",
         "key": true
-      },
-      {
-        "name": "Tyrese Haliburton",
-        "status": "Out",
-        "pos": "G",
-        "key": false
       }
     ]
   },
@@ -731,6 +737,32 @@
         {
           "side": "over",
           "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 224.5",
+              "side": "over",
+              "line": 224.5,
+              "odds": -113.0,
+              "model_raw": 0.5693,
+              "model_prob": 0.5172,
+              "market_prob": 0.5065,
+              "fair_odds": -107,
+              "edge": 0.0107,
+              "edge_at_price": -0.0133,
+              "ev": -0.025,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Over 224.5: 56.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin PHX +1.6, total 227.87."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at -103 or better.",
+              "proven": true
+            },
             "fanduel": {
               "market": "Total",
               "selection": "Over 224.5",
@@ -781,32 +813,6 @@
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
               "next_step": "Pass. Only interesting at -102 or better.",
-              "proven": true
-            },
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 224.5",
-              "side": "over",
-              "line": 224.5,
-              "odds": -113.0,
-              "model_raw": 0.5693,
-              "model_prob": 0.5172,
-              "market_prob": 0.5065,
-              "fair_odds": -107,
-              "edge": 0.0107,
-              "edge_at_price": -0.0133,
-              "ev": -0.025,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Over 224.5: 56.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin PHX +1.6, total 227.87."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at -103 or better.",
               "proven": true
             },
             "betonlineag": {
@@ -892,6 +898,32 @@
         {
           "side": "under",
           "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 224.5",
+              "side": "under",
+              "line": 224.5,
+              "odds": -107.0,
+              "model_raw": 0.4307,
+              "model_prob": 0.4828,
+              "market_prob": 0.4935,
+              "fair_odds": 107,
+              "edge": -0.0107,
+              "edge_at_price": -0.0341,
+              "ev": -0.0661,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 224.5: 43.1%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin PHX +1.6, total 227.87."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +111 or better.",
+              "proven": true
+            },
             "fanduel": {
               "market": "Total",
               "selection": "Under 224.5",
@@ -942,32 +974,6 @@
               "caution": [],
               "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
               "next_step": "Pass. Only interesting at +110 or better.",
-              "proven": true
-            },
-            "draftkings": {
-              "market": "Total",
-              "selection": "Under 224.5",
-              "side": "under",
-              "line": 224.5,
-              "odds": -107.0,
-              "model_raw": 0.4307,
-              "model_prob": 0.4828,
-              "market_prob": 0.4935,
-              "fair_odds": 107,
-              "edge": -0.0107,
-              "edge_at_price": -0.0341,
-              "ev": -0.0661,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Under 224.5: 43.1%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin PHX +1.6, total 227.87."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +111 or better.",
               "proven": true
             },
             "betonlineag": {
@@ -1053,5 +1059,2482 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Aaron Nesmith",
+      "player_id": "4396909",
+      "team": "Indiana Pacers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.49,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "6/10",
+        "L20": "7/20",
+        "all": "9/26"
+      },
+      "recent": [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        6.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.917,
+          "fair_over": -1107,
+          "fair_under": 1107,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.901,
+          "fair_over": -906,
+          "fair_under": 906,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.754,
+          "fair_over": -307,
+          "fair_under": 307,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.67,
+          "fair_over": -203,
+          "fair_under": 203,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.5,
+          "fair_over": 100,
+          "fair_under": -100,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.331,
+          "fair_over": 203,
+          "fair_under": -203,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.244,
+          "fair_over": 309,
+          "fair_under": -309,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.145,
+          "fair_over": 591,
+          "fair_under": -591,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.129,
+          "fair_over": 678,
+          "fair_under": -678,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 139.0,
+            "model_raw": 0.4997,
+            "model_prob": 0.4566,
+            "market_prob": 0.3919,
+            "fair_odds": 119,
+            "edge": 0.0647,
+            "edge_at_price": 0.0382,
+            "ev": 0.0913,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 50.0% before shrink, this book's no-vig 39.2%.",
+              "Projection 2.49 (Poisson).",
+              "Hit rate over L5 5/5, L10 6/10, L20 7/20, all 9/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at +123 or better (current +139); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -185.0,
+            "model_raw": 0.5003,
+            "model_prob": 0.5434,
+            "market_prob": 0.6081,
+            "fair_odds": -119,
+            "edge": -0.0647,
+            "edge_at_price": -0.1057,
+            "ev": -0.1629,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 50.0% before shrink, this book's no-vig 60.8%.",
+              "Projection 2.49 (Poisson).",
+              "Hit rate over L5 5/5, L10 6/10, L20 7/20, all 9/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -114 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Aaron Nesmith",
+      "player_id": "4396909",
+      "team": "Indiana Pacers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 2.5,
+      "projection": 2.71,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "6/10",
+        "L20": "9/20",
+        "all": "10/26"
+      },
+      "recent": [
+        5.0,
+        2.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        1.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.928,
+          "fair_over": -1280,
+          "fair_under": 1280,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.912,
+          "fair_over": -1039,
+          "fair_under": 1039,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.752,
+          "fair_over": -303,
+          "fair_under": 303,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.683,
+          "fair_over": -215,
+          "fair_under": 215,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.535,
+          "fair_over": -115,
+          "fair_under": 115,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.415,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.333,
+          "fair_over": 200,
+          "fair_under": -200,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.184,
+          "fair_over": 445,
+          "fair_under": -445,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.148,
+          "fair_over": 574,
+          "fair_under": -574,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Over 2.5 ast",
+            "side": "over",
+            "line": 2.5,
+            "odds": 124.0,
+            "model_raw": 0.5348,
+            "model_prob": 0.4881,
+            "market_prob": 0.4181,
+            "fair_odds": 105,
+            "edge": 0.07,
+            "edge_at_price": 0.0417,
+            "ev": 0.0934,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 53.5% before shrink, this book's no-vig 41.8%.",
+              "Projection 2.71 (Poisson).",
+              "Hit rate over L5 2/5, L10 6/10, L20 9/20, all 10/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at +109 or better (current +124); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Under 2.5 ast",
+            "side": "under",
+            "line": 2.5,
+            "odds": -164.0,
+            "model_raw": 0.4652,
+            "model_prob": 0.5119,
+            "market_prob": 0.5819,
+            "fair_odds": -105,
+            "edge": -0.07,
+            "edge_at_price": -0.1094,
+            "ev": -0.176,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 46.5% before shrink, this book's no-vig 58.2%.",
+              "Projection 2.71 (Poisson).",
+              "Hit rate over L5 2/5, L10 6/10, L20 9/20, all 10/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -101 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Aaron Nesmith",
+      "player_id": "4396909",
+      "team": "Indiana Pacers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 3.82,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "4/10",
+        "L20": "7/20",
+        "all": "7/26"
+      },
+      "recent": [
+        4.0,
+        4.0,
+        2.0,
+        1.0,
+        6.0,
+        6.0,
+        2.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.71,
+          "fair_over": -245,
+          "fair_under": 245,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.666,
+          "fair_over": -199,
+          "fair_under": 199,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.578,
+          "fair_over": -137,
+          "fair_under": 137,
+          "L10": "7/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.465,
+          "fair_over": 115,
+          "fair_under": -115,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.364,
+          "fair_over": 175,
+          "fair_under": -175,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.27,
+          "fair_over": 271,
+          "fair_under": -271,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.238,
+          "fair_over": 320,
+          "fair_under": -320,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.105,
+          "fair_over": 851,
+          "fair_under": -851,
+          "L10": "0/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.089,
+          "fair_over": 1021,
+          "fair_under": -1021,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": 107.0,
+            "model_raw": 0.3637,
+            "model_prob": 0.3988,
+            "market_prob": 0.4515,
+            "fair_odds": 151,
+            "edge": -0.0527,
+            "edge_at_price": -0.0843,
+            "ev": -0.1744,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 36.4% before shrink, this book's no-vig 45.2%.",
+              "Projection 3.82 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 7/20, all 7/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +156 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": -142.0,
+            "model_raw": 0.6363,
+            "model_prob": 0.6012,
+            "market_prob": 0.5485,
+            "fair_odds": -151,
+            "edge": 0.0527,
+            "edge_at_price": 0.0144,
+            "ev": 0.0245,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 63.6% before shrink, this book's no-vig 54.8%.",
+              "Projection 3.82 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 7/20, all 7/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -144 or better (current -142); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Aaron Nesmith",
+      "player_id": "4396909",
+      "team": "Indiana Pacers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 20.5,
+      "projection": 22.2,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "9/20",
+        "all": "10/26"
+      },
+      "recent": [
+        32.0,
+        22.0,
+        25.0,
+        16.0,
+        41.0,
+        20.0,
+        23.0,
+        23.0,
+        12.0,
+        29.0
+      ],
+      "ladder": [
+        {
+          "line": 16.5,
+          "p_over": 0.761,
+          "fair_over": -319,
+          "fair_under": 319,
+          "L10": "8/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.735,
+          "fair_over": -277,
+          "fair_under": 277,
+          "L10": "8/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.706,
+          "fair_over": -240,
+          "fair_under": 240,
+          "L10": "8/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.675,
+          "fair_over": -208,
+          "fair_under": 208,
+          "L10": "8/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.614,
+          "fair_over": -159,
+          "fair_under": 159,
+          "L10": "7/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.581,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "7/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.519,
+          "fair_over": -108,
+          "fair_under": 108,
+          "L10": "6/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.428,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "4/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.395,
+          "fair_over": 153,
+          "fair_under": -153,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Over 20.5 pra",
+            "side": "over",
+            "line": 20.5,
+            "odds": -113.0,
+            "model_raw": 0.6143,
+            "model_prob": 0.5674,
+            "market_prob": 0.4969,
+            "fair_odds": -131,
+            "edge": 0.0704,
+            "edge_at_price": 0.0368,
+            "ev": 0.0694,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 20.5: 61.4% before shrink, this book's no-vig 49.7%.",
+              "Projection 22.2 (Normal(sd 7.8)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 9/20, all 10/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -125 or better (current -113); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Under 20.5 pra",
+            "side": "under",
+            "line": 20.5,
+            "odds": -116.0,
+            "model_raw": 0.3857,
+            "model_prob": 0.4326,
+            "market_prob": 0.5031,
+            "fair_odds": 131,
+            "edge": -0.0704,
+            "edge_at_price": -0.1044,
+            "ev": -0.1944,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 20.5: 38.6% before shrink, this book's no-vig 50.3%.",
+              "Projection 22.2 (Normal(sd 7.8)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 9/20, all 10/26."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +136 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Aaron Nesmith",
+      "player_id": "4396909",
+      "team": "Indiana Pacers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 13.5,
+      "projection": 15.67,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "10/20",
+        "all": "11/26"
+      },
+      "recent": [
+        23.0,
+        16.0,
+        22.0,
+        13.0,
+        32.0,
+        10.0,
+        17.0,
+        16.0,
+        6.0,
+        19.0
+      ],
+      "ladder": [
+        {
+          "line": 9.5,
+          "p_over": 0.821,
+          "fair_over": -459,
+          "fair_under": 459,
+          "L10": "9/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.765,
+          "fair_over": -326,
+          "fair_under": 326,
+          "L10": "8/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.735,
+          "fair_over": -278,
+          "fair_under": 278,
+          "L10": "8/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.703,
+          "fair_over": -236,
+          "fair_under": 236,
+          "L10": "8/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.639,
+          "fair_over": -177,
+          "fair_under": 177,
+          "L10": "7/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.602,
+          "fair_over": -151,
+          "fair_under": 151,
+          "L10": "7/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.565,
+          "fair_over": -130,
+          "fair_under": 130,
+          "L10": "7/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.469,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "5/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.403,
+          "fair_over": 148,
+          "fair_under": -148,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Over 13.5 pts",
+            "side": "over",
+            "line": 13.5,
+            "odds": -116.0,
+            "model_raw": 0.6386,
+            "model_prob": 0.5857,
+            "market_prob": 0.5062,
+            "fair_odds": -141,
+            "edge": 0.0794,
+            "edge_at_price": 0.0486,
+            "ev": 0.0905,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 13.5: 63.9% before shrink, this book's no-vig 50.6%.",
+              "Projection 15.67 (Normal(sd 6.9)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 11/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (64% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (64% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -135 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Aaron Nesmith Under 13.5 pts",
+            "side": "under",
+            "line": 13.5,
+            "odds": -110.0,
+            "model_raw": 0.3614,
+            "model_prob": 0.4143,
+            "market_prob": 0.4938,
+            "fair_odds": 141,
+            "edge": -0.0794,
+            "edge_at_price": -0.1095,
+            "ev": -0.209,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 13.5: 36.1% before shrink, this book's no-vig 49.4%.",
+              "Projection 15.67 (Normal(sd 6.9)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 11/26."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (36% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (36% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +146 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Andrew Nembhard",
+      "player_id": "4395712",
+      "team": "Indiana Pacers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.61,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "5/10",
+        "L20": "13/20",
+        "all": "15/25"
+      },
+      "recent": [
+        2.0,
+        3.0,
+        2.0,
+        0.0,
+        3.0,
+        0.0,
+        1.0,
+        2.0,
+        1.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.961,
+          "fair_over": -2471,
+          "fair_under": 2471,
+          "L10": "7/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.753,
+          "fair_over": -305,
+          "fair_under": 305,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.668,
+          "fair_over": -201,
+          "fair_under": 201,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.485,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.309,
+          "fair_over": 224,
+          "fair_under": -224,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.23,
+          "fair_over": 335,
+          "fair_under": -335,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.095,
+          "fair_over": 949,
+          "fair_under": -949,
+          "L10": "0/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.081,
+          "fair_over": 1133,
+          "fair_under": -1133,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": -148.0,
+            "model_raw": 0.4855,
+            "model_prob": 0.5147,
+            "market_prob": 0.5585,
+            "fair_odds": -106,
+            "edge": -0.0438,
+            "edge_at_price": -0.0821,
+            "ev": -0.1375,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 48.5% before shrink, this book's no-vig 55.9%.",
+              "Projection 1.61 (Poisson).",
+              "Hit rate over L5 4/5, L10 5/10, L20 13/20, all 15/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -102 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": 112.0,
+            "model_raw": 0.5145,
+            "model_prob": 0.4853,
+            "market_prob": 0.4415,
+            "fair_odds": 106,
+            "edge": 0.0438,
+            "edge_at_price": 0.0136,
+            "ev": 0.0288,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 51.4% before shrink, this book's no-vig 44.1%.",
+              "Projection 1.61 (Poisson).",
+              "Hit rate over L5 4/5, L10 5/10, L20 13/20, all 15/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at +110 or better (current +112); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Andrew Nembhard",
+      "player_id": "4395712",
+      "team": "Indiana Pacers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 8.5,
+      "projection": 7.82,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "8/20",
+        "all": "11/25"
+      },
+      "recent": [
+        9.0,
+        10.0,
+        9.0,
+        6.0,
+        10.0,
+        4.0,
+        6.0,
+        12.0,
+        5.0,
+        9.0
+      ],
+      "ladder": [
+        {
+          "line": 6.5,
+          "p_over": 0.636,
+          "fair_over": -175,
+          "fair_under": 175,
+          "L10": "6/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.6,
+          "fair_over": -150,
+          "fair_under": 150,
+          "L10": "6/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.544,
+          "fair_over": -119,
+          "fair_under": 119,
+          "L10": "6/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.493,
+          "fair_over": 103,
+          "fair_under": -103,
+          "L10": "6/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.453,
+          "fair_over": 121,
+          "fair_under": -121,
+          "L10": "6/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.349,
+          "fair_over": 186,
+          "fair_under": -186,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.287,
+          "fair_over": 249,
+          "fair_under": -249,
+          "L10": "3/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.19,
+          "fair_over": 426,
+          "fair_under": -426,
+          "L10": "1/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.167,
+          "fair_over": 499,
+          "fair_under": -499,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Over 8.5 ast",
+            "side": "over",
+            "line": 8.5,
+            "odds": 113.0,
+            "model_raw": 0.4531,
+            "model_prob": 0.4477,
+            "market_prob": 0.4396,
+            "fair_odds": 123,
+            "edge": 0.0081,
+            "edge_at_price": -0.0218,
+            "ev": -0.0464,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 8.5: 45.3% before shrink, this book's no-vig 44.0%.",
+              "Projection 7.82 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 11/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +128 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Under 8.5 ast",
+            "side": "under",
+            "line": 8.5,
+            "odds": -149.0,
+            "model_raw": 0.5469,
+            "model_prob": 0.5523,
+            "market_prob": 0.5604,
+            "fair_odds": -123,
+            "edge": -0.0081,
+            "edge_at_price": -0.0461,
+            "ev": -0.0771,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 8.5: 54.7% before shrink, this book's no-vig 56.0%.",
+              "Projection 7.82 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 11/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -118 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Andrew Nembhard",
+      "player_id": "4395712",
+      "team": "Indiana Pacers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 2.5,
+      "projection": 2.7,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "4/10",
+        "L20": "9/20",
+        "all": "10/25"
+      },
+      "recent": [
+        2.0,
+        5.0,
+        5.0,
+        2.0,
+        3.0,
+        4.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.927,
+          "fair_over": -1276,
+          "fair_under": 1276,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.915,
+          "fair_over": -1077,
+          "fair_under": 1077,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.781,
+          "fair_over": -356,
+          "fair_under": 356,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.687,
+          "fair_over": -219,
+          "fair_under": 219,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.476,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.366,
+          "fair_over": 173,
+          "fair_under": -173,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.303,
+          "fair_over": 230,
+          "fair_under": -230,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.201,
+          "fair_over": 398,
+          "fair_under": -398,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.177,
+          "fair_over": 465,
+          "fair_under": -465,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Over 2.5 reb",
+            "side": "over",
+            "line": 2.5,
+            "odds": -152.0,
+            "model_raw": 0.4756,
+            "model_prob": 0.5112,
+            "market_prob": 0.5646,
+            "fair_odds": -105,
+            "edge": -0.0534,
+            "edge_at_price": -0.092,
+            "ev": -0.1525,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 47.6% before shrink, this book's no-vig 56.5%.",
+              "Projection 2.7 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -100 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Under 2.5 reb",
+            "side": "under",
+            "line": 2.5,
+            "odds": 115.0,
+            "model_raw": 0.5244,
+            "model_prob": 0.4888,
+            "market_prob": 0.4354,
+            "fair_odds": 105,
+            "edge": 0.0534,
+            "edge_at_price": 0.0237,
+            "ev": 0.0509,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 52.4% before shrink, this book's no-vig 43.5%.",
+              "Projection 2.7 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 9/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at +109 or better (current +115); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Andrew Nembhard",
+      "player_id": "4395712",
+      "team": "Indiana Pacers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 25.5,
+      "projection": 21.59,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/10",
+        "L20": "6/20",
+        "all": "9/25"
+      },
+      "recent": [
+        23.0,
+        36.0,
+        24.0,
+        16.0,
+        24.0,
+        12.0,
+        13.0,
+        24.0,
+        12.0,
+        19.0
+      ],
+      "ladder": [
+        {
+          "line": 21.5,
+          "p_over": 0.503,
+          "fair_over": -101,
+          "fair_under": 101,
+          "L10": "5/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.467,
+          "fair_over": 114,
+          "fair_under": -114,
+          "L10": "5/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.402,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "4/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.28,
+          "fair_over": 257,
+          "fair_under": -257,
+          "L10": "1/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.248,
+          "fair_over": 304,
+          "fair_under": -304,
+          "L10": "1/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.218,
+          "fair_over": 360,
+          "fair_under": -360,
+          "L10": "1/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.19,
+          "fair_over": 426,
+          "fair_under": -426,
+          "L10": "1/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.166,
+          "fair_over": 502,
+          "fair_under": -502,
+          "L10": "1/10"
+        },
+        {
+          "line": 29.5,
+          "p_over": 0.145,
+          "fair_over": 591,
+          "fair_under": -591,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Over 25.5 pra",
+            "side": "over",
+            "line": 25.5,
+            "odds": -117.0,
+            "model_raw": 0.2476,
+            "model_prob": 0.3506,
+            "market_prob": 0.5051,
+            "fair_odds": 185,
+            "edge": -0.1545,
+            "edge_at_price": -0.1886,
+            "ev": -0.3497,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 25.5: 24.8% before shrink, this book's no-vig 50.5%.",
+              "Projection 21.59 (Normal(sd 7.1)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 6/20, all 9/25."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (25% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +191 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Under 25.5 pra",
+            "side": "under",
+            "line": 25.5,
+            "odds": -112.0,
+            "model_raw": 0.7524,
+            "model_prob": 0.6494,
+            "market_prob": 0.4949,
+            "fair_odds": -185,
+            "edge": 0.1545,
+            "edge_at_price": 0.1211,
+            "ev": 0.2292,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 25.5: 75.2% before shrink, this book's no-vig 49.5%.",
+              "Projection 21.59 (Normal(sd 7.1)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 6/20, all 9/25."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (75% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -175 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Andrew Nembhard",
+      "player_id": "4395712",
+      "team": "Indiana Pacers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 14.5,
+      "projection": 11.06,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/10",
+        "L20": "6/20",
+        "all": "10/25"
+      },
+      "recent": [
+        12.0,
+        21.0,
+        10.0,
+        8.0,
+        11.0,
+        4.0,
+        5.0,
+        10.0,
+        5.0,
+        9.0
+      ],
+      "ladder": [
+        {
+          "line": 12.5,
+          "p_over": 0.304,
+          "fair_over": 229,
+          "fair_under": -229,
+          "L10": "1/10"
+        },
+        {
+          "line": 13.0,
+          "p_over": 0.269,
+          "fair_over": 271,
+          "fair_under": -271,
+          "L10": "1/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.253,
+          "fair_over": 296,
+          "fair_under": -296,
+          "L10": "1/10"
+        },
+        {
+          "line": 14.0,
+          "p_over": 0.218,
+          "fair_over": 358,
+          "fair_under": -358,
+          "L10": "1/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.207,
+          "fair_over": 383,
+          "fair_under": -383,
+          "L10": "1/10"
+        },
+        {
+          "line": 15.0,
+          "p_over": 0.175,
+          "fair_over": 471,
+          "fair_under": -471,
+          "L10": "1/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.168,
+          "fair_over": 495,
+          "fair_under": -495,
+          "L10": "1/10"
+        },
+        {
+          "line": 16.0,
+          "p_over": 0.14,
+          "fair_over": 612,
+          "fair_under": -612,
+          "L10": "1/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.136,
+          "fair_over": 633,
+          "fair_under": -633,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Over 14.5 pts",
+            "side": "over",
+            "line": 14.5,
+            "odds": -110.0,
+            "model_raw": 0.2071,
+            "model_prob": 0.3218,
+            "market_prob": 0.4938,
+            "fair_odds": 211,
+            "edge": -0.172,
+            "edge_at_price": -0.202,
+            "ev": -0.3857,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 14.5: 20.7% before shrink, this book's no-vig 49.4%.",
+              "Projection 11.06 (Normal(sd 4.6)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 6/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (21% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (21% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +217 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Andrew Nembhard Under 14.5 pts",
+            "side": "under",
+            "line": 14.5,
+            "odds": -116.0,
+            "model_raw": 0.7929,
+            "model_prob": 0.6782,
+            "market_prob": 0.5062,
+            "fair_odds": -211,
+            "edge": 0.172,
+            "edge_at_price": 0.1412,
+            "ev": 0.2629,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 14.5: 79.3% before shrink, this book's no-vig 50.6%.",
+              "Projection 11.06 (Normal(sd 4.6)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 6/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (79% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (79% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -198 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 0.5,
+      "projection": 0.8,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "11/16",
+        "all": "11/16"
+      },
+      "recent": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.961,
+          "fair_over": -2471,
+          "fair_under": 2471,
+          "L10": "7/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.593,
+          "fair_over": -146,
+          "fair_under": 146,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.313,
+          "fair_over": 220,
+          "fair_under": -220,
+          "L10": "1/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.184,
+          "fair_over": 444,
+          "fair_under": -444,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.068,
+          "fair_over": 1362,
+          "fair_under": -1362,
+          "L10": "0/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.06,
+          "fair_over": 1554,
+          "fair_under": -1554,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 0.5 threes",
+            "side": "over",
+            "line": 0.5,
+            "odds": -220.0,
+            "model_raw": 0.5927,
+            "model_prob": 0.6139,
+            "market_prob": 0.6456,
+            "fair_odds": -159,
+            "edge": -0.0318,
+            "edge_at_price": -0.0736,
+            "ev": -0.1071,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 0.5: 59.3% before shrink, this book's no-vig 64.6%.",
+              "Projection 0.8 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/16, all 11/16."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -151 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 0.5 threes",
+            "side": "under",
+            "line": 0.5,
+            "odds": 165.0,
+            "model_raw": 0.4073,
+            "model_prob": 0.3861,
+            "market_prob": 0.3544,
+            "fair_odds": 159,
+            "edge": 0.0318,
+            "edge_at_price": 0.0088,
+            "ev": 0.0232,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 0.5: 40.7% before shrink, this book's no-vig 35.4%.",
+              "Projection 0.8 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 11/16, all 11/16."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at +164 or better (current +165); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 4.5,
+      "projection": 3.27,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "2/10",
+        "L20": "6/16",
+        "all": "6/16"
+      },
+      "recent": [
+        5.0,
+        5.0,
+        3.0,
+        1.0,
+        1.0,
+        4.0,
+        2.0,
+        4.0,
+        1.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.616,
+          "fair_over": -160,
+          "fair_under": 160,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.519,
+          "fair_over": -108,
+          "fair_under": 108,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.414,
+          "fair_over": 142,
+          "fair_under": -142,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.288,
+          "fair_over": 247,
+          "fair_under": -247,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.238,
+          "fair_over": 321,
+          "fair_under": -321,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.118,
+          "fair_over": 746,
+          "fair_under": -746,
+          "L10": "0/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.103,
+          "fair_over": 875,
+          "fair_under": -875,
+          "L10": "0/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.063,
+          "fair_over": 1488,
+          "fair_under": -1488,
+          "L10": "0/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.061,
+          "fair_over": 1544,
+          "fair_under": -1544,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 4.5 ast",
+            "side": "over",
+            "line": 4.5,
+            "odds": 115.0,
+            "model_raw": 0.2377,
+            "model_prob": 0.317,
+            "market_prob": 0.436,
+            "fair_odds": 215,
+            "edge": -0.119,
+            "edge_at_price": -0.1481,
+            "ev": -0.3184,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 23.8% before shrink, this book's no-vig 43.6%.",
+              "Projection 3.27 (Poisson).",
+              "Hit rate over L5 2/5, L10 2/10, L20 6/16, all 6/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (24% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (24% vs 44%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +222 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 4.5 ast",
+            "side": "under",
+            "line": 4.5,
+            "odds": -151.0,
+            "model_raw": 0.7623,
+            "model_prob": 0.683,
+            "market_prob": 0.564,
+            "fair_odds": -215,
+            "edge": 0.119,
+            "edge_at_price": 0.0814,
+            "ev": 0.1353,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 76.2% before shrink, this book's no-vig 56.4%.",
+              "Projection 3.27 (Poisson).",
+              "Hit rate over L5 2/5, L10 2/10, L20 6/16, all 6/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (76% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (76% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -203 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 3.71,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "2/10",
+        "L20": "6/16",
+        "all": "6/16"
+      },
+      "recent": [
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        2.0,
+        6.0,
+        2.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.699,
+          "fair_over": -233,
+          "fair_under": 233,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.612,
+          "fair_over": -158,
+          "fair_under": 158,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.477,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.359,
+          "fair_over": 178,
+          "fair_under": -178,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.293,
+          "fair_over": 242,
+          "fair_under": -242,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.194,
+          "fair_over": 415,
+          "fair_under": -415,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.17,
+          "fair_over": 488,
+          "fair_under": -488,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.091,
+          "fair_over": 997,
+          "fair_under": -997,
+          "L10": "0/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.083,
+          "fair_over": 1102,
+          "fair_under": -1102,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": -121.0,
+            "model_raw": 0.2927,
+            "model_prob": 0.3809,
+            "market_prob": 0.5133,
+            "fair_odds": 163,
+            "edge": -0.1323,
+            "edge_at_price": -0.1666,
+            "ev": -0.3043,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 29.3% before shrink, this book's no-vig 51.3%.",
+              "Projection 3.71 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 6/16, all 6/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (29% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (29% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +168 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": -108.0,
+            "model_raw": 0.7073,
+            "model_prob": 0.6191,
+            "market_prob": 0.4867,
+            "fair_odds": -163,
+            "edge": 0.1323,
+            "edge_at_price": 0.0998,
+            "ev": 0.1923,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 70.7% before shrink, this book's no-vig 48.7%.",
+              "Projection 3.71 (Poisson).",
+              "Hit rate over L5 1/5, L10 2/10, L20 6/16, all 6/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (71% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (71% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -154 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 24.5,
+      "projection": 18.19,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/10",
+        "L20": "5/16",
+        "all": "5/16"
+      },
+      "recent": [
+        28.0,
+        23.0,
+        16.0,
+        12.0,
+        14.0,
+        18.0,
+        16.0,
+        11.0,
+        16.0,
+        12.0
+      ],
+      "ladder": [
+        {
+          "line": 20.5,
+          "p_over": 0.298,
+          "fair_over": 236,
+          "fair_under": -236,
+          "L10": "2/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.254,
+          "fair_over": 294,
+          "fair_under": -294,
+          "L10": "2/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.215,
+          "fair_over": 365,
+          "fair_under": -365,
+          "L10": "2/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.153,
+          "fair_over": 553,
+          "fair_under": -553,
+          "L10": "1/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.127,
+          "fair_over": 689,
+          "fair_under": -689,
+          "L10": "1/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.106,
+          "fair_over": 843,
+          "fair_under": -843,
+          "L10": "1/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.091,
+          "fair_over": 1004,
+          "fair_under": -1004,
+          "L10": "1/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.079,
+          "fair_over": 1160,
+          "fair_under": -1160,
+          "L10": "1/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.042,
+          "fair_over": 2256,
+          "fair_under": -2256,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 24.5 pra",
+            "side": "over",
+            "line": 24.5,
+            "odds": -126.0,
+            "model_raw": 0.1268,
+            "model_prob": 0.285,
+            "market_prob": 0.5224,
+            "fair_odds": 251,
+            "edge": -0.2373,
+            "edge_at_price": -0.2725,
+            "ev": -0.4888,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 24.5: 12.7% before shrink, this book's no-vig 52.2%.",
+              "Projection 18.19 (Normal(sd 5.0)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 5/16, all 5/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (13% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (13% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +258 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 24.5 pra",
+            "side": "under",
+            "line": 24.5,
+            "odds": -104.0,
+            "model_raw": 0.8732,
+            "model_prob": 0.715,
+            "market_prob": 0.4776,
+            "fair_odds": -251,
+            "edge": 0.2373,
+            "edge_at_price": 0.2052,
+            "ev": 0.4025,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 24.5: 87.3% before shrink, this book's no-vig 47.8%.",
+              "Projection 18.19 (Normal(sd 5.0)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 5/16, all 5/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (87% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (87% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -234 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 15.5,
+      "projection": 11.21,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/10",
+        "L20": "5/16",
+        "all": "5/16"
+      },
+      "recent": [
+        18.0,
+        15.0,
+        9.0,
+        7.0,
+        11.0,
+        8.0,
+        12.0,
+        5.0,
+        12.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 13.5,
+          "p_over": 0.268,
+          "fair_over": 273,
+          "fair_under": -273,
+          "L10": "2/10"
+        },
+        {
+          "line": 14.0,
+          "p_over": 0.228,
+          "fair_over": 339,
+          "fair_under": -339,
+          "L10": "2/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.217,
+          "fair_over": 361,
+          "fair_under": -361,
+          "L10": "2/10"
+        },
+        {
+          "line": 15.0,
+          "p_over": 0.158,
+          "fair_over": 534,
+          "fair_under": -534,
+          "L10": "1/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.146,
+          "fair_over": 583,
+          "fair_under": -583,
+          "L10": "1/10"
+        },
+        {
+          "line": 16.0,
+          "p_over": 0.118,
+          "fair_over": 748,
+          "fair_under": -748,
+          "L10": "1/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.115,
+          "fair_over": 769,
+          "fair_under": -769,
+          "L10": "1/10"
+        },
+        {
+          "line": 17.0,
+          "p_over": 0.094,
+          "fair_over": 962,
+          "fair_under": -962,
+          "L10": "1/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.093,
+          "fair_over": 976,
+          "fair_under": -976,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 15.5 pts",
+            "side": "over",
+            "line": 15.5,
+            "odds": -121.0,
+            "model_raw": 0.1463,
+            "model_prob": 0.294,
+            "market_prob": 0.5155,
+            "fair_odds": 240,
+            "edge": -0.2215,
+            "edge_at_price": -0.2535,
+            "ev": -0.4631,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 15.5: 14.6% before shrink, this book's no-vig 51.6%.",
+              "Projection 11.21 (Normal(sd 3.9)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 5/16, all 5/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (15% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (15% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +247 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 15.5 pts",
+            "side": "under",
+            "line": 15.5,
+            "odds": -106.0,
+            "model_raw": 0.8537,
+            "model_prob": 0.706,
+            "market_prob": 0.4845,
+            "fair_odds": -240,
+            "edge": 0.2215,
+            "edge_at_price": 0.1915,
+            "ev": 0.3721,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 15.5: 85.4% before shrink, this book's no-vig 48.4%.",
+              "Projection 11.21 (Normal(sd 3.9)).",
+              "Hit rate over L5 1/5, L10 1/10, L20 5/16, all 5/16."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (85% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (85% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -225 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.31,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "4/10",
+        "L20": "6/20",
+        "all": "9/29"
+      },
+      "recent": [
+        3.0,
+        1.0,
+        6.0,
+        2.0,
+        4.0,
+        1.0,
+        1.0,
+        1.0,
+        3.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.906,
+          "fair_over": -967,
+          "fair_under": 967,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.872,
+          "fair_over": -684,
+          "fair_under": 684,
+          "L10": "6/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.64,
+          "fair_over": -178,
+          "fair_under": 178,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.534,
+          "fair_over": -115,
+          "fair_under": 115,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.41,
+          "fair_over": 144,
+          "fair_under": -144,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.27,
+          "fair_over": 270,
+          "fair_under": -270,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.219,
+          "fair_over": 356,
+          "fair_under": -356,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.126,
+          "fair_over": 693,
+          "fair_under": -693,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.113,
+          "fair_over": 781,
+          "fair_under": -781,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 138.0,
+            "model_raw": 0.41,
+            "model_prob": 0.4035,
+            "market_prob": 0.3939,
+            "fair_odds": 148,
+            "edge": 0.0097,
+            "edge_at_price": -0.0166,
+            "ev": -0.0396,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 41.0% before shrink, this book's no-vig 39.4%.",
+              "Projection 2.31 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 6/20, all 9/29."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +153 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -183.0,
+            "model_raw": 0.59,
+            "model_prob": 0.5965,
+            "market_prob": 0.6061,
+            "fair_odds": -148,
+            "edge": -0.0097,
+            "edge_at_price": -0.0502,
+            "ev": -0.0776,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 59.0% before shrink, this book's no-vig 60.6%.",
+              "Projection 2.31 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 6/20, all 9/29."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -141 or better.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }
