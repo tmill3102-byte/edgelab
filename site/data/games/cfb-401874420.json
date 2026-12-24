@@ -23,7 +23,7 @@
     "id": "276"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -35,19 +35,25 @@
     "draftkings": {
       "ml_home": 145.0,
       "ml_away": -175.0,
+      "total": 46.5,
+      "over_odds": -108.0,
+      "under_odds": -112.0,
       "spread_home": 3.5,
       "spread_home_odds": -110.0,
       "spread_away": -3.5,
-      "spread_away_odds": -110.0,
-      "total": 46.5,
-      "over_odds": -108.0,
-      "under_odds": -112.0
+      "spread_away_odds": -110.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin CMU +2.4 \u00b7 total 47.3",
+  "flags": [
+    "!no completed games this season for at least one team",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: CMU 53.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin CMU +2.4, total 47.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
@@ -66,26 +72,33 @@
               "side": "home",
               "line": null,
               "odds": 145.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5623,
+              "model_prob": 0.3908,
+              "market_prob": 0.3908,
+              "fair_odds": 156,
+              "edge": 0.0,
+              "edge_at_price": -0.0174,
+              "ev": -0.0426,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model CMU win 56.2% vs market no-vig 39.1%.",
+                "v2 projected margin CMU +2.4 (ratings CMU -25.4, MRSH -27.8, home edge 0.0); raw model 56.2%.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (56% vs 39%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: price drifted against this side (+105 -> +145)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes CMU 39%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +161 or better.",
+              "proven": false
             }
           }
         },
@@ -98,26 +111,32 @@
               "side": "away",
               "line": null,
               "odds": -175.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4377,
+              "model_prob": 0.6092,
+              "market_prob": 0.6092,
+              "fair_odds": -156,
+              "edge": 0.0,
+              "edge_at_price": -0.0271,
+              "ev": -0.0426,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model MRSH win 43.8% vs market no-vig 60.9%.",
+                "v2 projected margin CMU +2.4 (ratings CMU -25.4, MRSH -27.8, home edge 0.0); raw model 43.8%.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (44% vs 61%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes MRSH 61%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -148 or better.",
+              "proven": false
             }
           }
         }
@@ -135,26 +154,32 @@
               "side": "home",
               "line": 3.5,
               "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.649,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model CMU +3.5 covers 64.9% vs market 50.0%.",
+                "Projected margin CMU +2.4 vs line CMU +3.5.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (65% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         },
@@ -167,26 +192,33 @@
               "side": "away",
               "line": -3.5,
               "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.351,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model MRSH -3.5 covers 35.1% vs market 50.0%.",
+                "Projected margin CMU +2.4 vs line CMU +3.5.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (35% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (-2.5 -> -3.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         }
@@ -204,26 +236,32 @@
               "side": "over",
               "line": 46.5,
               "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5198,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 46.5: 52.0% vs market 49.6%.",
+                "Projected total 47.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 49.5 -> 46.5.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: market moved against the over (49.5 -> 46.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
             }
           }
         },
@@ -236,26 +274,32 @@
               "side": "under",
               "line": 46.5,
               "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4802,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 46.5: 48.0% vs market 50.4%.",
+                "Projected total 47.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 49.5 -> 46.5.",
+                "MRSH L5 - (MOV None), CMU L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: total already moved toward under (49.5 -> 46.5); value may be gone"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
             }
           }
         }
