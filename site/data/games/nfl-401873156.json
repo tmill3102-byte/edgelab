@@ -19,26 +19,46 @@
   "away": {
     "abbr": "BAL",
     "name": "Baltimore Ravens",
-    "record": "4-9-1",
+    "record": "5-9-1",
     "id": "33"
   },
   "score": null,
   "analyzed": true,
-  "odds_feed": "none",
-  "books": [],
+  "odds_feed": "espn",
+  "books": [
+    "draftkings"
+  ],
   "event_urls": {
     "draftkings": "https://sportsbook.draftkings.com/event/34118117"
   },
-  "lines": {},
+  "lines": {
+    "draftkings": {
+      "ml_home": -381.0,
+      "ml_away": 303.0,
+      "spread_home": -7.0,
+      "spread_home_odds": -116.0,
+      "spread_away": 7.0,
+      "spread_away_odds": -103.0,
+      "total": 50.5,
+      "over_odds": -110.0,
+      "under_odds": -110.0
+    }
+  },
   "badge": null,
-  "model_summary": "Margin CIN +7.4 \u00b7 total 53.8",
+  "model_summary": "Margin CIN +7.1 \u00b7 total 53.6",
   "flags": [],
   "notes": [
     "ESPN matchup predictor: CIN 76.8% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin CIN +7.4, total 53.8; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin CIN +7.1, total 53.6; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Cashius Howell",
+        "status": "Injured Reserve",
+        "pos": "DE",
+        "key": false
+      },
       {
         "name": "Shemar Stewart",
         "status": "Doubtful",
@@ -62,15 +82,27 @@
         "status": "Out",
         "pos": "RB",
         "key": true
-      },
-      {
-        "name": "Landon Robinson",
-        "status": "Out",
-        "pos": "DT",
-        "key": false
       }
     ],
     "away": [
+      {
+        "name": "Kaimon Rucker",
+        "status": "Questionable",
+        "pos": "LB",
+        "key": false
+      },
+      {
+        "name": "Kyle Hamilton",
+        "status": "Questionable",
+        "pos": "S",
+        "key": false
+      },
+      {
+        "name": "Ronnie Stanley",
+        "status": "Questionable",
+        "pos": "OT",
+        "key": false
+      },
       {
         "name": "Keyon Martin",
         "status": "Out",
@@ -82,31 +114,236 @@
         "status": "Out",
         "pos": "RB",
         "key": false
-      },
-      {
-        "name": "Nate Wiggins",
-        "status": "Out",
-        "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "Aeneas Peebles",
-        "status": "Out",
-        "pos": "DT",
-        "key": false
-      },
-      {
-        "name": "John Jenkins",
-        "status": "Out",
-        "pos": "DT",
-        "key": false
       }
     ]
   },
   "form": {
     "home": "L5 WLWLW",
-    "away": "L5 LLLLD"
+    "away": "L5 LLLDW"
   },
-  "markets": [],
+  "markets": [
+    {
+      "market": "ML",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "CIN ML",
+              "side": "home",
+              "line": null,
+              "odds": -381.0,
+              "model_raw": 0.6998,
+              "model_prob": 0.7615,
+              "market_prob": 0.7615,
+              "fair_odds": -319,
+              "edge": 0.0,
+              "edge_at_price": -0.0306,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model CIN win 70.0% vs market no-vig 76.1%.",
+                "v2 projected margin CIN +7.1 (ratings CIN +3.1, BAL -2.5, home edge 1.5); raw model 70.0%.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "CIN key player(s) out: Chase Brown (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury: Chase Brown out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Market makes CIN 76%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -295 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "BAL ML",
+              "side": "away",
+              "line": null,
+              "odds": 303.0,
+              "model_raw": 0.3002,
+              "model_prob": 0.2385,
+              "market_prob": 0.2385,
+              "fair_odds": 319,
+              "edge": -0.0,
+              "edge_at_price": -0.0096,
+              "ev": -0.0387,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model BAL win 30.0% vs market no-vig 23.9%.",
+                "v2 projected margin CIN +7.1 (ratings CIN +3.1, BAL -2.5, home edge 1.5); raw model 30.0%.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "CIN key player(s) out: Chase Brown (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: price drifted against this side (+110 -> +303)"
+              ],
+              "case_against": "Market makes BAL 24%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +328 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Spread",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "CIN -7",
+              "side": "home",
+              "line": -7.0,
+              "odds": -116.0,
+              "model_raw": 0.5022,
+              "model_prob": 0.5142,
+              "market_prob": 0.5142,
+              "fair_odds": -106,
+              "edge": 0.0,
+              "edge_at_price": -0.0228,
+              "ev": -0.0425,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model CIN -7 covers 50.2% vs market 51.4%.",
+                "Projected margin CIN +7.1 vs line CIN -7.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "CIN key player(s) out: Chase Brown (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: spread moved against this side (-1.5 -> -7)",
+                "injury: Chase Brown out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -102 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "BAL +7",
+              "side": "away",
+              "line": 7.0,
+              "odds": -103.0,
+              "model_raw": 0.4978,
+              "model_prob": 0.4858,
+              "market_prob": 0.4858,
+              "fair_odds": 106,
+              "edge": 0.0,
+              "edge_at_price": -0.0216,
+              "ev": -0.0425,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model BAL +7 covers 49.8% vs market 48.6%.",
+                "Projected margin CIN +7.1 vs line CIN -7.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "CIN key player(s) out: Chase Brown (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +110 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Total",
+      "sides": [
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 50.5",
+              "side": "over",
+              "line": 50.5,
+              "odds": -110.0,
+              "model_raw": 0.5892,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model over 50.5: 58.9% vs market 50.0%.",
+                "Projected total 53.6 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 51.5 -> 50.5.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: market moved against the over (51.5 -> 50.5)"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 50.5",
+              "side": "under",
+              "line": 50.5,
+              "odds": -110.0,
+              "model_raw": 0.4108,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model under 50.5: 41.1% vs market 50.0%.",
+                "Projected total 53.6 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 51.5 -> 50.5.",
+                "BAL L5 LLLDW (MOV -3.5), CIN L5 WLWLW (MOV 5.3)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: total already moved toward under (51.5 -> 50.5); value may be gone"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    }
+  ],
   "props": []
 }
