@@ -35,10 +35,10 @@
     "draftkings": {
       "ml_home": -250.0,
       "ml_away": 205.0,
-      "spread_home": -6.5,
-      "spread_home_odds": -120.0,
-      "spread_away": 6.5,
-      "spread_away_odds": 100.0,
+      "spread_home": -7.0,
+      "spread_home_odds": -105.0,
+      "spread_away": 7.0,
+      "spread_away_odds": -115.0,
       "total": 51.5,
       "over_odds": -108.0,
       "under_odds": -112.0
@@ -51,7 +51,7 @@
     "injury report not available for this league"
   ],
   "notes": [
-    "ESPN matchup predictor: ARIZ 62.2% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: ARIZ 62.5% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin ARIZ +4.1, total 52.4; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -148,22 +148,22 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "ARIZ -6.5",
+              "selection": "ARIZ -7",
               "side": "home",
-              "line": -6.5,
-              "odds": -120.0,
-              "model_raw": 0.4381,
-              "model_prob": 0.5217,
-              "market_prob": 0.5217,
-              "fair_odds": -109,
+              "line": -7.0,
+              "odds": -105.0,
+              "model_raw": 0.4254,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
               "edge": 0.0,
-              "edge_at_price": -0.0237,
-              "ev": -0.0435,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model ARIZ -6.5 covers 43.8% vs market 52.2%.",
-                "Projected margin ARIZ +4.1 vs line ARIZ -6.5.",
+                "Model ARIZ -7 covers 42.5% vs market 48.9%.",
+                "Projected margin ARIZ +4.1 vs line ARIZ -7.",
                 "DUKE L5 - (MOV None), ARIZ L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
@@ -173,10 +173,10 @@
               ],
               "caution": [
                 "thin data: no completed games this season for at least one team; injury report not available for this league",
-                "line move: spread moved against this side (-5.5 -> -6.5)"
+                "line move: spread moved against this side (-5.5 -> -7)"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at -105 or better.",
+              "next_step": "Pass. Only interesting at +109 or better.",
               "proven": false
             }
           }
@@ -186,22 +186,22 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "DUKE +6.5",
+              "selection": "DUKE +7",
               "side": "away",
-              "line": 6.5,
-              "odds": 100.0,
-              "model_raw": 0.5619,
-              "model_prob": 0.4783,
-              "market_prob": 0.4783,
-              "fair_odds": 109,
+              "line": 7.0,
+              "odds": -115.0,
+              "model_raw": 0.5746,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
               "edge": 0.0,
-              "edge_at_price": -0.0217,
-              "ev": -0.0435,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model DUKE +6.5 covers 56.2% vs market 47.8%.",
-                "Projected margin ARIZ +4.1 vs line ARIZ -6.5.",
+                "Model DUKE +7 covers 57.5% vs market 51.1%.",
+                "Projected margin ARIZ +4.1 vs line ARIZ -7.",
                 "DUKE L5 - (MOV None), ARIZ L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
@@ -213,7 +213,7 @@
                 "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +113 or better.",
+              "next_step": "Pass. Only interesting at -100 or better.",
               "proven": false
             }
           }
