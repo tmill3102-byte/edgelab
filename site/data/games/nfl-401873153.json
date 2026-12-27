@@ -46,101 +46,101 @@
     "draftkings": {
       "ml_home": 132.0,
       "ml_away": -157.0,
+      "total": 46.5,
+      "over_odds": -119.0,
+      "under_odds": -101.0,
       "spread_home": 2.5,
       "spread_home_odds": -103.0,
       "spread_away": -2.5,
-      "spread_away_odds": -116.0,
-      "total": 46.5,
-      "over_odds": -119.0,
-      "under_odds": -101.0
+      "spread_away_odds": -116.0
     },
     "betus": {
       "ml_home": 134.0,
       "ml_away": -155.0,
+      "total": 47.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
       "spread_home": 2.5,
       "spread_home_odds": 100.0,
       "spread_away": -2.5,
-      "spread_away_odds": -120.0,
-      "total": 47.0,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "spread_away_odds": -120.0
     },
     "fanduel": {
       "ml_home": 134.0,
       "ml_away": -158.0,
+      "total": 47.5,
+      "over_odds": -104.0,
+      "under_odds": -116.0,
       "spread_home": 2.5,
       "spread_home_odds": 100.0,
       "spread_away": -2.5,
-      "spread_away_odds": -120.0,
-      "total": 47.5,
-      "over_odds": -104.0,
-      "under_odds": -116.0
+      "spread_away_odds": -120.0
     },
     "betonlineag": {
       "ml_home": 135.0,
       "ml_away": -155.0,
+      "total": 47.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
       "spread_home": 2.5,
       "spread_home_odds": 100.0,
       "spread_away": -2.5,
-      "spread_away_odds": -120.0,
-      "total": 47.0,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "spread_away_odds": -120.0
     },
     "lowvig": {
       "ml_home": 135.0,
       "ml_away": -155.0,
+      "total": 47.0,
+      "over_odds": -107.0,
+      "under_odds": -107.0,
       "spread_home": 2.5,
       "spread_home_odds": 105.0,
       "spread_away": -2.5,
-      "spread_away_odds": -116.0,
-      "total": 47.0,
-      "over_odds": -107.0,
-      "under_odds": -107.0
+      "spread_away_odds": -116.0
     },
     "betrivers": {
       "ml_home": 132.0,
       "ml_away": -159.0,
+      "total": 47.5,
+      "over_odds": -109.0,
+      "under_odds": -112.0,
       "spread_home": 2.5,
       "spread_home_odds": -105.0,
       "spread_away": -2.5,
-      "spread_away_odds": -117.0,
-      "total": 47.5,
-      "over_odds": -109.0,
-      "under_odds": -112.0
+      "spread_away_odds": -117.0
     },
     "mybookieag": {
       "ml_home": 121.0,
       "ml_away": -149.0,
+      "total": 47.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
       "spread_home": 2.5,
       "spread_home_odds": -105.0,
       "spread_away": -2.5,
-      "spread_away_odds": -115.0,
-      "total": 47.0,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "spread_away_odds": -115.0
     },
     "betmgm": {
       "ml_home": 130.0,
       "ml_away": -155.0,
+      "total": 47.0,
+      "over_odds": -110.0,
+      "under_odds": -110.0,
       "spread_home": 3.0,
       "spread_home_odds": -120.0,
       "spread_away": -3.0,
-      "spread_away_odds": 100.0,
-      "total": 47.0,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "spread_away_odds": 100.0
     },
     "bovada": {
       "ml_home": 132.0,
       "ml_away": -155.0,
+      "total": 47.0,
+      "over_odds": -108.0,
+      "under_odds": -112.0,
       "spread_home": 2.5,
       "spread_home_odds": -103.0,
       "spread_away": -2.5,
-      "spread_away_odds": -117.0,
-      "total": 47.0,
-      "over_odds": -108.0,
-      "under_odds": -112.0
+      "spread_away_odds": -117.0
     }
   },
   "badge": null,
@@ -148,7 +148,7 @@
   "flags": [],
   "notes": [
     "ESPN matchup predictor: KC 39.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin KC -2.8, total 44.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin KC -2.8, total 44.6; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -185,6 +185,12 @@
     ],
     "away": [
       {
+        "name": "Isaac Guerendo",
+        "status": "Out",
+        "pos": "RB",
+        "key": false
+      },
+      {
         "name": "Dominick Puni",
         "status": "Out",
         "pos": "G",
@@ -204,12 +210,6 @@
       },
       {
         "name": "Deebo Samuel Sr.",
-        "status": "Out",
-        "pos": "WR",
-        "key": false
-      },
-      {
-        "name": "Mike Evans",
         "status": "Out",
         "pos": "WR",
         "key": false
@@ -245,7 +245,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -271,7 +271,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -297,7 +297,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -323,7 +323,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -349,7 +349,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -375,7 +375,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -401,7 +401,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -427,7 +427,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -453,7 +453,7 @@
               "reasons": [
                 "Raw model KC ML: 41.9%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -484,7 +484,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -510,7 +510,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -536,7 +536,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -562,7 +562,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -588,7 +588,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -614,7 +614,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -640,7 +640,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -666,7 +666,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -692,7 +692,7 @@
               "reasons": [
                 "Raw model SF ML: 58.1%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -728,7 +728,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -754,7 +754,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -780,7 +780,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -806,7 +806,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -832,7 +832,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -858,7 +858,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -884,7 +884,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -910,7 +910,7 @@
               "reasons": [
                 "Raw model KC +3: 50.7%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -936,7 +936,7 @@
               "reasons": [
                 "Raw model KC +2.5: 49.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -967,7 +967,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -993,7 +993,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1019,7 +1019,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1045,7 +1045,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1071,7 +1071,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1097,7 +1097,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1123,7 +1123,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1149,7 +1149,7 @@
               "reasons": [
                 "Raw model SF -3: 49.3%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1175,7 +1175,7 @@
               "reasons": [
                 "Raw model SF -2.5: 50.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1199,7 +1199,7 @@
               "side": "over",
               "line": 46.5,
               "odds": -119.0,
-              "model_raw": 0.4468,
+              "model_raw": 0.4465,
               "model_prob": 0.5195,
               "market_prob": 0.5195,
               "fair_odds": -108,
@@ -1211,7 +1211,7 @@
               "reasons": [
                 "Raw model Over 46.5: 44.7%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1225,7 +1225,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1235,9 +1235,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1251,7 +1251,7 @@
               "side": "over",
               "line": 47.5,
               "odds": -104.0,
-              "model_raw": 0.4184,
+              "model_raw": 0.4181,
               "model_prob": 0.487,
               "market_prob": 0.487,
               "fair_odds": 105,
@@ -1263,7 +1263,7 @@
               "reasons": [
                 "Raw model Over 47.5: 41.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1277,7 +1277,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1287,9 +1287,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1303,7 +1303,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -107.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1313,9 +1313,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1329,7 +1329,7 @@
               "side": "over",
               "line": 47.5,
               "odds": -109.0,
-              "model_raw": 0.4184,
+              "model_raw": 0.4181,
               "model_prob": 0.4968,
               "market_prob": 0.4968,
               "fair_odds": 101,
@@ -1341,7 +1341,7 @@
               "reasons": [
                 "Raw model Over 47.5: 41.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1355,7 +1355,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1365,9 +1365,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1381,7 +1381,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1391,9 +1391,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1407,7 +1407,7 @@
               "side": "over",
               "line": 47.0,
               "odds": -108.0,
-              "model_raw": 0.4325,
+              "model_raw": 0.4323,
               "model_prob": 0.4957,
               "market_prob": 0.4957,
               "fair_odds": 102,
@@ -1417,9 +1417,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Over 47: 43.3%.",
+                "Raw model Over 47: 43.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1438,7 +1438,7 @@
               "side": "under",
               "line": 46.5,
               "odds": -101.0,
-              "model_raw": 0.5532,
+              "model_raw": 0.5535,
               "model_prob": 0.4805,
               "market_prob": 0.4805,
               "fair_odds": 108,
@@ -1450,7 +1450,7 @@
               "reasons": [
                 "Raw model Under 46.5: 55.3%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1464,7 +1464,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1474,9 +1474,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1490,7 +1490,7 @@
               "side": "under",
               "line": 47.5,
               "odds": -116.0,
-              "model_raw": 0.5816,
+              "model_raw": 0.5819,
               "model_prob": 0.513,
               "market_prob": 0.513,
               "fair_odds": -105,
@@ -1502,7 +1502,7 @@
               "reasons": [
                 "Raw model Under 47.5: 58.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1516,7 +1516,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1526,9 +1526,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1542,7 +1542,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -107.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1552,9 +1552,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1568,7 +1568,7 @@
               "side": "under",
               "line": 47.5,
               "odds": -112.0,
-              "model_raw": 0.5816,
+              "model_raw": 0.5819,
               "model_prob": 0.5032,
               "market_prob": 0.5032,
               "fair_odds": -101,
@@ -1580,7 +1580,7 @@
               "reasons": [
                 "Raw model Under 47.5: 58.2%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1594,7 +1594,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1604,9 +1604,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1620,7 +1620,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -110.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -1630,9 +1630,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1646,7 +1646,7 @@
               "side": "under",
               "line": 47.0,
               "odds": -112.0,
-              "model_raw": 0.5675,
+              "model_raw": 0.5677,
               "model_prob": 0.5043,
               "market_prob": 0.5043,
               "fair_odds": -102,
@@ -1656,9 +1656,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Raw model Under 47: 56.7%.",
+                "Raw model Under 47: 56.8%.",
                 "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "v2 margin KC -2.8, total 44.65."
+                "v2 margin KC -2.8, total 44.64."
               ],
               "flags": [],
               "caution": [],
@@ -1672,169 +1672,6 @@
     }
   ],
   "props": [
-    {
-      "player": "Brock Purdy",
-      "player_id": "4361741",
-      "team": "San Francisco 49ers",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 15.5,
-      "projection": 18.97,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "13/20",
-        "all": "15/24"
-      },
-      "recent": [
-        15.0,
-        28.0,
-        10.0,
-        0.0,
-        21.0,
-        40.0,
-        5.0,
-        28.0,
-        6.0,
-        29.0
-      ],
-      "ladder": [
-        {
-          "line": 11.5,
-          "p_over": 0.677,
-          "fair_over": -210,
-          "fair_under": 210,
-          "L10": "6/10"
-        },
-        {
-          "line": 12.5,
-          "p_over": 0.659,
-          "fair_over": -193,
-          "fair_under": 193,
-          "L10": "6/10"
-        },
-        {
-          "line": 13.5,
-          "p_over": 0.64,
-          "fair_over": -178,
-          "fair_under": 178,
-          "L10": "6/10"
-        },
-        {
-          "line": 14.5,
-          "p_over": 0.621,
-          "fair_over": -164,
-          "fair_under": 164,
-          "L10": "6/10"
-        },
-        {
-          "line": 15.5,
-          "p_over": 0.572,
-          "fair_over": -134,
-          "fair_under": 134,
-          "L10": "5/10"
-        },
-        {
-          "line": 16.5,
-          "p_over": 0.552,
-          "fair_over": -123,
-          "fair_under": 123,
-          "L10": "5/10"
-        },
-        {
-          "line": 17.5,
-          "p_over": 0.531,
-          "fair_over": -113,
-          "fair_under": 113,
-          "L10": "5/10"
-        },
-        {
-          "line": 18.5,
-          "p_over": 0.51,
-          "fair_over": -104,
-          "fair_under": 104,
-          "L10": "5/10"
-        },
-        {
-          "line": 19.5,
-          "p_over": 0.489,
-          "fair_over": 105,
-          "fair_under": -105,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 13 games; added 11 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brock Purdy Over 15.5 rush_yds",
-            "side": "over",
-            "line": 15.5,
-            "odds": -117.0,
-            "model_raw": 0.5719,
-            "model_prob": 0.5412,
-            "market_prob": 0.5105,
-            "fair_odds": -118,
-            "edge": 0.0307,
-            "edge_at_price": 0.002,
-            "ev": 0.0038,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 15.5: 57.2% before shrink, this book's no-vig 51.1%.",
-              "Projection 18.97 (Normal(sd 12.3)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 15/24."
-            ],
-            "flags": [
-              "current season only 13 games; added 11 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 13 games; added 11 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -113 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Brock Purdy Under 15.5 rush_yds",
-            "side": "under",
-            "line": 15.5,
-            "odds": -107.0,
-            "model_raw": 0.4281,
-            "model_prob": 0.4588,
-            "market_prob": 0.4895,
-            "fair_odds": 118,
-            "edge": -0.0307,
-            "edge_at_price": -0.0581,
-            "ev": -0.1125,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 15.5: 42.8% before shrink, this book's no-vig 48.9%.",
-              "Projection 18.97 (Normal(sd 12.3)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 15/24."
-            ],
-            "flags": [
-              "current season only 13 games; added 11 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 13 games; added 11 from prior season (role/team may differ)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +122 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
     {
       "player": "Brock Purdy",
       "player_id": "4361741",
@@ -1999,165 +1836,163 @@
       }
     },
     {
-      "player": "Christian McCaffrey",
-      "player_id": "3117251",
+      "player": "Brock Purdy",
+      "player_id": "4361741",
       "team": "San Francisco 49ers",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
-      "line": 57.5,
-      "projection": 62.49,
+      "line": 17.5,
+      "projection": 18.97,
       "hit_rates": {
         "L5": "2/5",
-        "L10": "6/10",
-        "L20": "11/20",
-        "all": "15/29"
+        "L10": "5/10",
+        "L20": "13/20",
+        "all": "13/24"
       },
       "recent": [
-        39.0,
-        69.0,
-        95.0,
-        55.0,
-        49.0,
-        62.0,
-        68.0,
-        39.0,
-        64.0,
-        68.0
+        15.0,
+        28.0,
+        10.0,
+        0.0,
+        21.0,
+        40.0,
+        5.0,
+        28.0,
+        6.0,
+        29.0
       ],
       "ladder": [
         {
-          "line": 49.5,
-          "p_over": 0.75,
-          "fair_over": -301,
-          "fair_under": 301,
-          "L10": "7/10"
-        },
-        {
-          "line": 51.5,
-          "p_over": 0.726,
-          "fair_over": -265,
-          "fair_under": 265,
-          "L10": "7/10"
-        },
-        {
-          "line": 53.5,
-          "p_over": 0.699,
-          "fair_over": -232,
-          "fair_under": 232,
-          "L10": "7/10"
-        },
-        {
-          "line": 55.5,
-          "p_over": 0.641,
+          "line": 13.5,
+          "p_over": 0.64,
           "fair_over": -178,
           "fair_under": 178,
           "L10": "6/10"
         },
         {
-          "line": 57.5,
-          "p_over": 0.61,
-          "fair_over": -156,
-          "fair_under": 156,
+          "line": 14.5,
+          "p_over": 0.621,
+          "fair_over": -164,
+          "fair_under": 164,
           "L10": "6/10"
         },
         {
-          "line": 59.5,
-          "p_over": 0.578,
-          "fair_over": -137,
-          "fair_under": 137,
-          "L10": "6/10"
-        },
-        {
-          "line": 61.5,
-          "p_over": 0.546,
-          "fair_over": -120,
-          "fair_under": 120,
-          "L10": "6/10"
-        },
-        {
-          "line": 63.5,
-          "p_over": 0.483,
-          "fair_over": 107,
-          "fair_under": -107,
+          "line": 15.5,
+          "p_over": 0.572,
+          "fair_over": -134,
+          "fair_under": 134,
           "L10": "5/10"
         },
         {
-          "line": 65.5,
-          "p_over": 0.422,
-          "fair_over": 137,
-          "fair_under": -137,
+          "line": 16.5,
+          "p_over": 0.552,
+          "fair_over": -123,
+          "fair_under": 123,
+          "L10": "5/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.531,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "5/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.51,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "5/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.489,
+          "fair_over": 105,
+          "fair_under": -105,
+          "L10": "5/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.468,
+          "fair_over": 114,
+          "fair_under": -114,
+          "L10": "5/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.418,
+          "fair_over": 139,
+          "fair_under": -139,
           "L10": "4/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
       "flags": [
-        "current season only 14 games; added 15 from prior season (role/team may differ)"
+        "current season only 13 games; added 11 from prior season (role/team may differ)"
       ],
       "status": null,
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Christian McCaffrey Over 57.5 rush_yds",
+            "selection": "Brock Purdy Over 17.5 rush_yds",
             "side": "over",
-            "line": 57.5,
-            "odds": -115.0,
-            "model_raw": 0.6101,
-            "model_prob": 0.5582,
-            "market_prob": 0.5063,
-            "fair_odds": -126,
-            "edge": 0.0519,
-            "edge_at_price": 0.0233,
-            "ev": 0.0436,
+            "line": 17.5,
+            "odds": -108.0,
+            "model_raw": 0.5308,
+            "model_prob": 0.5112,
+            "market_prob": 0.4916,
+            "fair_odds": -105,
+            "edge": 0.0196,
+            "edge_at_price": -0.008,
+            "ev": -0.0155,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 57.5: 61.0% before shrink, this book's no-vig 50.6%.",
-              "Projection 62.49 (Normal(sd 15.7)).",
-              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 15/29."
+              "Model over 17.5: 53.1% before shrink, this book's no-vig 49.2%.",
+              "Projection 18.97 (Normal(sd 12.3)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 13/24."
             ],
             "flags": [
-              "current season only 14 games; added 15 from prior season (role/team may differ)"
+              "current season only 13 games; added 11 from prior season (role/team may differ)"
             ],
             "caution": [
-              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)",
-              "downgraded Medium -> Low",
-              "downgraded Medium -> Low"
+              "thin data: current season only 13 games; added 11 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -121 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at -100 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Christian McCaffrey Under 57.5 rush_yds",
+            "selection": "Brock Purdy Under 17.5 rush_yds",
             "side": "under",
-            "line": 57.5,
-            "odds": -109.0,
-            "model_raw": 0.3899,
-            "model_prob": 0.4418,
-            "market_prob": 0.4937,
-            "fair_odds": 126,
-            "edge": -0.0519,
-            "edge_at_price": -0.0797,
-            "ev": -0.1529,
+            "line": 17.5,
+            "odds": -116.0,
+            "model_raw": 0.4692,
+            "model_prob": 0.4888,
+            "market_prob": 0.5084,
+            "fair_odds": 105,
+            "edge": -0.0196,
+            "edge_at_price": -0.0482,
+            "ev": -0.0898,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 57.5: 39.0% before shrink, this book's no-vig 49.4%.",
-              "Projection 62.49 (Normal(sd 15.7)).",
-              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 15/29."
+              "Model under 17.5: 46.9% before shrink, this book's no-vig 50.8%.",
+              "Projection 18.97 (Normal(sd 12.3)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 13/24."
             ],
             "flags": [
-              "current season only 14 games; added 15 from prior season (role/team may differ)"
+              "current season only 13 games; added 11 from prior season (role/team may differ)"
             ],
             "caution": [
-              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+              "thin data: current season only 13 games; added 11 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +131 or better.",
+            "next_step": "Pass. Only interesting at +109 or better.",
             "proven": false
           }
         }
@@ -2283,6 +2118,171 @@
       "player": "Christian McCaffrey",
       "player_id": "3117251",
       "team": "San Francisco 49ers",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 58.5,
+      "projection": 62.49,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "6/10",
+        "L20": "11/20",
+        "all": "15/29"
+      },
+      "recent": [
+        39.0,
+        69.0,
+        95.0,
+        55.0,
+        49.0,
+        62.0,
+        68.0,
+        39.0,
+        64.0,
+        68.0
+      ],
+      "ladder": [
+        {
+          "line": 50.5,
+          "p_over": 0.738,
+          "fair_over": -282,
+          "fair_under": 282,
+          "L10": "7/10"
+        },
+        {
+          "line": 52.5,
+          "p_over": 0.713,
+          "fair_over": -248,
+          "fair_under": 248,
+          "L10": "7/10"
+        },
+        {
+          "line": 54.5,
+          "p_over": 0.685,
+          "fair_over": -217,
+          "fair_under": 217,
+          "L10": "7/10"
+        },
+        {
+          "line": 56.5,
+          "p_over": 0.626,
+          "fair_over": -167,
+          "fair_under": 167,
+          "L10": "6/10"
+        },
+        {
+          "line": 58.5,
+          "p_over": 0.594,
+          "fair_over": -146,
+          "fair_under": 146,
+          "L10": "6/10"
+        },
+        {
+          "line": 60.5,
+          "p_over": 0.562,
+          "fair_over": -128,
+          "fair_under": 128,
+          "L10": "6/10"
+        },
+        {
+          "line": 62.5,
+          "p_over": 0.5,
+          "fair_over": 100,
+          "fair_under": -100,
+          "L10": "5/10"
+        },
+        {
+          "line": 64.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "4/10"
+        },
+        {
+          "line": 66.5,
+          "p_over": 0.406,
+          "fair_over": 147,
+          "fair_under": -147,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 14 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Over 58.5 rush_yds",
+            "side": "over",
+            "line": 58.5,
+            "odds": -113.0,
+            "model_raw": 0.5943,
+            "model_prob": 0.5482,
+            "market_prob": 0.5021,
+            "fair_odds": -121,
+            "edge": 0.0461,
+            "edge_at_price": 0.0177,
+            "ev": 0.0333,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 58.5: 59.4% before shrink, this book's no-vig 50.2%.",
+              "Projection 62.49 (Normal(sd 15.7)).",
+              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 15/29."
+            ],
+            "flags": [
+              "current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -116 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Under 58.5 rush_yds",
+            "side": "under",
+            "line": 58.5,
+            "odds": -111.0,
+            "model_raw": 0.4057,
+            "model_prob": 0.4518,
+            "market_prob": 0.4979,
+            "fair_odds": 121,
+            "edge": -0.0461,
+            "edge_at_price": -0.0743,
+            "ev": -0.1412,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 58.5: 40.6% before shrink, this book's no-vig 49.8%.",
+              "Projection 62.49 (Normal(sd 15.7)).",
+              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 15/29."
+            ],
+            "flags": [
+              "current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +126 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Christian McCaffrey",
+      "player_id": "3117251",
+      "team": "San Francisco 49ers",
       "stat": "rec_yds",
       "stat_label": "Rec yds",
       "line": 40.5,
@@ -2382,18 +2382,18 @@
             "selection": "Christian McCaffrey Over 40.5 rec_yds",
             "side": "over",
             "line": 40.5,
-            "odds": -113.0,
+            "odds": -112.0,
             "model_raw": 0.5627,
-            "model_prob": 0.5324,
-            "market_prob": 0.5021,
-            "fair_odds": -114,
-            "edge": 0.0303,
-            "edge_at_price": 0.0019,
-            "ev": 0.0036,
+            "model_prob": 0.5313,
+            "market_prob": 0.5,
+            "fair_odds": -113,
+            "edge": 0.0313,
+            "edge_at_price": 0.003,
+            "ev": 0.0058,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 40.5: 56.3% before shrink, this book's no-vig 50.2%.",
+              "Model over 40.5: 56.3% before shrink, this book's no-vig 50.0%.",
               "Projection 51.59 (Normal(sd 45.4)).",
               "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 16/29."
             ],
@@ -2414,18 +2414,18 @@
             "selection": "Christian McCaffrey Under 40.5 rec_yds",
             "side": "under",
             "line": 40.5,
-            "odds": -111.0,
+            "odds": -112.0,
             "model_raw": 0.4373,
-            "model_prob": 0.4676,
-            "market_prob": 0.4979,
-            "fair_odds": 114,
-            "edge": -0.0303,
-            "edge_at_price": -0.0585,
-            "ev": -0.1111,
+            "model_prob": 0.4687,
+            "market_prob": 0.5,
+            "fair_odds": 113,
+            "edge": -0.0313,
+            "edge_at_price": -0.0597,
+            "ev": -0.1129,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 40.5: 43.7% before shrink, this book's no-vig 49.8%.",
+              "Model under 40.5: 43.7% before shrink, this book's no-vig 50.0%.",
               "Projection 51.59 (Normal(sd 45.4)).",
               "Hit rate over L5 2/5, L10 5/10, L20 9/20, all 16/29."
             ],
@@ -2437,167 +2437,6 @@
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +118 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Emmett Johnson",
-      "player_id": "4832955",
-      "team": "Kansas City Chiefs",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 12.5,
-      "projection": 32.95,
-      "hit_rates": {
-        "L5": "3/5",
-        "L10": "6/10",
-        "L20": "9/14",
-        "all": "9/14"
-      },
-      "recent": [
-        19.0,
-        4.0,
-        -2.0,
-        72.0,
-        105.0,
-        101.0,
-        34.0,
-        15.0,
-        0.0,
-        6.0
-      ],
-      "ladder": [
-        {
-          "line": 8.5,
-          "p_over": 0.68,
-          "fair_over": -212,
-          "fair_under": 212,
-          "L10": "6/10"
-        },
-        {
-          "line": 9.5,
-          "p_over": 0.674,
-          "fair_over": -207,
-          "fair_under": 207,
-          "L10": "6/10"
-        },
-        {
-          "line": 10.5,
-          "p_over": 0.669,
-          "fair_over": -202,
-          "fair_under": 202,
-          "L10": "6/10"
-        },
-        {
-          "line": 11.5,
-          "p_over": 0.663,
-          "fair_over": -197,
-          "fair_under": 197,
-          "L10": "6/10"
-        },
-        {
-          "line": 12.5,
-          "p_over": 0.657,
-          "fair_over": -192,
-          "fair_under": 192,
-          "L10": "6/10"
-        },
-        {
-          "line": 13.5,
-          "p_over": 0.652,
-          "fair_over": -187,
-          "fair_under": 187,
-          "L10": "6/10"
-        },
-        {
-          "line": 14.5,
-          "p_over": 0.646,
-          "fair_over": -182,
-          "fair_under": 182,
-          "L10": "6/10"
-        },
-        {
-          "line": 15.5,
-          "p_over": 0.611,
-          "fair_over": -157,
-          "fair_under": 157,
-          "L10": "5/10"
-        },
-        {
-          "line": 16.5,
-          "p_over": 0.605,
-          "fair_over": -153,
-          "fair_under": 153,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Emmett Johnson Over 12.5 rush_yds",
-            "side": "over",
-            "line": 12.5,
-            "odds": -105.0,
-            "model_raw": 0.6574,
-            "model_prob": 0.5882,
-            "market_prob": 0.4843,
-            "fair_odds": -143,
-            "edge": 0.1039,
-            "edge_at_price": 0.076,
-            "ev": 0.1483,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 12.5: 65.7% before shrink, this book's no-vig 48.4%.",
-              "Projection 32.95 (Normal(sd 39.6)).",
-              "Hit rate over L5 3/5, L10 6/10, L20 9/14, all 9/14."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (66% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (66% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -136 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Emmett Johnson Under 12.5 rush_yds",
-            "side": "under",
-            "line": 12.5,
-            "odds": -120.0,
-            "model_raw": 0.3426,
-            "model_prob": 0.4118,
-            "market_prob": 0.5157,
-            "fair_odds": 143,
-            "edge": -0.1039,
-            "edge_at_price": -0.1336,
-            "ev": -0.2449,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 12.5: 34.3% before shrink, this book's no-vig 51.6%.",
-              "Projection 32.95 (Normal(sd 39.6)).",
-              "Hit rate over L5 3/5, L10 6/10, L20 9/14, all 9/14."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (34% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (34% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +148 or better.",
             "proven": false
           }
         }
@@ -2685,18 +2524,18 @@
             "selection": "Emmett Johnson Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": 600.0,
+            "odds": 650.0,
             "model_raw": 0.443,
-            "model_prob": 0.2898,
-            "market_prob": 0.1367,
-            "fair_odds": 245,
-            "edge": 0.1532,
-            "edge_at_price": 0.147,
-            "ev": 1.029,
+            "model_prob": 0.2853,
+            "market_prob": 0.1276,
+            "fair_odds": 251,
+            "edge": 0.1577,
+            "edge_at_price": 0.152,
+            "ev": 1.1397,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 44.3% before shrink, this book's no-vig 13.7%.",
+              "Model over 0.5: 44.3% before shrink, this book's no-vig 12.8%.",
               "Projection 0.53 (Poisson).",
               "Hit rate over L5 2/5, L10 5/10, L20 5/14, all 5/14."
             ],
@@ -2704,13 +2543,174 @@
               "only one side's price given; market no-vig assumes a standard ~4.5% hold"
             ],
             "caution": [
-              "model far from market (44% vs 14%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (44% vs 13%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
-              "model far from market (44% vs 14%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (44% vs 13%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for +252 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for +258 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Emmett Johnson",
+      "player_id": "4832955",
+      "team": "Kansas City Chiefs",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 10.5,
+      "projection": 32.95,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "9/14",
+        "all": "9/14"
+      },
+      "recent": [
+        19.0,
+        4.0,
+        -2.0,
+        72.0,
+        105.0,
+        101.0,
+        34.0,
+        15.0,
+        0.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 6.5,
+          "p_over": 0.69,
+          "fair_over": -223,
+          "fair_under": 223,
+          "L10": "6/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.685,
+          "fair_over": -218,
+          "fair_under": 218,
+          "L10": "6/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.68,
+          "fair_over": -212,
+          "fair_under": 212,
+          "L10": "6/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.674,
+          "fair_over": -207,
+          "fair_under": 207,
+          "L10": "6/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.669,
+          "fair_over": -202,
+          "fair_under": 202,
+          "L10": "6/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.663,
+          "fair_over": -197,
+          "fair_under": 197,
+          "L10": "6/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.657,
+          "fair_over": -192,
+          "fair_under": 192,
+          "L10": "6/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.652,
+          "fair_over": -187,
+          "fair_under": 187,
+          "L10": "6/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.646,
+          "fair_over": -182,
+          "fair_under": 182,
+          "L10": "6/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Emmett Johnson Over 10.5 rush_yds",
+            "side": "over",
+            "line": 10.5,
+            "odds": -120.0,
+            "model_raw": 0.6687,
+            "model_prob": 0.6075,
+            "market_prob": 0.5157,
+            "fair_odds": -155,
+            "edge": 0.0918,
+            "edge_at_price": 0.0621,
+            "ev": 0.1138,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 10.5: 66.9% before shrink, this book's no-vig 51.6%.",
+              "Projection 32.95 (Normal(sd 39.6)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 9/14, all 9/14."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (67% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (67% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -147 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Emmett Johnson Under 10.5 rush_yds",
+            "side": "under",
+            "line": 10.5,
+            "odds": -105.0,
+            "model_raw": 0.3313,
+            "model_prob": 0.3925,
+            "market_prob": 0.4843,
+            "fair_odds": 155,
+            "edge": -0.0918,
+            "edge_at_price": -0.1197,
+            "ev": -0.2337,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 10.5: 33.1% before shrink, this book's no-vig 48.4%.",
+              "Projection 32.95 (Normal(sd 39.6)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 9/14, all 9/14."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (33% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +160 or better.",
             "proven": false
           }
         }
@@ -2722,13 +2722,13 @@
       "team": "Kansas City Chiefs",
       "stat": "rec_yds",
       "stat_label": "Rec yds",
-      "line": 10.5,
+      "line": 9.5,
       "projection": 31.08,
       "hit_rates": {
         "L5": "3/5",
         "L10": "7/10",
-        "L20": "9/14",
-        "all": "9/14"
+        "L20": "10/14",
+        "all": "10/14"
       },
       "recent": [
         0.0,
@@ -2743,6 +2743,13 @@
         18.0
       ],
       "ladder": [
+        {
+          "line": 5.5,
+          "p_over": 0.721,
+          "fair_over": -259,
+          "fair_under": 259,
+          "L10": "7/10"
+        },
         {
           "line": 6.5,
           "p_over": 0.716,
@@ -2798,13 +2805,6 @@
           "fair_over": -208,
           "fair_under": 208,
           "L10": "7/10"
-        },
-        {
-          "line": 14.5,
-          "p_over": 0.669,
-          "fair_over": -202,
-          "fair_under": 202,
-          "L10": "7/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2814,227 +2814,64 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Emmett Johnson Over 10.5 rec_yds",
+            "selection": "Emmett Johnson Over 9.5 rec_yds",
             "side": "over",
-            "line": 10.5,
-            "odds": -110.0,
-            "model_raw": 0.693,
-            "model_prob": 0.6141,
-            "market_prob": 0.4958,
-            "fair_odds": -159,
-            "edge": 0.1183,
-            "edge_at_price": 0.0903,
-            "ev": 0.1724,
+            "line": 9.5,
+            "odds": -107.0,
+            "model_raw": 0.6989,
+            "model_prob": 0.6151,
+            "market_prob": 0.4895,
+            "fair_odds": -160,
+            "edge": 0.1257,
+            "edge_at_price": 0.0982,
+            "ev": 0.19,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 10.5: 69.3% before shrink, this book's no-vig 49.6%.",
+              "Model over 9.5: 69.9% before shrink, this book's no-vig 48.9%.",
               "Projection 31.08 (Normal(sd 37.7)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 9/14, all 9/14."
+              "Hit rate over L5 3/5, L10 7/10, L20 10/14, all 10/14."
             ],
             "flags": [],
             "caution": [
-              "model far from market (69% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (70% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded High -> Medium",
-              "model far from market (69% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (70% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded High -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -151 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -152 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Emmett Johnson Under 10.5 rec_yds",
+            "selection": "Emmett Johnson Under 9.5 rec_yds",
             "side": "under",
-            "line": 10.5,
-            "odds": -114.0,
-            "model_raw": 0.307,
-            "model_prob": 0.3859,
-            "market_prob": 0.5042,
-            "fair_odds": 159,
-            "edge": -0.1183,
-            "edge_at_price": -0.1468,
-            "ev": -0.2756,
+            "line": 9.5,
+            "odds": -117.0,
+            "model_raw": 0.3011,
+            "model_prob": 0.3849,
+            "market_prob": 0.5105,
+            "fair_odds": 160,
+            "edge": -0.1257,
+            "edge_at_price": -0.1543,
+            "ev": -0.2862,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 10.5: 30.7% before shrink, this book's no-vig 50.4%.",
+              "Model under 9.5: 30.1% before shrink, this book's no-vig 51.1%.",
               "Projection 31.08 (Normal(sd 37.7)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 9/14, all 9/14."
+              "Hit rate over L5 3/5, L10 7/10, L20 10/14, all 10/14."
             ],
             "flags": [],
             "caution": [
-              "model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (31% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (30% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (30% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +164 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Kenneth Walker III",
-      "player_id": "4567048",
-      "team": "Kansas City Chiefs",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 79.5,
-      "projection": 88.38,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "10/20",
-        "all": "10/26"
-      },
-      "recent": [
-        113.0,
-        59.0,
-        60.0,
-        102.0,
-        69.0,
-        36.0,
-        128.0,
-        177.0,
-        70.0,
-        117.0
-      ],
-      "ladder": [
-        {
-          "line": 71.5,
-          "p_over": 0.606,
-          "fair_over": -154,
-          "fair_under": 154,
-          "L10": "5/10"
-        },
-        {
-          "line": 73.5,
-          "p_over": 0.594,
-          "fair_over": -147,
-          "fair_under": 147,
-          "L10": "5/10"
-        },
-        {
-          "line": 75.5,
-          "p_over": 0.582,
-          "fair_over": -139,
-          "fair_under": 139,
-          "L10": "5/10"
-        },
-        {
-          "line": 77.5,
-          "p_over": 0.57,
-          "fair_over": -132,
-          "fair_under": 132,
-          "L10": "5/10"
-        },
-        {
-          "line": 79.5,
-          "p_over": 0.557,
-          "fair_over": -126,
-          "fair_under": 126,
-          "L10": "5/10"
-        },
-        {
-          "line": 81.5,
-          "p_over": 0.544,
-          "fair_over": -120,
-          "fair_under": 120,
-          "L10": "5/10"
-        },
-        {
-          "line": 83.5,
-          "p_over": 0.532,
-          "fair_over": -114,
-          "fair_under": 114,
-          "L10": "5/10"
-        },
-        {
-          "line": 85.5,
-          "p_over": 0.519,
-          "fair_over": -108,
-          "fair_under": 108,
-          "L10": "5/10"
-        },
-        {
-          "line": 87.5,
-          "p_over": 0.506,
-          "fair_over": -102,
-          "fair_under": 102,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 11 games; added 15 from prior season (role/team may differ)"
-      ],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Kenneth Walker III Over 79.5 rush_yds",
-            "side": "over",
-            "line": 79.5,
-            "odds": -112.0,
-            "model_raw": 0.5572,
-            "model_prob": 0.5286,
-            "market_prob": 0.5,
-            "fair_odds": -112,
-            "edge": 0.0286,
-            "edge_at_price": 0.0003,
-            "ev": 0.0006,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model over 79.5: 55.7% before shrink, this book's no-vig 50.0%.",
-              "Projection 88.38 (Normal(sd 39.9)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 10/26."
-            ],
-            "flags": [
-              "current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -108 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Kenneth Walker III Under 79.5 rush_yds",
-            "side": "under",
-            "line": 79.5,
-            "odds": -112.0,
-            "model_raw": 0.4428,
-            "model_prob": 0.4714,
-            "market_prob": 0.5,
-            "fair_odds": 112,
-            "edge": -0.0286,
-            "edge_at_price": -0.0569,
-            "ev": -0.1077,
-            "tier": "Low",
-            "data_quality": "Medium",
-            "reasons": [
-              "Model under 79.5: 44.3% before shrink, this book's no-vig 50.0%.",
-              "Projection 88.38 (Normal(sd 39.9)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 10/26."
-            ],
-            "flags": [
-              "current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +116 or better.",
+            "next_step": "Pass. Only interesting at +165 or better.",
             "proven": false
           }
         }
@@ -3156,6 +2993,169 @@
       "player": "Kenneth Walker III",
       "player_id": "4567048",
       "team": "Kansas City Chiefs",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 79.5,
+      "projection": 88.38,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "10/26"
+      },
+      "recent": [
+        113.0,
+        59.0,
+        60.0,
+        102.0,
+        69.0,
+        36.0,
+        128.0,
+        177.0,
+        70.0,
+        117.0
+      ],
+      "ladder": [
+        {
+          "line": 71.5,
+          "p_over": 0.606,
+          "fair_over": -154,
+          "fair_under": 154,
+          "L10": "5/10"
+        },
+        {
+          "line": 73.5,
+          "p_over": 0.594,
+          "fair_over": -147,
+          "fair_under": 147,
+          "L10": "5/10"
+        },
+        {
+          "line": 75.5,
+          "p_over": 0.582,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "5/10"
+        },
+        {
+          "line": 77.5,
+          "p_over": 0.57,
+          "fair_over": -132,
+          "fair_under": 132,
+          "L10": "5/10"
+        },
+        {
+          "line": 79.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "5/10"
+        },
+        {
+          "line": 81.5,
+          "p_over": 0.544,
+          "fair_over": -120,
+          "fair_under": 120,
+          "L10": "5/10"
+        },
+        {
+          "line": 83.5,
+          "p_over": 0.532,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "5/10"
+        },
+        {
+          "line": 85.5,
+          "p_over": 0.519,
+          "fair_over": -108,
+          "fair_under": 108,
+          "L10": "5/10"
+        },
+        {
+          "line": 87.5,
+          "p_over": 0.506,
+          "fair_over": -102,
+          "fair_under": 102,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 11 games; added 15 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Kenneth Walker III Over 79.5 rush_yds",
+            "side": "over",
+            "line": 79.5,
+            "odds": -114.0,
+            "model_raw": 0.5572,
+            "model_prob": 0.5307,
+            "market_prob": 0.5042,
+            "fair_odds": -113,
+            "edge": 0.0265,
+            "edge_at_price": -0.002,
+            "ev": -0.0038,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 79.5: 55.7% before shrink, this book's no-vig 50.4%.",
+              "Projection 88.38 (Normal(sd 39.9)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 10/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -108 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Kenneth Walker III Under 79.5 rush_yds",
+            "side": "under",
+            "line": 79.5,
+            "odds": -110.0,
+            "model_raw": 0.4428,
+            "model_prob": 0.4693,
+            "market_prob": 0.4958,
+            "fair_odds": 113,
+            "edge": -0.0265,
+            "edge_at_price": -0.0545,
+            "ev": -0.1041,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 79.5: 44.3% before shrink, this book's no-vig 49.6%.",
+              "Projection 88.38 (Normal(sd 39.9)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 10/26."
+            ],
+            "flags": [
+              "current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +117 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Kenneth Walker III",
+      "player_id": "4567048",
+      "team": "Kansas City Chiefs",
       "stat": "rec_yds",
       "stat_label": "Rec yds",
       "line": 16.5,
@@ -3255,18 +3255,18 @@
             "selection": "Kenneth Walker III Over 16.5 rec_yds",
             "side": "over",
             "line": 16.5,
-            "odds": -117.0,
+            "odds": -111.0,
             "model_raw": 0.5401,
-            "model_prob": 0.5253,
-            "market_prob": 0.5105,
-            "fair_odds": -111,
-            "edge": 0.0148,
-            "edge_at_price": -0.0139,
-            "ev": -0.0257,
+            "model_prob": 0.519,
+            "market_prob": 0.4979,
+            "fair_odds": -108,
+            "edge": 0.0211,
+            "edge_at_price": -0.0071,
+            "ev": -0.0134,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 16.5: 54.0% before shrink, this book's no-vig 51.1%.",
+              "Model over 16.5: 54.0% before shrink, this book's no-vig 49.8%.",
               "Projection 21.53 (Normal(sd 18.6)).",
               "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 14/26."
             ],
@@ -3277,7 +3277,7 @@
               "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -106 or better.",
+            "next_step": "Pass. Only interesting at -104 or better.",
             "proven": false
           }
         },
@@ -3287,18 +3287,18 @@
             "selection": "Kenneth Walker III Under 16.5 rec_yds",
             "side": "under",
             "line": 16.5,
-            "odds": -107.0,
+            "odds": -113.0,
             "model_raw": 0.4599,
-            "model_prob": 0.4747,
-            "market_prob": 0.4895,
-            "fair_odds": 111,
-            "edge": -0.0148,
-            "edge_at_price": -0.0422,
-            "ev": -0.0817,
+            "model_prob": 0.481,
+            "market_prob": 0.5021,
+            "fair_odds": 108,
+            "edge": -0.0211,
+            "edge_at_price": -0.0495,
+            "ev": -0.0933,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 16.5: 46.0% before shrink, this book's no-vig 48.9%.",
+              "Model under 16.5: 46.0% before shrink, this book's no-vig 50.2%.",
               "Projection 21.53 (Normal(sd 18.6)).",
               "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 14/26."
             ],
@@ -3309,7 +3309,7 @@
               "thin data: current season only 11 games; added 15 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +115 or better.",
+            "next_step": "Pass. Only interesting at +112 or better.",
             "proven": false
           }
         }
