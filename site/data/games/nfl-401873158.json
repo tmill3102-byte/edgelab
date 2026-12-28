@@ -19,23 +19,37 @@
   "away": {
     "abbr": "KC",
     "name": "Kansas City Chiefs",
-    "record": "9-5",
+    "record": "10-5",
     "id": "12"
   },
   "score": null,
   "analyzed": true,
-  "odds_feed": "none",
-  "books": [],
+  "odds_feed": "espn",
+  "books": [
+    "draftkings"
+  ],
   "event_urls": {
     "draftkings": "https://sportsbook.draftkings.com/event/34118150"
   },
-  "lines": {},
+  "lines": {
+    "draftkings": {
+      "ml_home": 315.0,
+      "ml_away": -398.0,
+      "total": 44.5,
+      "over_odds": -108.0,
+      "under_odds": -111.0,
+      "spread_home": 7.5,
+      "spread_home_odds": -109.0,
+      "spread_away": -7.5,
+      "spread_away_odds": -110.0
+    }
+  },
   "badge": null,
-  "model_summary": "Margin LAC -8.5 \u00b7 total 37.9",
+  "model_summary": "Margin LAC -10.0 \u00b7 total 36.7",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: LAC 23.4% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
-    "v2 ratings: margin LAC -8.5, total 37.9; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "ESPN matchup predictor: LAC 22.6% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin LAC -10.0, total 36.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -72,6 +86,12 @@
     ],
     "away": [
       {
+        "name": "Jadon Canady",
+        "status": "Questionable",
+        "pos": "CB",
+        "key": false
+      },
+      {
         "name": "Garrett Nussmeier",
         "status": "Out",
         "pos": "QB",
@@ -94,19 +114,245 @@
         "status": "Out",
         "pos": "DT",
         "key": false
-      },
-      {
-        "name": "Marcus Harris",
-        "status": "Out",
-        "pos": "DT",
-        "key": false
       }
     ]
   },
   "form": {
     "home": "L5 LLWLW",
-    "away": "L5 WLWLL"
+    "away": "L5 LWLLW"
   },
-  "markets": [],
+  "markets": [
+    {
+      "market": "ML",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "LAC ML",
+              "side": "home",
+              "line": null,
+              "odds": 315.0,
+              "model_raw": 0.2303,
+              "model_prob": 0.2317,
+              "market_prob": 0.2317,
+              "fair_odds": 332,
+              "edge": -0.0,
+              "edge_at_price": -0.0093,
+              "ev": -0.0386,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model LAC win 23.0% vs market no-vig 23.2%.",
+                "v2 projected margin LAC -10.0 (ratings LAC -5.0, KC +6.4, home edge 1.5); raw model 23.0%.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "LAC key player(s) out: Jake Browning (not in the rating; the market has usually priced this)",
+                "KC key player(s) out: Garrett Nussmeier (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: price drifted against this side (-125 -> +315)",
+                "injury: Jake Browning out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Market makes LAC 23%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +340 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "KC ML",
+              "side": "away",
+              "line": null,
+              "odds": -398.0,
+              "model_raw": 0.7697,
+              "model_prob": 0.7683,
+              "market_prob": 0.7683,
+              "fair_odds": -332,
+              "edge": 0.0,
+              "edge_at_price": -0.0309,
+              "ev": -0.0386,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model KC win 77.0% vs market no-vig 76.8%.",
+                "v2 projected margin LAC -10.0 (ratings LAC -5.0, KC +6.4, home edge 1.5); raw model 77.0%.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "LAC key player(s) out: Jake Browning (not in the rating; the market has usually priced this)",
+                "KC key player(s) out: Garrett Nussmeier (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury: Garrett Nussmeier out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Market makes KC 77%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -305 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Spread",
+      "sides": [
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "LAC +7.5",
+              "side": "home",
+              "line": 7.5,
+              "odds": -109.0,
+              "model_raw": 0.4277,
+              "model_prob": 0.4989,
+              "market_prob": 0.4989,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0226,
+              "ev": -0.0434,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model LAC +7.5 covers 42.8% vs market 49.9%.",
+                "Projected margin LAC -10.0 vs line LAC +7.5.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "LAC key player(s) out: Jake Browning (not in the rating; the market has usually priced this)",
+                "KC key player(s) out: Garrett Nussmeier (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury: Jake Browning out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "KC -7.5",
+              "side": "away",
+              "line": -7.5,
+              "odds": -110.0,
+              "model_raw": 0.5723,
+              "model_prob": 0.5011,
+              "market_prob": 0.5011,
+              "fair_odds": -100,
+              "edge": 0.0,
+              "edge_at_price": -0.0227,
+              "ev": -0.0434,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model KC -7.5 covers 57.2% vs market 50.1%.",
+                "Projected margin LAC -10.0 vs line LAC +7.5.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "LAC key player(s) out: Jake Browning (not in the rating; the market has usually priced this)",
+                "KC key player(s) out: Garrett Nussmeier (not in the rating; the market has usually priced this)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: spread moved against this side (+1.5 -> -7.5)",
+                "injury: Garrett Nussmeier out for this side and the rating doesn't know it"
+              ],
+              "case_against": "Margin s.d. is ~13.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "market": "Total",
+      "sides": [
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 44.5",
+              "side": "over",
+              "line": 44.5,
+              "odds": -108.0,
+              "model_raw": 0.2869,
+              "model_prob": 0.4967,
+              "market_prob": 0.4967,
+              "fair_odds": 101,
+              "edge": 0.0,
+              "edge_at_price": -0.0225,
+              "ev": -0.0433,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model over 44.5: 28.7% vs market 49.7%.",
+                "Projected total 36.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 45.5 -> 44.5.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (29% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: market moved against the over (45.5 -> 44.5)"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +105 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 44.5",
+              "side": "under",
+              "line": 44.5,
+              "odds": -111.0,
+              "model_raw": 0.7131,
+              "model_prob": 0.5033,
+              "market_prob": 0.5033,
+              "fair_odds": -101,
+              "edge": 0.0,
+              "edge_at_price": -0.0228,
+              "ev": -0.0433,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model under 44.5: 71.3% vs market 50.3%.",
+                "Projected total 36.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 45.5 -> 44.5.",
+                "KC L5 LWLLW (MOV 7.3), LAC L5 LLWLW (MOV -7.7)",
+                "Backtest: the model showed no out-of-sample edge over the market for NFL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (71% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+              ],
+              "flags": [],
+              "caution": [
+                "line move: total already moved toward under (45.5 -> 44.5); value may be gone"
+              ],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": false
+            }
+          }
+        }
+      ]
+    }
+  ],
   "props": []
 }
