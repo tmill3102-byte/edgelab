@@ -33,22 +33,22 @@
   },
   "lines": {
     "draftkings": {
-      "total": 227.5,
-      "under_odds": -106.0,
-      "over_odds": -114.0,
-      "ml_home": 275.0,
-      "ml_away": -343.0,
-      "spread_home": 8.5,
-      "spread_home_odds": -108.0,
-      "spread_away": -8.5,
-      "spread_away_odds": -112.0
+      "ml_home": 313.0,
+      "ml_away": -396.0,
+      "total": 228.5,
+      "under_odds": -107.0,
+      "over_odds": -113.0,
+      "spread_home": 9.5,
+      "spread_home_odds": -112.0,
+      "spread_away": -9.5,
+      "spread_away_odds": -108.0
     }
   },
   "badge": null,
   "model_summary": "Margin SAC -6.8 \u00b7 total 223.3",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: SAC 22.6% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: SAC 26.0% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin SAC -6.8, total 223.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -73,6 +73,12 @@
       }
     ],
     "away": [
+      {
+        "name": "Jaylen Brown",
+        "status": "Day-To-Day",
+        "pos": "G",
+        "key": false
+      },
       {
         "name": "Joel Embiid",
         "status": "Day-To-Day",
@@ -109,27 +115,29 @@
               "selection": "SAC ML",
               "side": "home",
               "line": null,
-              "odds": 275.0,
+              "odds": 313.0,
               "model_raw": 0.2924,
-              "model_prob": 0.2611,
-              "market_prob": 0.2562,
-              "fair_odds": 283,
-              "edge": 0.0049,
-              "edge_at_price": -0.0056,
-              "ev": -0.021,
+              "model_prob": 0.2405,
+              "market_prob": 0.2327,
+              "fair_odds": 316,
+              "edge": 0.0078,
+              "edge_at_price": -0.0016,
+              "ev": -0.0066,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model SAC win 29.2% vs market no-vig 25.6%.",
+                "Model SAC win 29.2% vs market no-vig 23.3%.",
                 "v2 projected margin SAC -6.8 (ratings SAC -9.4, PHI -1.0, home edge 1.5); raw model 29.2%.",
                 "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
                 "pace: projected total +0.0 vs these teams' rating-only total (recent shot volume)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
               ],
               "flags": [],
-              "caution": [],
-              "case_against": "Market makes SAC 26%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
-              "next_step": "Pass. Only interesting at +291 or better.",
+              "caution": [
+                "line move: price drifted against this side (+267 -> +313)"
+              ],
+              "case_against": "Market makes SAC 23%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +324 or better.",
               "proven": true
             }
           }
@@ -142,18 +150,18 @@
               "selection": "PHI ML",
               "side": "away",
               "line": null,
-              "odds": -343.0,
+              "odds": -396.0,
               "model_raw": 0.7076,
-              "model_prob": 0.7389,
-              "market_prob": 0.7438,
-              "fair_odds": -283,
-              "edge": -0.0049,
-              "edge_at_price": -0.0353,
-              "ev": -0.0456,
+              "model_prob": 0.7595,
+              "market_prob": 0.7673,
+              "fair_odds": -316,
+              "edge": -0.0078,
+              "edge_at_price": -0.0389,
+              "ev": -0.0487,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model PHI win 70.8% vs market no-vig 74.4%.",
+                "Model PHI win 70.8% vs market no-vig 76.7%.",
                 "v2 projected margin SAC -6.8 (ratings SAC -9.4, PHI -1.0, home edge 1.5); raw model 70.8%.",
                 "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
                 "pace: projected total +0.0 vs these teams' rating-only total (recent shot volume)",
@@ -163,8 +171,8 @@
               "caution": [
                 "injury news: key player status uncertain - Joel Embiid (Day-To-Day), LeBron James (Day-To-Day)"
               ],
-              "case_against": "Market makes PHI 74%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
-              "next_step": "Pass. Only interesting at -263 or better.",
+              "case_against": "Market makes PHI 77%; books see lineup/goalie/motivation info this model doesn't, and heavy favorites risk a lot to win a little; one upset erases several wins.",
+              "next_step": "Pass. Only interesting at -292 or better.",
               "proven": true
             }
           }
@@ -179,44 +187,11 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "SAC +8.5",
+              "selection": "SAC +9.5",
               "side": "home",
-              "line": 8.5,
-              "odds": -108.0,
-              "model_raw": 0.5532,
-              "model_prob": 0.4957,
-              "market_prob": 0.4957,
-              "fair_odds": 102,
-              "edge": 0.0,
-              "edge_at_price": -0.0236,
-              "ev": -0.0454,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model SAC +8.5 covers 55.3% vs market 49.6%.",
-                "Projected margin SAC -6.8 vs line SAC +8.5.",
-                "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
-                "pace: projected total +0.0 vs these teams' rating-only total (recent shot volume)",
-                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +106 or better.",
-              "proven": false
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "PHI -8.5",
-              "side": "away",
-              "line": -8.5,
+              "line": 9.5,
               "odds": -112.0,
-              "model_raw": 0.4468,
+              "model_raw": 0.5846,
               "model_prob": 0.5043,
               "market_prob": 0.5043,
               "fair_odds": -102,
@@ -226,18 +201,52 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model PHI -8.5 covers 44.7% vs market 50.4%.",
-                "Projected margin SAC -6.8 vs line SAC +8.5.",
+                "Model SAC +9.5 covers 58.5% vs market 50.4%.",
+                "Projected margin SAC -6.8 vs line SAC +9.5.",
+                "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
+                "pace: projected total +0.0 vs these teams' rating-only total (recent shot volume)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "PHI -9.5",
+              "side": "away",
+              "line": -9.5,
+              "odds": -108.0,
+              "model_raw": 0.4154,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model PHI -9.5 covers 41.5% vs market 49.6%.",
+                "Projected margin SAC -6.8 vs line SAC +9.5.",
                 "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
                 "pace: projected total +0.0 vs these teams' rating-only total (recent shot volume)",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
               "caution": [
-                "injury news: key player status uncertain - Joel Embiid (Day-To-Day), LeBron James (Day-To-Day)"
+                "injury news: key player status uncertain - Joel Embiid (Day-To-Day), LeBron James (Day-To-Day)",
+                "line move: spread moved against this side (-8.5 -> -9.5)"
               ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at +106 or better.",
               "proven": false
             }
           }
@@ -252,31 +261,31 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 227.5",
+              "selection": "Under 228.5",
               "side": "under",
-              "line": 227.5,
-              "odds": -106.0,
-              "model_raw": 0.5856,
-              "model_prob": 0.5075,
-              "market_prob": 0.4913,
-              "fair_odds": -103,
-              "edge": 0.0162,
-              "edge_at_price": -0.0071,
-              "ev": -0.0137,
+              "line": 228.5,
+              "odds": -107.0,
+              "model_raw": 0.6056,
+              "model_prob": 0.5128,
+              "market_prob": 0.4935,
+              "fair_odds": -105,
+              "edge": 0.0193,
+              "edge_at_price": -0.0041,
+              "ev": -0.0079,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 227.5: 58.6% vs market 49.1%.",
-                "Projected total 223.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 226.5 -> 227.5.",
+                "Model under 228.5: 60.6% vs market 49.4%.",
+                "Projected total 223.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 226.5 -> 228.5.",
                 "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
               "caution": [
-                "line move: market moved against the under (226.5 -> 227.5)"
+                "line move: market moved against the under (226.5 -> 228.5)"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +101 or better.",
+              "next_step": "Pass. Only interesting at -101 or better.",
               "proven": true
             }
           }
@@ -286,31 +295,31 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 227.5",
+              "selection": "Over 228.5",
               "side": "over",
-              "line": 227.5,
-              "odds": -114.0,
-              "model_raw": 0.4144,
-              "model_prob": 0.4925,
-              "market_prob": 0.5087,
-              "fair_odds": 103,
-              "edge": -0.0162,
-              "edge_at_price": -0.0402,
-              "ev": -0.0755,
+              "line": 228.5,
+              "odds": -113.0,
+              "model_raw": 0.3944,
+              "model_prob": 0.4872,
+              "market_prob": 0.5065,
+              "fair_odds": 105,
+              "edge": -0.0193,
+              "edge_at_price": -0.0434,
+              "ev": -0.0817,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 227.5: 41.4% vs market 50.9%.",
-                "Projected total 223.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 226.5 -> 227.5.",
+                "Model over 228.5: 39.4% vs market 50.6%.",
+                "Projected total 223.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 226.5 -> 228.5.",
                 "PHI L5 WLLWW (MOV -1.2), SAC L5 WLLLL (MOV -11.7)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
               "caution": [
-                "line move: total already moved toward over (226.5 -> 227.5); value may be gone"
+                "line move: total already moved toward over (226.5 -> 228.5); value may be gone"
               ],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
-              "next_step": "Pass. Only interesting at +107 or better.",
+              "next_step": "Pass. Only interesting at +109 or better.",
               "proven": true
             }
           }
@@ -318,5 +327,2474 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Darius Acuff Jr.",
+      "player_id": "5142620",
+      "team": "Sacramento Kings",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 3.11,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "16/30"
+      },
+      "recent": [
+        4.0,
+        6.0,
+        2.0,
+        2.0,
+        1.0,
+        0.0,
+        7.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.913,
+          "fair_over": -1044,
+          "fair_under": 1044,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.903,
+          "fair_over": -926,
+          "fair_under": 926,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.793,
+          "fair_over": -383,
+          "fair_under": 383,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.731,
+          "fair_over": -272,
+          "fair_under": 272,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.565,
+          "fair_over": -130,
+          "fair_under": 130,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.49,
+          "fair_over": 104,
+          "fair_under": -104,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.42,
+          "fair_over": 138,
+          "fair_under": -138,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.276,
+          "fair_over": 262,
+          "fair_under": -262,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.219,
+          "fair_over": 356,
+          "fair_under": -356,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": -129.0,
+            "model_raw": 0.5652,
+            "model_prob": 0.55,
+            "market_prob": 0.5273,
+            "fair_odds": -122,
+            "edge": 0.0227,
+            "edge_at_price": -0.0133,
+            "ev": -0.0236,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 56.5% before shrink, this book's no-vig 52.7%.",
+              "Projection 3.11 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 16/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -117 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -102.0,
+            "model_raw": 0.4348,
+            "model_prob": 0.45,
+            "market_prob": 0.4727,
+            "fair_odds": 122,
+            "edge": -0.0227,
+            "edge_at_price": -0.055,
+            "ev": -0.1089,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 43.5% before shrink, this book's no-vig 47.3%.",
+              "Projection 3.11 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 16/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +127 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Darius Acuff Jr.",
+      "player_id": "5142620",
+      "team": "Sacramento Kings",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 7.5,
+      "projection": 7.26,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "3/10",
+        "L20": "6/20",
+        "all": "10/30"
+      },
+      "recent": [
+        5.0,
+        11.0,
+        6.0,
+        12.0,
+        11.0,
+        7.0,
+        5.0,
+        7.0,
+        5.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 5.5,
+          "p_over": 0.679,
+          "fair_over": -212,
+          "fair_under": 212,
+          "L10": "6/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.637,
+          "fair_over": -176,
+          "fair_under": 176,
+          "L10": "5/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "5/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.476,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "3/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.403,
+          "fair_over": 148,
+          "fair_under": -148,
+          "L10": "3/10"
+        },
+        {
+          "line": 8.0,
+          "p_over": 0.346,
+          "fair_over": 189,
+          "fair_under": -189,
+          "L10": "3/10"
+        },
+        {
+          "line": 8.5,
+          "p_over": 0.315,
+          "fair_over": 217,
+          "fair_under": -217,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.26,
+          "fair_over": 284,
+          "fair_under": -284,
+          "L10": "3/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.245,
+          "fair_over": 309,
+          "fair_under": -309,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Over 7.5 ast",
+            "side": "over",
+            "line": 7.5,
+            "odds": 109.0,
+            "model_raw": 0.4026,
+            "model_prob": 0.4207,
+            "market_prob": 0.4477,
+            "fair_odds": 138,
+            "edge": -0.0271,
+            "edge_at_price": -0.0578,
+            "ev": -0.1208,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 7.5: 40.3% before shrink, this book's no-vig 44.8%.",
+              "Projection 7.26 (Poisson).",
+              "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 10/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +142 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Under 7.5 ast",
+            "side": "under",
+            "line": 7.5,
+            "odds": -144.0,
+            "model_raw": 0.5974,
+            "model_prob": 0.5793,
+            "market_prob": 0.5523,
+            "fair_odds": -138,
+            "edge": 0.0271,
+            "edge_at_price": -0.0108,
+            "ev": -0.0183,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 7.5: 59.7% before shrink, this book's no-vig 55.2%.",
+              "Projection 7.26 (Poisson).",
+              "Hit rate over L5 3/5, L10 3/10, L20 6/20, all 10/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -131 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Darius Acuff Jr.",
+      "player_id": "5142620",
+      "team": "Sacramento Kings",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 23.5,
+      "projection": 24.82,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "15/30"
+      },
+      "recent": [
+        37.0,
+        28.0,
+        17.0,
+        25.0,
+        20.0,
+        10.0,
+        36.0,
+        29.0,
+        22.0,
+        23.0
+      ],
+      "ladder": [
+        {
+          "line": 19.5,
+          "p_over": 0.751,
+          "fair_over": -301,
+          "fair_under": 301,
+          "L10": "8/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.694,
+          "fair_over": -227,
+          "fair_under": 227,
+          "L10": "7/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.665,
+          "fair_over": -198,
+          "fair_under": 198,
+          "L10": "7/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.605,
+          "fair_over": -153,
+          "fair_under": 153,
+          "L10": "6/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.543,
+          "fair_over": -119,
+          "fair_under": 119,
+          "L10": "5/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.511,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "5/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.448,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "4/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.416,
+          "fair_over": 141,
+          "fair_under": -141,
+          "L10": "4/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.384,
+          "fair_over": 160,
+          "fair_under": -160,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Over 23.5 pts",
+            "side": "over",
+            "line": 23.5,
+            "odds": -120.0,
+            "model_raw": 0.5434,
+            "model_prob": 0.5319,
+            "market_prob": 0.5146,
+            "fair_odds": -114,
+            "edge": 0.0173,
+            "edge_at_price": -0.0136,
+            "ev": -0.0249,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 23.5: 54.3% before shrink, this book's no-vig 51.5%.",
+              "Projection 24.82 (Normal(sd 7.8)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 15/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Under 23.5 pts",
+            "side": "under",
+            "line": 23.5,
+            "odds": -106.0,
+            "model_raw": 0.4566,
+            "model_prob": 0.4681,
+            "market_prob": 0.4854,
+            "fair_odds": 114,
+            "edge": -0.0173,
+            "edge_at_price": -0.0464,
+            "ev": -0.0902,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 23.5: 45.7% before shrink, this book's no-vig 48.5%.",
+              "Projection 24.82 (Normal(sd 7.8)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 15/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +118 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Darius Acuff Jr.",
+      "player_id": "5142620",
+      "team": "Sacramento Kings",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 3.5,
+      "projection": 3.28,
+      "hit_rates": {
+        "L5": "0/5",
+        "L10": "2/10",
+        "L20": "8/20",
+        "all": "12/30"
+      },
+      "recent": [
+        0.0,
+        3.0,
+        1.0,
+        3.0,
+        3.0,
+        3.0,
+        5.0,
+        8.0,
+        3.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.808,
+          "fair_over": -420,
+          "fair_under": 420,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.781,
+          "fair_over": -357,
+          "fair_under": 357,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.676,
+          "fair_over": -209,
+          "fair_under": 209,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.522,
+          "fair_over": -109,
+          "fair_under": 109,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.357,
+          "fair_over": 180,
+          "fair_under": -180,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.273,
+          "fair_over": 266,
+          "fair_under": -266,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.239,
+          "fair_over": 318,
+          "fair_under": -318,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.148,
+          "fair_over": 574,
+          "fair_under": -574,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.133,
+          "fair_over": 652,
+          "fair_under": -652,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Over 3.5 reb",
+            "side": "over",
+            "line": 3.5,
+            "odds": 131.0,
+            "model_raw": 0.3574,
+            "model_prob": 0.3766,
+            "market_prob": 0.4054,
+            "fair_odds": 166,
+            "edge": -0.0288,
+            "edge_at_price": -0.0563,
+            "ev": -0.1301,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 35.7% before shrink, this book's no-vig 40.5%.",
+              "Projection 3.28 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 8/20, all 12/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +171 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Under 3.5 reb",
+            "side": "under",
+            "line": 3.5,
+            "odds": -174.0,
+            "model_raw": 0.6426,
+            "model_prob": 0.6234,
+            "market_prob": 0.5946,
+            "fair_odds": -166,
+            "edge": 0.0288,
+            "edge_at_price": -0.0116,
+            "ev": -0.0183,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 64.3% before shrink, this book's no-vig 59.5%.",
+              "Projection 3.28 (Poisson).",
+              "Hit rate over L5 0/5, L10 2/10, L20 8/20, all 12/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -157 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Darius Acuff Jr.",
+      "player_id": "5142620",
+      "team": "Sacramento Kings",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 34.5,
+      "projection": 35.36,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "11/20",
+        "all": "17/30"
+      },
+      "recent": [
+        42.0,
+        42.0,
+        24.0,
+        40.0,
+        34.0,
+        20.0,
+        46.0,
+        44.0,
+        30.0,
+        30.0
+      ],
+      "ladder": [
+        {
+          "line": 30.5,
+          "p_over": 0.67,
+          "fair_over": -203,
+          "fair_under": 203,
+          "L10": "6/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.643,
+          "fair_over": -180,
+          "fair_under": 180,
+          "L10": "6/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.615,
+          "fair_over": -160,
+          "fair_under": 160,
+          "L10": "6/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.585,
+          "fair_over": -141,
+          "fair_under": 141,
+          "L10": "6/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.526,
+          "fair_over": -111,
+          "fair_under": 111,
+          "L10": "5/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.496,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "5/10"
+        },
+        {
+          "line": 36.5,
+          "p_over": 0.465,
+          "fair_over": 115,
+          "fair_under": -115,
+          "L10": "5/10"
+        },
+        {
+          "line": 37.5,
+          "p_over": 0.435,
+          "fair_over": 130,
+          "fair_under": -130,
+          "L10": "5/10"
+        },
+        {
+          "line": 38.5,
+          "p_over": 0.406,
+          "fair_over": 146,
+          "fair_under": -146,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Over 34.5 pra",
+            "side": "over",
+            "line": 34.5,
+            "odds": -117.0,
+            "model_raw": 0.5262,
+            "model_prob": 0.5178,
+            "market_prob": 0.5051,
+            "fair_odds": -107,
+            "edge": 0.0127,
+            "edge_at_price": -0.0214,
+            "ev": -0.0397,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 34.5: 52.6% before shrink, this book's no-vig 50.5%.",
+              "Projection 35.36 (Normal(sd 8.5)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 17/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -103 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Darius Acuff Jr. Under 34.5 pra",
+            "side": "under",
+            "line": 34.5,
+            "odds": -112.0,
+            "model_raw": 0.4738,
+            "model_prob": 0.4822,
+            "market_prob": 0.4949,
+            "fair_odds": 107,
+            "edge": -0.0127,
+            "edge_at_price": -0.0461,
+            "ev": -0.0872,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 34.5: 47.4% before shrink, this book's no-vig 49.5%.",
+              "Projection 35.36 (Normal(sd 8.5)).",
+              "Hit rate over L5 3/5, L10 5/10, L20 11/20, all 17/30."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +112 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "De'Andre Hunter",
+      "player_id": "4065732",
+      "team": "Sacramento Kings",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 2.21,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "13/20",
+        "all": "18/28"
+      },
+      "recent": [
+        1.0,
+        1.0,
+        2.0,
+        3.0,
+        2.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.971,
+          "fair_over": -3329,
+          "fair_under": 3329,
+          "L10": "10/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.899,
+          "fair_over": -894,
+          "fair_under": 894,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.867,
+          "fair_over": -651,
+          "fair_under": 651,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.654,
+          "fair_over": -189,
+          "fair_under": 189,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.547,
+          "fair_over": -121,
+          "fair_under": 121,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.422,
+          "fair_over": 137,
+          "fair_under": -137,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.235,
+          "fair_over": 325,
+          "fair_under": -325,
+          "L10": "1/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.177,
+          "fair_over": 465,
+          "fair_under": -465,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": -129.0,
+            "model_raw": 0.6542,
+            "model_prob": 0.6034,
+            "market_prob": 0.5273,
+            "fair_odds": -152,
+            "edge": 0.0761,
+            "edge_at_price": 0.0401,
+            "ev": 0.0712,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 65.4% before shrink, this book's no-vig 52.7%.",
+              "Projection 2.21 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 13/20, all 18/28."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (65% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (65% vs 53%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -145 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -102.0,
+            "model_raw": 0.3458,
+            "model_prob": 0.3966,
+            "market_prob": 0.4727,
+            "fair_odds": 152,
+            "edge": -0.0761,
+            "edge_at_price": -0.1084,
+            "ev": -0.2147,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 34.6% before shrink, this book's no-vig 47.3%.",
+              "Projection 2.21 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 13/20, all 18/28."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (35% vs 47%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (35% vs 47%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +157 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "De'Andre Hunter",
+      "player_id": "4065732",
+      "team": "Sacramento Kings",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 1.5,
+      "projection": 2.1,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "13/20",
+        "all": "16/28"
+      },
+      "recent": [
+        4.0,
+        1.0,
+        1.0,
+        3.0,
+        3.0,
+        1.0,
+        1.0,
+        1.0,
+        4.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.971,
+          "fair_over": -3329,
+          "fair_under": 3329,
+          "L10": "10/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.891,
+          "fair_over": -821,
+          "fair_under": 821,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.843,
+          "fair_over": -538,
+          "fair_under": 538,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.579,
+          "fair_over": -137,
+          "fair_under": 137,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.472,
+          "fair_over": 112,
+          "fair_under": -112,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.374,
+          "fair_over": 167,
+          "fair_under": -167,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.235,
+          "fair_over": 326,
+          "fair_under": -326,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.193,
+          "fair_over": 419,
+          "fair_under": -419,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Over 1.5 ast",
+            "side": "over",
+            "line": 1.5,
+            "odds": -147.0,
+            "model_raw": 0.5787,
+            "model_prob": 0.5699,
+            "market_prob": 0.5567,
+            "fair_odds": -133,
+            "edge": 0.0132,
+            "edge_at_price": -0.0252,
+            "ev": -0.0424,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 57.9% before shrink, this book's no-vig 55.7%.",
+              "Projection 2.1 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 13/20, all 16/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -127 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Under 1.5 ast",
+            "side": "under",
+            "line": 1.5,
+            "odds": 111.0,
+            "model_raw": 0.4213,
+            "model_prob": 0.4301,
+            "market_prob": 0.4433,
+            "fair_odds": 133,
+            "edge": -0.0132,
+            "edge_at_price": -0.0438,
+            "ev": -0.0925,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 42.1% before shrink, this book's no-vig 44.3%.",
+              "Projection 2.1 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 13/20, all 16/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +137 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "De'Andre Hunter",
+      "player_id": "4065732",
+      "team": "Sacramento Kings",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 13.5,
+      "projection": 14.79,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "6/10",
+        "L20": "13/20",
+        "all": "17/28"
+      },
+      "recent": [
+        9.0,
+        5.0,
+        18.0,
+        18.0,
+        12.0,
+        14.0,
+        14.0,
+        25.0,
+        26.0,
+        9.0
+      ],
+      "ladder": [
+        {
+          "line": 11.5,
+          "p_over": 0.684,
+          "fair_over": -217,
+          "fair_under": 217,
+          "L10": "7/10"
+        },
+        {
+          "line": 12.0,
+          "p_over": 0.662,
+          "fair_over": -196,
+          "fair_under": 196,
+          "L10": "6/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.619,
+          "fair_over": -162,
+          "fair_under": 162,
+          "L10": "6/10"
+        },
+        {
+          "line": 13.0,
+          "p_over": 0.604,
+          "fair_over": -152,
+          "fair_under": 152,
+          "L10": "6/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.58,
+          "fair_over": -138,
+          "fair_under": 138,
+          "L10": "6/10"
+        },
+        {
+          "line": 14.0,
+          "p_over": 0.533,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "4/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.482,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "4/10"
+        },
+        {
+          "line": 15.0,
+          "p_over": 0.462,
+          "fair_over": 117,
+          "fair_under": -117,
+          "L10": "4/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.442,
+          "fair_over": 126,
+          "fair_under": -126,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Over 13.5 pts",
+            "side": "over",
+            "line": 13.5,
+            "odds": -114.0,
+            "model_raw": 0.5802,
+            "model_prob": 0.549,
+            "market_prob": 0.5021,
+            "fair_odds": -122,
+            "edge": 0.0469,
+            "edge_at_price": 0.0162,
+            "ev": 0.0305,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 13.5: 58.0% before shrink, this book's no-vig 50.2%.",
+              "Projection 14.79 (Normal(sd 6.5)).",
+              "Hit rate over L5 2/5, L10 6/10, L20 13/20, all 17/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -117 or better (current -114); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Under 13.5 pts",
+            "side": "under",
+            "line": 13.5,
+            "odds": -112.0,
+            "model_raw": 0.4198,
+            "model_prob": 0.451,
+            "market_prob": 0.4979,
+            "fair_odds": 122,
+            "edge": -0.0469,
+            "edge_at_price": -0.0773,
+            "ev": -0.1462,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 13.5: 42.0% before shrink, this book's no-vig 49.8%.",
+              "Projection 14.79 (Normal(sd 6.5)).",
+              "Hit rate over L5 2/5, L10 6/10, L20 13/20, all 17/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +126 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "De'Andre Hunter",
+      "player_id": "4065732",
+      "team": "Sacramento Kings",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 4.87,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "15/28"
+      },
+      "recent": [
+        7.0,
+        3.0,
+        5.0,
+        4.0,
+        6.0,
+        7.0,
+        2.0,
+        4.0,
+        10.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.824,
+          "fair_over": -469,
+          "fair_under": 469,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.801,
+          "fair_over": -402,
+          "fair_under": 402,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.699,
+          "fair_over": -232,
+          "fair_under": 232,
+          "L10": "7/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.635,
+          "fair_over": -174,
+          "fair_under": 174,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.524,
+          "fair_over": -110,
+          "fair_under": 110,
+          "L10": "5/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.444,
+          "fair_over": 125,
+          "fair_under": -125,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.381,
+          "fair_over": 163,
+          "fair_under": -163,
+          "L10": "4/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.293,
+          "fair_over": 241,
+          "fair_under": -241,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.259,
+          "fair_over": 286,
+          "fair_under": -286,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": -106.0,
+            "model_raw": 0.5238,
+            "model_prob": 0.507,
+            "market_prob": 0.4817,
+            "fair_odds": -103,
+            "edge": 0.0252,
+            "edge_at_price": -0.0076,
+            "ev": -0.0147,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 52.4% before shrink, this book's no-vig 48.2%.",
+              "Projection 4.87 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +101 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": -124.0,
+            "model_raw": 0.4762,
+            "model_prob": 0.493,
+            "market_prob": 0.5183,
+            "fair_odds": 103,
+            "edge": -0.0252,
+            "edge_at_price": -0.0605,
+            "ev": -0.1094,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 47.6% before shrink, this book's no-vig 51.8%.",
+              "Projection 4.87 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +107 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "De'Andre Hunter",
+      "player_id": "4065732",
+      "team": "Sacramento Kings",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 20.5,
+      "projection": 21.76,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "15/28"
+      },
+      "recent": [
+        20.0,
+        9.0,
+        24.0,
+        25.0,
+        21.0,
+        22.0,
+        17.0,
+        30.0,
+        40.0,
+        13.0
+      ],
+      "ladder": [
+        {
+          "line": 16.5,
+          "p_over": 0.742,
+          "fair_over": -288,
+          "fair_under": 288,
+          "L10": "8/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.686,
+          "fair_over": -219,
+          "fair_under": 219,
+          "L10": "7/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.658,
+          "fair_over": -193,
+          "fair_under": 193,
+          "L10": "7/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.628,
+          "fair_over": -169,
+          "fair_under": 169,
+          "L10": "7/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.569,
+          "fair_over": -132,
+          "fair_under": 132,
+          "L10": "6/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.508,
+          "fair_over": -103,
+          "fair_under": 103,
+          "L10": "5/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.448,
+          "fair_over": 123,
+          "fair_under": -123,
+          "L10": "4/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.417,
+          "fair_over": 140,
+          "fair_under": -140,
+          "L10": "4/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.357,
+          "fair_over": 180,
+          "fair_under": -180,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Over 20.5 pra",
+            "side": "over",
+            "line": 20.5,
+            "odds": -111.0,
+            "model_raw": 0.5686,
+            "model_prob": 0.5383,
+            "market_prob": 0.4929,
+            "fair_odds": -117,
+            "edge": 0.0454,
+            "edge_at_price": 0.0122,
+            "ev": 0.0233,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 20.5: 56.9% before shrink, this book's no-vig 49.3%.",
+              "Projection 21.76 (Normal(sd 8.3)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -112 or better (current -111); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "De'Andre Hunter Under 20.5 pra",
+            "side": "under",
+            "line": 20.5,
+            "odds": -118.0,
+            "model_raw": 0.4314,
+            "model_prob": 0.4617,
+            "market_prob": 0.5071,
+            "fair_odds": 117,
+            "edge": -0.0454,
+            "edge_at_price": -0.0796,
+            "ev": -0.147,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 20.5: 43.1% before shrink, this book's no-vig 50.7%.",
+              "Projection 21.76 (Normal(sd 8.3)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 15/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +121 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jaylen Brown",
+      "player_id": "3917376",
+      "team": "Philadelphia 76ers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 1.19,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "9/20",
+        "all": "10/21"
+      },
+      "recent": [
+        0.0,
+        0.0,
+        2.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        3.0,
+        3.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.95,
+          "fair_over": -1900,
+          "fair_under": 1900,
+          "L10": "5/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.627,
+          "fair_over": -168,
+          "fair_under": 168,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.48,
+          "fair_over": 108,
+          "fair_under": -108,
+          "L10": "3/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.334,
+          "fair_over": 200,
+          "fair_under": -200,
+          "L10": "3/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.194,
+          "fair_over": 417,
+          "fair_under": -417,
+          "L10": "2/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.164,
+          "fair_over": 508,
+          "fair_under": -508,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.058,
+          "fair_over": 1612,
+          "fair_under": -1612,
+          "L10": "0/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.051,
+          "fair_over": 1877,
+          "fair_under": -1877,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": -105.0,
+            "model_raw": 0.3337,
+            "model_prob": 0.3917,
+            "market_prob": 0.4788,
+            "fair_odds": 155,
+            "edge": -0.0871,
+            "edge_at_price": -0.1204,
+            "ev": -0.2352,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 33.4% before shrink, this book's no-vig 47.9%.",
+              "Projection 1.19 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 10/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+              "model far from market (33% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (33% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +160 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -126.0,
+            "model_raw": 0.6663,
+            "model_prob": 0.6083,
+            "market_prob": 0.5212,
+            "fair_odds": -155,
+            "edge": 0.0871,
+            "edge_at_price": 0.0507,
+            "ev": 0.091,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 66.6% before shrink, this book's no-vig 52.1%.",
+              "Projection 1.19 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 9/20, all 10/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+              "model far from market (67% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low",
+              "model far from market (67% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -148 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jaylen Brown",
+      "player_id": "3917376",
+      "team": "Philadelphia 76ers",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 3.5,
+      "projection": 2.93,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "10/20",
+        "all": "11/21"
+      },
+      "recent": [
+        1.0,
+        3.0,
+        6.0,
+        2.0,
+        2.0,
+        1.0,
+        4.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.777,
+          "fair_over": -347,
+          "fair_under": 347,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.692,
+          "fair_over": -225,
+          "fair_under": 225,
+          "L10": "4/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.511,
+          "fair_over": -105,
+          "fair_under": 105,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.41,
+          "fair_over": 144,
+          "fair_under": -144,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.336,
+          "fair_over": 197,
+          "fair_under": -197,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.205,
+          "fair_over": 387,
+          "fair_under": -387,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.171,
+          "fair_over": 484,
+          "fair_under": -484,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.114,
+          "fair_over": 777,
+          "fair_under": -777,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.109,
+          "fair_over": 820,
+          "fair_under": -820,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Over 3.5 ast",
+            "side": "over",
+            "line": 3.5,
+            "odds": 108.0,
+            "model_raw": 0.3364,
+            "model_prob": 0.3817,
+            "market_prob": 0.4496,
+            "fair_odds": 162,
+            "edge": -0.0679,
+            "edge_at_price": -0.0991,
+            "ev": -0.2061,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 33.6% before shrink, this book's no-vig 45.0%.",
+              "Projection 2.93 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 11/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +167 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Under 3.5 ast",
+            "side": "under",
+            "line": 3.5,
+            "odds": -143.0,
+            "model_raw": 0.6636,
+            "model_prob": 0.6183,
+            "market_prob": 0.5504,
+            "fair_odds": -162,
+            "edge": 0.0679,
+            "edge_at_price": 0.0298,
+            "ev": 0.0507,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 66.4% before shrink, this book's no-vig 55.0%.",
+              "Projection 2.93 (Poisson).",
+              "Hit rate over L5 1/5, L10 3/10, L20 10/20, all 11/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+              "downgraded High -> Medium",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -154 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jaylen Brown",
+      "player_id": "3917376",
+      "team": "Philadelphia 76ers",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 20.5,
+      "projection": 18.8,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "3/10",
+        "L20": "8/20",
+        "all": "8/21"
+      },
+      "recent": [
+        12.0,
+        12.0,
+        20.0,
+        25.0,
+        6.0,
+        6.0,
+        20.0,
+        31.0,
+        31.0,
+        18.0
+      ],
+      "ladder": [
+        {
+          "line": 16.5,
+          "p_over": 0.597,
+          "fair_over": -148,
+          "fair_under": 148,
+          "L10": "6/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.568,
+          "fair_over": -131,
+          "fair_under": 131,
+          "L10": "6/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.509,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "5/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.479,
+          "fair_over": 109,
+          "fair_under": -109,
+          "L10": "5/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.391,
+          "fair_over": 156,
+          "fair_under": -156,
+          "L10": "3/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.362,
+          "fair_over": 176,
+          "fair_under": -176,
+          "L10": "3/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.335,
+          "fair_over": 199,
+          "fair_under": -199,
+          "L10": "3/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.308,
+          "fair_over": 225,
+          "fair_under": -225,
+          "L10": "3/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.283,
+          "fair_over": 253,
+          "fair_under": -253,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Over 20.5 pts",
+            "side": "over",
+            "line": 20.5,
+            "odds": -111.0,
+            "model_raw": 0.3913,
+            "model_prob": 0.4331,
+            "market_prob": 0.4958,
+            "fair_odds": 131,
+            "edge": -0.0627,
+            "edge_at_price": -0.0929,
+            "ev": -0.1767,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 20.5: 39.1% before shrink, this book's no-vig 49.6%.",
+              "Projection 18.8 (Normal(sd 8.7)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 8/20, all 8/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +136 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Under 20.5 pts",
+            "side": "under",
+            "line": 20.5,
+            "odds": -115.0,
+            "model_raw": 0.6087,
+            "model_prob": 0.5669,
+            "market_prob": 0.5042,
+            "fair_odds": -131,
+            "edge": 0.0627,
+            "edge_at_price": 0.032,
+            "ev": 0.0598,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 20.5: 60.9% before shrink, this book's no-vig 50.4%.",
+              "Projection 18.8 (Normal(sd 8.7)).",
+              "Hit rate over L5 1/5, L10 3/10, L20 8/20, all 8/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+              "downgraded High -> Medium",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jaylen Brown",
+      "player_id": "3917376",
+      "team": "Philadelphia 76ers",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 4.5,
+      "projection": 5.01,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "11/20",
+        "all": "12/21"
+      },
+      "recent": [
+        8.0,
+        3.0,
+        5.0,
+        3.0,
+        3.0,
+        1.0,
+        2.0,
+        13.0,
+        2.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.803,
+          "fair_over": -407,
+          "fair_under": 407,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.751,
+          "fair_over": -301,
+          "fair_under": 301,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.624,
+          "fair_over": -166,
+          "fair_under": 166,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.588,
+          "fair_over": -143,
+          "fair_under": 143,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.51,
+          "fair_over": -104,
+          "fair_under": 104,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.431,
+          "fair_over": 132,
+          "fair_under": -132,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.367,
+          "fair_over": 172,
+          "fair_under": -172,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.277,
+          "fair_over": 260,
+          "fair_under": -260,
+          "L10": "2/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.243,
+          "fair_over": 312,
+          "fair_under": -312,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Over 4.5 reb",
+            "side": "over",
+            "line": 4.5,
+            "odds": -153.0,
+            "model_raw": 0.5104,
+            "model_prob": 0.5328,
+            "market_prob": 0.5664,
+            "fair_odds": -114,
+            "edge": -0.0336,
+            "edge_at_price": -0.0719,
+            "ev": -0.119,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 51.0% before shrink, this book's no-vig 56.6%.",
+              "Projection 5.01 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Under 4.5 reb",
+            "side": "under",
+            "line": 4.5,
+            "odds": 116.0,
+            "model_raw": 0.4896,
+            "model_prob": 0.4672,
+            "market_prob": 0.4336,
+            "fair_odds": 114,
+            "edge": 0.0336,
+            "edge_at_price": 0.0042,
+            "ev": 0.0092,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 49.0% before shrink, this book's no-vig 43.4%.",
+              "Projection 5.01 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for +118 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jaylen Brown",
+      "player_id": "3917376",
+      "team": "Philadelphia 76ers",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 29.5,
+      "projection": 26.74,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "11/20",
+        "all": "12/21"
+      },
+      "recent": [
+        21.0,
+        18.0,
+        31.0,
+        30.0,
+        11.0,
+        8.0,
+        26.0,
+        48.0,
+        35.0,
+        26.0
+      ],
+      "ladder": [
+        {
+          "line": 25.5,
+          "p_over": 0.558,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "6/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.477,
+          "fair_over": 110,
+          "fair_under": -110,
+          "L10": "4/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.453,
+          "fair_over": 121,
+          "fair_under": -121,
+          "L10": "4/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.43,
+          "fair_over": 132,
+          "fair_under": -132,
+          "L10": "4/10"
+        },
+        {
+          "line": 29.5,
+          "p_over": 0.407,
+          "fair_over": 146,
+          "fair_under": -146,
+          "L10": "4/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.356,
+          "fair_over": 181,
+          "fair_under": -181,
+          "L10": "3/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.305,
+          "fair_over": 228,
+          "fair_under": -228,
+          "L10": "2/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.284,
+          "fair_over": 252,
+          "fair_under": -252,
+          "L10": "2/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.264,
+          "fair_over": 278,
+          "fair_under": -278,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Over 29.5 pra",
+            "side": "over",
+            "line": 29.5,
+            "odds": -107.0,
+            "model_raw": 0.4073,
+            "model_prob": 0.4379,
+            "market_prob": 0.4838,
+            "fair_odds": 128,
+            "edge": -0.0459,
+            "edge_at_price": -0.079,
+            "ev": -0.1529,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 29.5: 40.7% before shrink, this book's no-vig 48.4%.",
+              "Projection 26.74 (Normal(sd 11.1)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +133 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jaylen Brown Under 29.5 pra",
+            "side": "under",
+            "line": 29.5,
+            "odds": -123.0,
+            "model_raw": 0.5927,
+            "model_prob": 0.5621,
+            "market_prob": 0.5162,
+            "fair_odds": -128,
+            "edge": 0.0459,
+            "edge_at_price": 0.0105,
+            "ev": 0.0191,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 29.5: 59.3% before shrink, this book's no-vig 51.6%.",
+              "Projection 26.74 (Normal(sd 11.1)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -123 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "LeBron James",
+      "player_id": "1966",
+      "team": "Philadelphia 76ers",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 2.53,
+      "hit_rates": {
+        "L5": "5/5",
+        "L10": "9/10",
+        "L20": "12/20",
+        "all": "13/24"
+      },
+      "recent": [
+        2.0,
+        5.0,
+        3.0,
+        2.0,
+        3.0,
+        1.0,
+        5.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.971,
+          "fair_over": -3329,
+          "fair_under": 3329,
+          "L10": "10/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.919,
+          "fair_over": -1138,
+          "fair_under": 1138,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.904,
+          "fair_over": -937,
+          "fair_under": 937,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.759,
+          "fair_over": -315,
+          "fair_under": 315,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.678,
+          "fair_over": -210,
+          "fair_under": 210,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.506,
+          "fair_over": -103,
+          "fair_under": 103,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.362,
+          "fair_over": 176,
+          "fair_under": -176,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.279,
+          "fair_over": 259,
+          "fair_under": -259,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: James (back) is listed as questionable for Tuesday's game against the Kings.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "LeBron James Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": -124.0,
+            "model_raw": 0.7593,
+            "model_prob": 0.6629,
+            "market_prob": 0.5183,
+            "fair_odds": -197,
+            "edge": 0.1446,
+            "edge_at_price": 0.1093,
+            "ev": 0.1975,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 75.9% before shrink, this book's no-vig 51.8%.",
+              "Projection 2.53 (Poisson).",
+              "Hit rate over L5 5/5, L10 9/10, L20 12/20, all 13/24."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: James (back) is listed as questionable for Tuesday's game against the Kings.",
+              "model far from market (76% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low",
+              "model far from market (76% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -186 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "LeBron James Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -106.0,
+            "model_raw": 0.2407,
+            "model_prob": 0.3371,
+            "market_prob": 0.4817,
+            "fair_odds": 197,
+            "edge": -0.1446,
+            "edge_at_price": -0.1774,
+            "ev": -0.3449,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 24.1% before shrink, this book's no-vig 48.2%.",
+              "Projection 2.53 (Poisson).",
+              "Hit rate over L5 5/5, L10 9/10, L20 12/20, all 13/24."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: James (back) is listed as questionable for Tuesday's game against the Kings.",
+              "model far from market (24% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (24% vs 48%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +203 or better.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }
