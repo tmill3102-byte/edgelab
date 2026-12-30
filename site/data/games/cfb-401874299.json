@@ -23,7 +23,7 @@
     "id": "2390"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,26 +33,34 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -110.0,
-      "ml_away": -110.0,
       "spread_home": -1.5,
       "spread_home_odds": 100.0,
       "spread_away": 1.5,
       "spread_away_odds": -120.0,
-      "total": 62.5,
-      "over_odds": -110.0,
-      "under_odds": -110.0
+      "total": 63.5,
+      "over_odds": -108.0,
+      "under_odds": -112.0,
+      "ml_home": -110.0,
+      "ml_away": -110.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin UTAH +1.4 \u00b7 total 60.4",
+  "flags": [
+    "!no completed games this season for at least one team",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: UTAH 50.1% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin UTAH +1.4, total 60.4; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "away": "L5 W"
+  },
   "markets": [
     {
       "market": "ML",
@@ -66,26 +74,31 @@
               "side": "home",
               "line": null,
               "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5371,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UTAH win 53.7% vs market no-vig 50.0%.",
+                "v2 projected margin UTAH +1.4 (ratings UTAH +7.5, MIA +6.1, home edge 0.0); raw model 53.7%.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes UTAH 50%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         },
@@ -98,26 +111,32 @@
               "side": "away",
               "line": null,
               "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4629,
+              "model_prob": 0.5,
+              "market_prob": 0.5,
+              "fair_odds": 100,
+              "edge": 0.0,
+              "edge_at_price": -0.0238,
+              "ev": -0.0455,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model MIA win 46.3% vs market no-vig 50.0%.",
+                "v2 projected margin UTAH +1.4 (ratings UTAH +7.5, MIA +6.1, home edge 0.0); raw model 46.3%.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: price drifted against this side (-125 -> -110)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes MIA 50%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at +104 or better.",
+              "proven": false
             }
           }
         }
@@ -135,26 +154,32 @@
               "side": "home",
               "line": -1.5,
               "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4986,
+              "model_prob": 0.4783,
+              "market_prob": 0.4783,
+              "fair_odds": 109,
+              "edge": 0.0,
+              "edge_at_price": -0.0217,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UTAH -1.5 covers 49.9% vs market 47.8%.",
+                "Projected margin UTAH +1.4 vs line UTAH -1.5.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (+2.5 -> -1.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +113 or better.",
+              "proven": false
             }
           }
         },
@@ -167,26 +192,31 @@
               "side": "away",
               "line": 1.5,
               "odds": -120.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5014,
+              "model_prob": 0.5217,
+              "market_prob": 0.5217,
+              "fair_odds": -109,
+              "edge": 0.0,
+              "edge_at_price": -0.0237,
+              "ev": -0.0435,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model MIA +1.5 covers 50.1% vs market 52.2%.",
+                "Projected margin UTAH +1.4 vs line UTAH -1.5.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -105 or better.",
+              "proven": false
             }
           }
         }
@@ -200,30 +230,36 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 62.5",
+              "selection": "Over 63.5",
               "side": "over",
-              "line": 62.5,
-              "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 63.5,
+              "odds": -108.0,
+              "model_raw": 0.4248,
+              "model_prob": 0.4957,
+              "market_prob": 0.4957,
+              "fair_odds": 102,
+              "edge": 0.0,
+              "edge_at_price": -0.0236,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 63.5: 42.5% vs market 49.6%.",
+                "Projected total 60.4 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 59.5 -> 63.5.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: total already moved toward over (59.5 -> 63.5); value may be gone"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": false
             }
           }
         },
@@ -232,30 +268,36 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 62.5",
+              "selection": "Under 63.5",
               "side": "under",
-              "line": 62.5,
-              "odds": -110.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 63.5,
+              "odds": -112.0,
+              "model_raw": 0.5752,
+              "model_prob": 0.5043,
+              "market_prob": 0.5043,
+              "fair_odds": -102,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.0454,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 63.5: 57.5% vs market 50.4%.",
+                "Projected total 60.4 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 59.5 -> 63.5.",
+                "MIA L5 W (MOV 2.0), UTAH L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: market moved against the under (59.5 -> 63.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +102 or better.",
+              "proven": false
             }
           }
         }

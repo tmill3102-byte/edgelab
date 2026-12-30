@@ -23,7 +23,7 @@
     "id": "213"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,21 +33,27 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -185.0,
-      "ml_away": 154.0,
-      "spread_home": -4.0,
-      "spread_home_odds": -108.0,
-      "spread_away": 4.0,
-      "spread_away_odds": -112.0,
-      "total": 44.5,
-      "over_odds": -105.0,
-      "under_odds": -115.0
+      "ml_home": -125.0,
+      "ml_away": 105.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -115.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -105.0,
+      "total": 42.5,
+      "over_odds": -115.0,
+      "under_odds": -105.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Margin UK +1.4 \u00b7 total 48.7",
+  "flags": [
+    "!no completed games this season for at least one team",
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "ESPN matchup predictor: UK 46.9% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "v2 ratings: margin UK +1.4, total 48.7; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+  ],
   "injuries": {
     "home": [],
     "away": []
@@ -65,27 +71,33 @@
               "selection": "UK ML",
               "side": "home",
               "line": null,
-              "odds": -185.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -125.0,
+              "model_raw": 0.5372,
+              "model_prob": 0.5325,
+              "market_prob": 0.5325,
+              "fair_odds": -114,
+              "edge": 0.0,
+              "edge_at_price": -0.0231,
+              "ev": -0.0416,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UK win 53.7% vs market no-vig 53.2%.",
+                "v2 projected margin UK +1.4 (ratings UK -6.4, PSU -7.8, home edge 0.0); raw model 53.7%.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: price drifted against this side (-175 -> -125)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes UK 53%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -109 or better.",
+              "proven": false
             }
           }
         },
@@ -97,27 +109,32 @@
               "selection": "PSU ML",
               "side": "away",
               "line": null,
-              "odds": 154.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": 105.0,
+              "model_raw": 0.4628,
+              "model_prob": 0.4675,
+              "market_prob": 0.4675,
+              "fair_odds": 114,
+              "edge": -0.0,
+              "edge_at_price": -0.0203,
+              "ev": -0.0416,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model PSU win 46.3% vs market no-vig 46.8%.",
+                "v2 projected margin UK +1.4 (ratings UK -6.4, PSU -7.8, home edge 0.0); raw model 46.3%.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Market makes PSU 47%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +118 or better.",
+              "proven": false
             }
           }
         }
@@ -131,30 +148,35 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "UK -4",
+              "selection": "UK -1.5",
               "side": "home",
-              "line": -4.0,
-              "odds": -108.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": -1.5,
+              "odds": -115.0,
+              "model_raw": 0.4987,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model UK -1.5 covers 49.9% vs market 51.1%.",
+                "Projected margin UK +1.4 vs line UK -1.5.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -100 or better.",
+              "proven": false
             }
           }
         },
@@ -163,30 +185,36 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "PSU +4",
+              "selection": "PSU +1.5",
               "side": "away",
-              "line": 4.0,
-              "odds": -112.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 1.5,
+              "odds": -105.0,
+              "model_raw": 0.5013,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model PSU +1.5 covers 50.1% vs market 48.9%.",
+                "Projected margin UK +1.4 vs line UK -1.5.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: spread moved against this side (+3 -> +1.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
             }
           }
         }
@@ -200,30 +228,37 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 44.5",
+              "selection": "Over 42.5",
               "side": "over",
-              "line": 44.5,
-              "odds": -105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 42.5,
+              "odds": -115.0,
+              "model_raw": 0.6496,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 42.5: 65.0% vs market 51.1%.",
+                "Projected total 48.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 46.5 -> 42.5.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: market moved against the over (46.5 -> 42.5)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -100 or better.",
+              "proven": false
             }
           }
         },
@@ -232,30 +267,37 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 44.5",
+              "selection": "Under 42.5",
               "side": "under",
-              "line": 44.5,
-              "odds": -115.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "line": 42.5,
+              "odds": -105.0,
+              "model_raw": 0.3504,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
+              "edge": 0.0,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "Low",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 42.5: 35.0% vs market 48.9%.",
+                "Projected total 48.7 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 46.5 -> 42.5.",
+                "PSU L5 - (MOV None), UK L5 - (MOV None)",
+                "Backtest: the model showed no out-of-sample edge over the market for CFB totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
+                "Note: model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
-                "!not modeled this refresh"
+                "!no completed games this season for at least one team",
+                "injury report not available for this league"
               ],
               "caution": [
-                "no model on this refresh"
+                "thin data: no completed games this season for at least one team; injury report not available for this league",
+                "line move: total already moved toward under (46.5 -> 42.5); value may be gone"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
             }
           }
         }
