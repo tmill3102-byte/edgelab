@@ -39,44 +39,44 @@
   },
   "lines": {
     "draftkings": {
+      "total": 220.5,
+      "over_odds": -114.0,
+      "under_odds": -106.0,
       "ml_home": -369.0,
       "ml_away": 294.0,
-      "total": 220.5,
-      "under_odds": -106.0,
-      "over_odds": -114.0,
       "spread_home": -9.5,
       "spread_home_odds": -105.0,
       "spread_away": 9.5,
       "spread_away_odds": -115.0
     },
     "fanduel": {
+      "total": 220.5,
+      "over_odds": -108.0,
+      "under_odds": -112.0,
       "ml_home": -360.0,
       "ml_away": 290.0,
-      "total": 220.5,
-      "under_odds": -112.0,
-      "over_odds": -108.0,
       "spread_home": -9.5,
       "spread_home_odds": -104.0,
       "spread_away": 9.5,
       "spread_away_odds": -118.0
     },
     "betrivers": {
+      "total": 220.5,
+      "over_odds": -120.0,
+      "under_odds": -110.0,
       "ml_home": -400.0,
       "ml_away": 310.0,
-      "total": 220.5,
-      "under_odds": -110.0,
-      "over_odds": -120.0,
       "spread_home": -9.5,
       "spread_home_odds": -112.0,
       "spread_away": 9.5,
       "spread_away_odds": -112.0
     },
     "betmgm": {
+      "total": 220.5,
+      "over_odds": -110.0,
+      "under_odds": -108.0,
       "ml_home": -350.0,
       "ml_away": 280.0,
-      "total": 220.5,
-      "under_odds": -108.0,
-      "over_odds": -110.0,
       "spread_home": -9.5,
       "spread_home_odds": -105.0,
       "spread_away": 9.5,
@@ -87,11 +87,17 @@
   "model_summary": "Margin DET +9.6 \u00b7 total 219.6",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: DET 83.8% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: DET 86.1% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin DET +9.6, total 219.6; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
+      {
+        "name": "Ugonna Onyenso",
+        "status": "Day-To-Day",
+        "pos": "C",
+        "key": false
+      },
       {
         "name": "Tolu Smith",
         "status": "Day-To-Day",
@@ -115,17 +121,17 @@
         "status": "Out",
         "pos": "F",
         "key": false
-      },
-      {
-        "name": "Cade Cunningham",
-        "status": "Out",
-        "pos": "G",
-        "key": false
       }
     ],
     "away": [
       {
         "name": "Saddiq Bey",
+        "status": "Out",
+        "pos": "F",
+        "key": false
+      },
+      {
+        "name": "Michael Porter Jr.",
         "status": "Day-To-Day",
         "pos": "F",
         "key": false
@@ -587,115 +593,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "under",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Under 220.5",
-              "side": "under",
-              "line": 220.5,
-              "odds": -106.0,
-              "model_raw": 0.5189,
-              "model_prob": 0.496,
-              "market_prob": 0.4913,
-              "fair_odds": 102,
-              "edge": 0.0047,
-              "edge_at_price": -0.0185,
-              "ev": -0.036,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Under 220.5: 51.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin DET +9.6, total 219.59."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +106 or better.",
-              "proven": true
-            },
-            "fanduel": {
-              "market": "Total",
-              "selection": "Under 220.5",
-              "side": "under",
-              "line": 220.5,
-              "odds": -112.0,
-              "model_raw": 0.5189,
-              "model_prob": 0.5068,
-              "market_prob": 0.5043,
-              "fair_odds": -103,
-              "edge": 0.0025,
-              "edge_at_price": -0.0215,
-              "ev": -0.0407,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Under 220.5: 51.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin DET +9.6, total 219.59."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +101 or better.",
-              "proven": true
-            },
-            "betrivers": {
-              "market": "Total",
-              "selection": "Under 220.5",
-              "side": "under",
-              "line": 220.5,
-              "odds": -110.0,
-              "model_raw": 0.5189,
-              "model_prob": 0.4948,
-              "market_prob": 0.4899,
-              "fair_odds": 102,
-              "edge": 0.0049,
-              "edge_at_price": -0.029,
-              "ev": -0.0554,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Under 220.5: 51.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin DET +9.6, total 219.59."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +106 or better.",
-              "proven": true
-            },
-            "betmgm": {
-              "market": "Total",
-              "selection": "Under 220.5",
-              "side": "under",
-              "line": 220.5,
-              "odds": -108.0,
-              "model_raw": 0.5189,
-              "model_prob": 0.5014,
-              "market_prob": 0.4978,
-              "fair_odds": -101,
-              "edge": 0.0036,
-              "edge_at_price": -0.0178,
-              "ev": -0.0344,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Raw model Under 220.5: 51.9%.",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
-                "v2 margin DET +9.6, total 219.59."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
-              "next_step": "Pass. Only interesting at +103 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "over",
           "offers": {
             "draftkings": {
@@ -803,486 +700,120 @@
               "proven": true
             }
           }
+        },
+        {
+          "side": "under",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Under 220.5",
+              "side": "under",
+              "line": 220.5,
+              "odds": -106.0,
+              "model_raw": 0.5189,
+              "model_prob": 0.496,
+              "market_prob": 0.4913,
+              "fair_odds": 102,
+              "edge": 0.0047,
+              "edge_at_price": -0.0185,
+              "ev": -0.036,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 220.5: 51.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin DET +9.6, total 219.59."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": true
+            },
+            "fanduel": {
+              "market": "Total",
+              "selection": "Under 220.5",
+              "side": "under",
+              "line": 220.5,
+              "odds": -112.0,
+              "model_raw": 0.5189,
+              "model_prob": 0.5068,
+              "market_prob": 0.5043,
+              "fair_odds": -103,
+              "edge": 0.0025,
+              "edge_at_price": -0.0215,
+              "ev": -0.0407,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 220.5: 51.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin DET +9.6, total 219.59."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +101 or better.",
+              "proven": true
+            },
+            "betrivers": {
+              "market": "Total",
+              "selection": "Under 220.5",
+              "side": "under",
+              "line": 220.5,
+              "odds": -110.0,
+              "model_raw": 0.5189,
+              "model_prob": 0.4948,
+              "market_prob": 0.4899,
+              "fair_odds": 102,
+              "edge": 0.0049,
+              "edge_at_price": -0.029,
+              "ev": -0.0554,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 220.5: 51.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin DET +9.6, total 219.59."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +106 or better.",
+              "proven": true
+            },
+            "betmgm": {
+              "market": "Total",
+              "selection": "Under 220.5",
+              "side": "under",
+              "line": 220.5,
+              "odds": -108.0,
+              "model_raw": 0.5189,
+              "model_prob": 0.5014,
+              "market_prob": 0.4978,
+              "fair_odds": -101,
+              "edge": 0.0036,
+              "edge_at_price": -0.0178,
+              "ev": -0.0344,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Raw model Under 220.5: 51.9%.",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)",
+                "v2 margin DET +9.6, total 219.59."
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "Where the backtest did not earn the model any weight, the final number is the market's.",
+              "next_step": "Pass. Only interesting at +103 or better.",
+              "proven": true
+            }
+          }
         }
       ]
     }
   ],
   "props": [
-    {
-      "player": "Daniss Jenkins",
-      "player_id": "5107199",
-      "team": "Detroit Pistons",
-      "stat": "ast",
-      "stat_label": "Assists",
-      "line": 5.5,
-      "projection": 5.19,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "3/10",
-        "L20": "5/20",
-        "all": "8/32"
-      },
-      "recent": [
-        5.0,
-        13.0,
-        4.0,
-        6.0,
-        4.0,
-        5.0,
-        5.0,
-        3.0,
-        4.0,
-        6.0
-      ],
-      "ladder": [
-        {
-          "line": 3.5,
-          "p_over": 0.786,
-          "fair_over": -367,
-          "fair_under": 367,
-          "L10": "9/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.735,
-          "fair_over": -277,
-          "fair_under": 277,
-          "L10": "6/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.589,
-          "fair_over": -143,
-          "fair_under": 143,
-          "L10": "6/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.484,
-          "fair_over": 107,
-          "fair_under": -107,
-          "L10": "3/10"
-        },
-        {
-          "line": 5.5,
-          "p_over": 0.388,
-          "fair_over": 158,
-          "fair_under": -158,
-          "L10": "3/10"
-        },
-        {
-          "line": 6.0,
-          "p_over": 0.273,
-          "fair_over": 266,
-          "fair_under": -266,
-          "L10": "1/10"
-        },
-        {
-          "line": 6.5,
-          "p_over": 0.231,
-          "fair_over": 333,
-          "fair_under": -333,
-          "L10": "1/10"
-        },
-        {
-          "line": 7.0,
-          "p_over": 0.171,
-          "fair_over": 485,
-          "fair_under": -485,
-          "L10": "1/10"
-        },
-        {
-          "line": 7.5,
-          "p_over": 0.158,
-          "fair_over": 532,
-          "fair_under": -532,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Over 5.5 ast",
-            "side": "over",
-            "line": 5.5,
-            "odds": 116.0,
-            "model_raw": 0.3877,
-            "model_prob": 0.4061,
-            "market_prob": 0.4336,
-            "fair_odds": 146,
-            "edge": -0.0275,
-            "edge_at_price": -0.0569,
-            "ev": -0.1229,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 5.5: 38.8% before shrink, this book's no-vig 43.4%.",
-              "Projection 5.19 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 5/20, all 8/32."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +151 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Under 5.5 ast",
-            "side": "under",
-            "line": 5.5,
-            "odds": -153.0,
-            "model_raw": 0.6123,
-            "model_prob": 0.5939,
-            "market_prob": 0.5664,
-            "fair_odds": -146,
-            "edge": 0.0275,
-            "edge_at_price": -0.0108,
-            "ev": -0.0179,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 5.5: 61.2% before shrink, this book's no-vig 56.6%.",
-              "Projection 5.19 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 5/20, all 8/32."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -139 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Daniss Jenkins",
-      "player_id": "5107199",
-      "team": "Detroit Pistons",
-      "stat": "reb",
-      "stat_label": "Rebounds",
-      "line": 3.5,
-      "projection": 2.8,
-      "hit_rates": {
-        "L5": "3/5",
-        "L10": "4/10",
-        "L20": "11/20",
-        "all": "16/32"
-      },
-      "recent": [
-        0.0,
-        4.0,
-        4.0,
-        5.0,
-        1.0,
-        1.0,
-        5.0,
-        2.0,
-        2.0,
-        1.0
-      ],
-      "ladder": [
-        {
-          "line": 1.5,
-          "p_over": 0.704,
-          "fair_over": -238,
-          "fair_under": 238,
-          "L10": "6/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.628,
-          "fair_over": -169,
-          "fair_under": 169,
-          "L10": "4/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.491,
-          "fair_over": 104,
-          "fair_under": -104,
-          "L10": "4/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.403,
-          "fair_over": 148,
-          "fair_under": -148,
-          "L10": "4/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.346,
-          "fair_over": 189,
-          "fair_under": -189,
-          "L10": "4/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.222,
-          "fair_over": 350,
-          "fair_under": -350,
-          "L10": "2/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.187,
-          "fair_over": 436,
-          "fair_under": -436,
-          "L10": "2/10"
-        },
-        {
-          "line": 5.0,
-          "p_over": 0.081,
-          "fair_over": 1129,
-          "fair_under": -1129,
-          "L10": "0/10"
-        },
-        {
-          "line": 5.5,
-          "p_over": 0.071,
-          "fair_over": 1299,
-          "fair_under": -1299,
-          "L10": "0/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Over 3.5 reb",
-            "side": "over",
-            "line": 3.5,
-            "odds": -108.0,
-            "model_raw": 0.3461,
-            "model_prob": 0.402,
-            "market_prob": 0.4858,
-            "fair_odds": 149,
-            "edge": -0.0838,
-            "edge_at_price": -0.1172,
-            "ev": -0.2258,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 3.5: 34.6% before shrink, this book's no-vig 48.6%.",
-              "Projection 2.8 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 11/20, all 16/32."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +154 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Under 3.5 reb",
-            "side": "under",
-            "line": 3.5,
-            "odds": -122.0,
-            "model_raw": 0.6539,
-            "model_prob": 0.598,
-            "market_prob": 0.5142,
-            "fair_odds": -149,
-            "edge": 0.0838,
-            "edge_at_price": 0.0485,
-            "ev": 0.0882,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 3.5: 65.4% before shrink, this book's no-vig 51.4%.",
-              "Projection 2.8 (Poisson).",
-              "Hit rate over L5 3/5, L10 4/10, L20 11/20, all 16/32."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -142 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Daniss Jenkins",
-      "player_id": "5107199",
-      "team": "Detroit Pistons",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 2.5,
-      "projection": 2.81,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "6/10",
-        "L20": "10/20",
-        "all": "13/32"
-      },
-      "recent": [
-        1.0,
-        0.0,
-        2.0,
-        5.0,
-        4.0,
-        3.0,
-        2.0,
-        5.0,
-        5.0,
-        4.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.903,
-          "fair_over": -926,
-          "fair_under": 926,
-          "L10": "9/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.889,
-          "fair_over": -803,
-          "fair_under": 803,
-          "L10": "8/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.763,
-          "fair_over": -323,
-          "fair_under": 323,
-          "L10": "8/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.699,
-          "fair_over": -233,
-          "fair_under": 233,
-          "L10": "6/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.551,
-          "fair_over": -123,
-          "fair_under": 123,
-          "L10": "6/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.45,
-          "fair_over": 122,
-          "fair_under": -122,
-          "L10": "5/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.377,
-          "fair_over": 165,
-          "fair_under": -165,
-          "L10": "5/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.259,
-          "fair_over": 287,
-          "fair_under": -287,
-          "L10": "3/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.217,
-          "fair_over": 361,
-          "fair_under": -361,
-          "L10": "3/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Over 2.5 threes",
-            "side": "over",
-            "line": 2.5,
-            "odds": 134.0,
-            "model_raw": 0.5506,
-            "model_prob": 0.4905,
-            "market_prob": 0.4003,
-            "fair_odds": 104,
-            "edge": 0.0902,
-            "edge_at_price": 0.0631,
-            "ev": 0.1477,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 55.1% before shrink, this book's no-vig 40.0%.",
-              "Projection 2.81 (Poisson).",
-              "Hit rate over L5 2/5, L10 6/10, L20 10/20, all 13/32."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (55% vs 40%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (55% vs 40%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for +108 or better and re-check injuries near start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Daniss Jenkins Under 2.5 threes",
-            "side": "under",
-            "line": 2.5,
-            "odds": -178.0,
-            "model_raw": 0.4494,
-            "model_prob": 0.5095,
-            "market_prob": 0.5997,
-            "fair_odds": -104,
-            "edge": -0.0902,
-            "edge_at_price": -0.1308,
-            "ev": -0.2042,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 44.9% before shrink, this book's no-vig 60.0%.",
-              "Projection 2.81 (Poisson).",
-              "Hit rate over L5 2/5, L10 6/10, L20 10/20, all 13/32."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (45% vs 60%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (45% vs 60%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +100 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
     {
       "player": "Daniss Jenkins",
       "player_id": "5107199",
@@ -1590,399 +1121,93 @@
       }
     },
     {
-      "player": "Duncan Robinson",
-      "player_id": "3157465",
-      "team": "Detroit Pistons",
-      "stat": "ast",
-      "stat_label": "Assists",
-      "line": 2.5,
-      "projection": 2.7,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "3/10",
-        "L20": "6/20",
-        "all": "7/25"
-      },
-      "recent": [
-        2.0,
-        2.0,
-        5.0,
-        2.0,
-        6.0,
-        2.0,
-        4.0,
-        2.0,
-        2.0,
-        2.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.927,
-          "fair_over": -1273,
-          "fair_under": 1273,
-          "L10": "10/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.917,
-          "fair_over": -1112,
-          "fair_under": 1112,
-          "L10": "10/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.809,
-          "fair_over": -424,
-          "fair_under": 424,
-          "L10": "10/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.716,
-          "fair_over": -252,
-          "fair_under": 252,
-          "L10": "3/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.446,
-          "fair_over": 124,
-          "fair_under": -124,
-          "L10": "3/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.355,
-          "fair_over": 182,
-          "fair_under": -182,
-          "L10": "3/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.303,
-          "fair_over": 231,
-          "fair_under": -231,
-          "L10": "3/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.2,
-          "fair_over": 400,
-          "fair_under": -400,
-          "L10": "2/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.177,
-          "fair_over": 466,
-          "fair_under": -466,
-          "L10": "2/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Duncan Robinson Over 2.5 ast",
-            "side": "over",
-            "line": 2.5,
-            "odds": -104.0,
-            "model_raw": 0.4458,
-            "model_prob": 0.4585,
-            "market_prob": 0.4776,
-            "fair_odds": 118,
-            "edge": -0.0191,
-            "edge_at_price": -0.0513,
-            "ev": -0.1006,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 44.6% before shrink, this book's no-vig 47.8%.",
-              "Projection 2.7 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 6/20, all 7/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +122 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Duncan Robinson Under 2.5 ast",
-            "side": "under",
-            "line": 2.5,
-            "odds": -126.0,
-            "model_raw": 0.5542,
-            "model_prob": 0.5415,
-            "market_prob": 0.5224,
-            "fair_odds": -118,
-            "edge": 0.0191,
-            "edge_at_price": -0.0161,
-            "ev": -0.0288,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 55.4% before shrink, this book's no-vig 52.2%.",
-              "Projection 2.7 (Poisson).",
-              "Hit rate over L5 2/5, L10 3/10, L20 6/20, all 7/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -113 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Duncan Robinson",
-      "player_id": "3157465",
+      "player": "Daniss Jenkins",
+      "player_id": "5107199",
       "team": "Detroit Pistons",
       "stat": "reb",
       "stat_label": "Rebounds",
-      "line": 2.5,
-      "projection": 2.47,
+      "line": 3.5,
+      "projection": 2.8,
       "hit_rates": {
         "L5": "3/5",
-        "L10": "6/10",
-        "L20": "9/20",
-        "all": "10/25"
-      },
-      "recent": [
-        4.0,
-        2.0,
-        1.0,
-        5.0,
-        3.0,
-        1.0,
-        3.0,
-        3.0,
-        3.0,
-        2.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.916,
-          "fair_over": -1087,
-          "fair_under": 1087,
-          "L10": "10/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.895,
-          "fair_over": -855,
-          "fair_under": 855,
-          "L10": "8/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.721,
-          "fair_over": -259,
-          "fair_under": 259,
-          "L10": "8/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.637,
-          "fair_over": -176,
-          "fair_under": 176,
-          "L10": "6/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.495,
-          "fair_over": 102,
-          "fair_under": -102,
-          "L10": "6/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.326,
-          "fair_over": 207,
-          "fair_under": -207,
-          "L10": "2/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.241,
-          "fair_over": 316,
-          "fair_under": -316,
-          "L10": "2/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.142,
-          "fair_over": 605,
-          "fair_under": -605,
-          "L10": "1/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.126,
-          "fair_over": 692,
-          "fair_under": -692,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Duncan Robinson Over 2.5 reb",
-            "side": "over",
-            "line": 2.5,
-            "odds": -108.0,
-            "model_raw": 0.4953,
-            "model_prob": 0.4915,
-            "market_prob": 0.4858,
-            "fair_odds": 103,
-            "edge": 0.0057,
-            "edge_at_price": -0.0277,
-            "ev": -0.0534,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 49.5% before shrink, this book's no-vig 48.6%.",
-              "Projection 2.47 (Poisson).",
-              "Hit rate over L5 3/5, L10 6/10, L20 9/20, all 10/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +108 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Duncan Robinson Under 2.5 reb",
-            "side": "under",
-            "line": 2.5,
-            "odds": -122.0,
-            "model_raw": 0.5047,
-            "model_prob": 0.5085,
-            "market_prob": 0.5142,
-            "fair_odds": -103,
-            "edge": -0.0057,
-            "edge_at_price": -0.0411,
-            "ev": -0.0747,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 50.5% before shrink, this book's no-vig 51.4%.",
-              "Projection 2.47 (Poisson).",
-              "Hit rate over L5 3/5, L10 6/10, L20 9/20, all 10/25."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +101 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Duncan Robinson",
-      "player_id": "3157465",
-      "team": "Detroit Pistons",
-      "stat": "threes",
-      "stat_label": "Threes",
-      "line": 3.5,
-      "projection": 3.32,
-      "hit_rates": {
-        "L5": "4/5",
         "L10": "4/10",
-        "L20": "7/20",
-        "all": "10/25"
+        "L20": "11/20",
+        "all": "16/32"
       },
       "recent": [
+        0.0,
         4.0,
         4.0,
-        2.0,
         5.0,
-        5.0,
-        3.0,
-        3.0,
         1.0,
-        3.0,
-        3.0
+        1.0,
+        5.0,
+        2.0,
+        2.0,
+        1.0
       ],
       "ladder": [
         {
           "line": 1.5,
-          "p_over": 0.84,
-          "fair_over": -527,
-          "fair_under": 527,
-          "L10": "9/10"
+          "p_over": 0.704,
+          "fair_over": -238,
+          "fair_under": 238,
+          "L10": "6/10"
         },
         {
           "line": 2.0,
-          "p_over": 0.81,
-          "fair_over": -426,
-          "fair_under": 426,
-          "L10": "8/10"
+          "p_over": 0.628,
+          "fair_over": -169,
+          "fair_under": 169,
+          "L10": "4/10"
         },
         {
           "line": 2.5,
-          "p_over": 0.682,
-          "fair_over": -214,
-          "fair_under": 214,
-          "L10": "8/10"
+          "p_over": 0.491,
+          "fair_over": 104,
+          "fair_under": -104,
+          "L10": "4/10"
         },
         {
           "line": 3.0,
-          "p_over": 0.573,
-          "fair_over": -134,
-          "fair_under": 134,
+          "p_over": 0.403,
+          "fair_over": 148,
+          "fair_under": -148,
           "L10": "4/10"
         },
         {
           "line": 3.5,
-          "p_over": 0.422,
-          "fair_over": 137,
-          "fair_under": -137,
+          "p_over": 0.346,
+          "fair_over": 189,
+          "fair_under": -189,
           "L10": "4/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.297,
-          "fair_over": 236,
-          "fair_under": -236,
+          "p_over": 0.222,
+          "fair_over": 350,
+          "fair_under": -350,
           "L10": "2/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.245,
-          "fair_over": 309,
-          "fair_under": -309,
+          "p_over": 0.187,
+          "fair_over": 436,
+          "fair_under": -436,
           "L10": "2/10"
         },
         {
           "line": 5.0,
-          "p_over": 0.124,
-          "fair_over": 708,
-          "fair_under": -708,
+          "p_over": 0.081,
+          "fair_over": 1129,
+          "fair_under": -1129,
           "L10": "0/10"
         },
         {
           "line": 5.5,
-          "p_over": 0.107,
-          "fair_over": 833,
-          "fair_under": -833,
+          "p_over": 0.071,
+          "fair_over": 1299,
+          "fair_under": -1299,
           "L10": "0/10"
         }
       ],
@@ -1993,56 +1218,378 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Duncan Robinson Over 3.5 threes",
+            "selection": "Daniss Jenkins Over 3.5 reb",
             "side": "over",
             "line": 3.5,
-            "odds": 132.0,
-            "model_raw": 0.4221,
-            "model_prob": 0.4148,
-            "market_prob": 0.4038,
-            "fair_odds": 141,
-            "edge": 0.011,
-            "edge_at_price": -0.0162,
-            "ev": -0.0377,
+            "odds": -108.0,
+            "model_raw": 0.3461,
+            "model_prob": 0.402,
+            "market_prob": 0.4858,
+            "fair_odds": 149,
+            "edge": -0.0838,
+            "edge_at_price": -0.1172,
+            "ev": -0.2258,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 3.5: 42.2% before shrink, this book's no-vig 40.4%.",
-              "Projection 3.32 (Poisson).",
-              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 10/25."
+              "Model over 3.5: 34.6% before shrink, this book's no-vig 48.6%.",
+              "Projection 2.8 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 11/20, all 16/32."
             ],
             "flags": [],
-            "caution": [],
+            "caution": [
+              "model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (35% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +146 or better.",
+            "next_step": "Pass. Only interesting at +154 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Duncan Robinson Under 3.5 threes",
+            "selection": "Daniss Jenkins Under 3.5 reb",
             "side": "under",
             "line": 3.5,
-            "odds": -175.0,
-            "model_raw": 0.5779,
-            "model_prob": 0.5852,
-            "market_prob": 0.5962,
-            "fair_odds": -141,
-            "edge": -0.011,
-            "edge_at_price": -0.0512,
-            "ev": -0.0804,
+            "odds": -122.0,
+            "model_raw": 0.6539,
+            "model_prob": 0.598,
+            "market_prob": 0.5142,
+            "fair_odds": -149,
+            "edge": 0.0838,
+            "edge_at_price": 0.0485,
+            "ev": 0.0882,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 3.5: 57.8% before shrink, this book's no-vig 59.6%.",
-              "Projection 3.32 (Poisson).",
-              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 10/25."
+              "Model under 3.5: 65.4% before shrink, this book's no-vig 51.4%.",
+              "Projection 2.8 (Poisson).",
+              "Hit rate over L5 3/5, L10 4/10, L20 11/20, all 16/32."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (65% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -142 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Daniss Jenkins",
+      "player_id": "5107199",
+      "team": "Detroit Pistons",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 5.5,
+      "projection": 5.19,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "5/20",
+        "all": "8/32"
+      },
+      "recent": [
+        5.0,
+        13.0,
+        4.0,
+        6.0,
+        4.0,
+        5.0,
+        5.0,
+        3.0,
+        4.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 3.5,
+          "p_over": 0.786,
+          "fair_over": -367,
+          "fair_under": 367,
+          "L10": "9/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.735,
+          "fair_over": -277,
+          "fair_under": 277,
+          "L10": "6/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.589,
+          "fair_over": -143,
+          "fair_under": 143,
+          "L10": "6/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.484,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.388,
+          "fair_over": 158,
+          "fair_under": -158,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.273,
+          "fair_over": 266,
+          "fair_under": -266,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.231,
+          "fair_over": 333,
+          "fair_under": -333,
+          "L10": "1/10"
+        },
+        {
+          "line": 7.0,
+          "p_over": 0.171,
+          "fair_over": 485,
+          "fair_under": -485,
+          "L10": "1/10"
+        },
+        {
+          "line": 7.5,
+          "p_over": 0.158,
+          "fair_over": 532,
+          "fair_under": -532,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Daniss Jenkins Over 5.5 ast",
+            "side": "over",
+            "line": 5.5,
+            "odds": 116.0,
+            "model_raw": 0.3877,
+            "model_prob": 0.4061,
+            "market_prob": 0.4336,
+            "fair_odds": 146,
+            "edge": -0.0275,
+            "edge_at_price": -0.0569,
+            "ev": -0.1229,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 5.5: 38.8% before shrink, this book's no-vig 43.4%.",
+              "Projection 5.19 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 5/20, all 8/32."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +151 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Daniss Jenkins Under 5.5 ast",
+            "side": "under",
+            "line": 5.5,
+            "odds": -153.0,
+            "model_raw": 0.6123,
+            "model_prob": 0.5939,
+            "market_prob": 0.5664,
+            "fair_odds": -146,
+            "edge": 0.0275,
+            "edge_at_price": -0.0108,
+            "ev": -0.0179,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 5.5: 61.2% before shrink, this book's no-vig 56.6%.",
+              "Projection 5.19 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 5/20, all 8/32."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at -135 or better.",
+            "next_step": "Pass. Only interesting at -139 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Daniss Jenkins",
+      "player_id": "5107199",
+      "team": "Detroit Pistons",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.81,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "6/10",
+        "L20": "10/20",
+        "all": "13/32"
+      },
+      "recent": [
+        1.0,
+        0.0,
+        2.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        5.0,
+        5.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.903,
+          "fair_over": -926,
+          "fair_under": 926,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.889,
+          "fair_over": -803,
+          "fair_under": 803,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.763,
+          "fair_over": -323,
+          "fair_under": 323,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.699,
+          "fair_over": -233,
+          "fair_under": 233,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.551,
+          "fair_over": -123,
+          "fair_under": 123,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.45,
+          "fair_over": 122,
+          "fair_under": -122,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.377,
+          "fair_over": 165,
+          "fair_under": -165,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.259,
+          "fair_over": 287,
+          "fair_under": -287,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.217,
+          "fair_over": 361,
+          "fair_under": -361,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Daniss Jenkins Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 134.0,
+            "model_raw": 0.5506,
+            "model_prob": 0.4905,
+            "market_prob": 0.4003,
+            "fair_odds": 104,
+            "edge": 0.0902,
+            "edge_at_price": 0.0631,
+            "ev": 0.1477,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 55.1% before shrink, this book's no-vig 40.0%.",
+              "Projection 2.81 (Poisson).",
+              "Hit rate over L5 2/5, L10 6/10, L20 10/20, all 13/32."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (55% vs 40%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (55% vs 40%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for +108 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Daniss Jenkins Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -178.0,
+            "model_raw": 0.4494,
+            "model_prob": 0.5095,
+            "market_prob": 0.5997,
+            "fair_odds": -104,
+            "edge": -0.0902,
+            "edge_at_price": -0.1308,
+            "ev": -0.2042,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 44.9% before shrink, this book's no-vig 60.0%.",
+              "Projection 2.81 (Poisson).",
+              "Hit rate over L5 2/5, L10 6/10, L20 10/20, all 13/32."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (45% vs 60%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (45% vs 60%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +100 or better.",
             "proven": false
           }
         }
@@ -2355,247 +1902,94 @@
       }
     },
     {
-      "player": "Isaiah Joe",
-      "player_id": "4395702",
-      "team": "Detroit Pistons",
-      "stat": "ast",
-      "stat_label": "Assists",
-      "line": 2.5,
-      "projection": 3.58,
-      "hit_rates": {
-        "L5": "3/5",
-        "L10": "7/10",
-        "L20": "11/20",
-        "all": "11/21"
-      },
-      "recent": [
-        3.0,
-        3.0,
-        2.0,
-        8.0,
-        1.0,
-        3.0,
-        7.0,
-        4.0,
-        8.0,
-        0.0
-      ],
-      "ladder": [
-        {
-          "line": 0.5,
-          "p_over": 0.924,
-          "fair_over": -1207,
-          "fair_under": 1207,
-          "L10": "9/10"
-        },
-        {
-          "line": 1.0,
-          "p_over": 0.916,
-          "fair_over": -1093,
-          "fair_under": 1093,
-          "L10": "8/10"
-        },
-        {
-          "line": 1.5,
-          "p_over": 0.829,
-          "fair_over": -486,
-          "fair_under": 486,
-          "L10": "8/10"
-        },
-        {
-          "line": 2.0,
-          "p_over": 0.803,
-          "fair_over": -408,
-          "fair_under": 408,
-          "L10": "7/10"
-        },
-        {
-          "line": 2.5,
-          "p_over": 0.684,
-          "fair_over": -216,
-          "fair_under": 216,
-          "L10": "7/10"
-        },
-        {
-          "line": 3.0,
-          "p_over": 0.591,
-          "fair_over": -145,
-          "fair_under": 145,
-          "L10": "4/10"
-        },
-        {
-          "line": 3.5,
-          "p_over": 0.458,
-          "fair_over": 118,
-          "fair_under": -118,
-          "L10": "4/10"
-        },
-        {
-          "line": 4.0,
-          "p_over": 0.36,
-          "fair_over": 178,
-          "fair_under": -178,
-          "L10": "3/10"
-        },
-        {
-          "line": 4.5,
-          "p_over": 0.305,
-          "fair_over": 228,
-          "fair_under": -228,
-          "L10": "3/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Isaiah Joe Over 2.5 ast",
-            "side": "over",
-            "line": 2.5,
-            "odds": -163.0,
-            "model_raw": 0.684,
-            "model_prob": 0.6425,
-            "market_prob": 0.5802,
-            "fair_odds": -180,
-            "edge": 0.0623,
-            "edge_at_price": 0.0227,
-            "ev": 0.0366,
-            "tier": "Medium",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 2.5: 68.4% before shrink, this book's no-vig 58.0%.",
-              "Projection 3.58 (Poisson).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 11/21."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Playable at -170 or better (current -163); re-check injuries/line 60 min before start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Isaiah Joe Under 2.5 ast",
-            "side": "under",
-            "line": 2.5,
-            "odds": 123.0,
-            "model_raw": 0.316,
-            "model_prob": 0.3575,
-            "market_prob": 0.4198,
-            "fair_odds": 180,
-            "edge": -0.0623,
-            "edge_at_price": -0.0909,
-            "ev": -0.2027,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 2.5: 31.6% before shrink, this book's no-vig 42.0%.",
-              "Projection 3.58 (Poisson).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 11/21."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +185 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Isaiah Joe",
-      "player_id": "4395702",
+      "player": "Duncan Robinson",
+      "player_id": "3157465",
       "team": "Detroit Pistons",
       "stat": "reb",
       "stat_label": "Rebounds",
       "line": 2.5,
-      "projection": 2.29,
+      "projection": 2.47,
       "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "8/20",
-        "all": "8/21"
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "9/20",
+        "all": "10/25"
       },
       "recent": [
-        5.0,
-        0.0,
+        4.0,
+        2.0,
         1.0,
-        0.0,
-        4.0,
-        0.0,
-        4.0,
-        3.0,
         5.0,
-        1.0
+        3.0,
+        1.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0
       ],
       "ladder": [
         {
           "line": 0.5,
-          "p_over": 0.818,
-          "fair_over": -449,
-          "fair_under": 449,
-          "L10": "7/10"
+          "p_over": 0.916,
+          "fair_over": -1087,
+          "fair_under": 1087,
+          "L10": "10/10"
         },
         {
           "line": 1.0,
-          "p_over": 0.775,
-          "fair_over": -344,
-          "fair_under": 344,
-          "L10": "5/10"
+          "p_over": 0.895,
+          "fair_over": -855,
+          "fair_under": 855,
+          "L10": "8/10"
         },
         {
           "line": 1.5,
-          "p_over": 0.609,
-          "fair_over": -156,
-          "fair_under": 156,
-          "L10": "5/10"
+          "p_over": 0.721,
+          "fair_over": -259,
+          "fair_under": 259,
+          "L10": "8/10"
         },
         {
           "line": 2.0,
-          "p_over": 0.531,
-          "fair_over": -113,
-          "fair_under": 113,
-          "L10": "5/10"
+          "p_over": 0.637,
+          "fair_over": -176,
+          "fair_under": 176,
+          "L10": "6/10"
         },
         {
           "line": 2.5,
-          "p_over": 0.437,
-          "fair_over": 129,
-          "fair_under": -129,
-          "L10": "5/10"
+          "p_over": 0.495,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "6/10"
         },
         {
           "line": 3.0,
-          "p_over": 0.322,
-          "fair_over": 211,
-          "fair_under": -211,
-          "L10": "4/10"
+          "p_over": 0.326,
+          "fair_over": 207,
+          "fair_under": -207,
+          "L10": "2/10"
         },
         {
           "line": 3.5,
-          "p_over": 0.276,
-          "fair_over": 263,
-          "fair_under": -263,
-          "L10": "4/10"
+          "p_over": 0.241,
+          "fair_over": 316,
+          "fair_under": -316,
+          "L10": "2/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.166,
-          "fair_over": 502,
-          "fair_under": -502,
-          "L10": "2/10"
+          "p_over": 0.142,
+          "fair_over": 605,
+          "fair_under": -605,
+          "L10": "1/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.142,
-          "fair_over": 607,
-          "fair_under": -607,
-          "L10": "2/10"
+          "p_over": 0.126,
+          "fair_over": 692,
+          "fair_under": -692,
+          "L10": "1/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2605,157 +1999,149 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Isaiah Joe Over 2.5 reb",
+            "selection": "Duncan Robinson Over 2.5 reb",
             "side": "over",
             "line": 2.5,
-            "odds": -153.0,
-            "model_raw": 0.4366,
-            "model_prob": 0.4885,
-            "market_prob": 0.5664,
-            "fair_odds": 105,
-            "edge": -0.0779,
-            "edge_at_price": -0.1162,
-            "ev": -0.1922,
+            "odds": -108.0,
+            "model_raw": 0.4953,
+            "model_prob": 0.4915,
+            "market_prob": 0.4858,
+            "fair_odds": 103,
+            "edge": 0.0057,
+            "edge_at_price": -0.0277,
+            "ev": -0.0534,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 2.5: 43.7% before shrink, this book's no-vig 56.6%.",
-              "Projection 2.29 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 8/20, all 8/21."
+              "Model over 2.5: 49.5% before shrink, this book's no-vig 48.6%.",
+              "Projection 2.47 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 9/20, all 10/25."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (44% vs 57%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (44% vs 57%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +109 or better.",
+            "next_step": "Pass. Only interesting at +108 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Isaiah Joe Under 2.5 reb",
+            "selection": "Duncan Robinson Under 2.5 reb",
             "side": "under",
             "line": 2.5,
-            "odds": 116.0,
-            "model_raw": 0.5634,
-            "model_prob": 0.5115,
-            "market_prob": 0.4336,
-            "fair_odds": -105,
-            "edge": 0.0779,
-            "edge_at_price": 0.0485,
-            "ev": 0.1048,
+            "odds": -122.0,
+            "model_raw": 0.5047,
+            "model_prob": 0.5085,
+            "market_prob": 0.5142,
+            "fair_odds": -103,
+            "edge": -0.0057,
+            "edge_at_price": -0.0411,
+            "ev": -0.0747,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 2.5: 56.3% before shrink, this book's no-vig 43.4%.",
-              "Projection 2.29 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 8/20, all 8/21."
+              "Model under 2.5: 50.5% before shrink, this book's no-vig 51.4%.",
+              "Projection 2.47 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 9/20, all 10/25."
             ],
             "flags": [],
-            "caution": [
-              "model far from market (56% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (56% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -101 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +101 or better.",
             "proven": false
           }
         }
       }
     },
     {
-      "player": "Isaiah Joe",
-      "player_id": "4395702",
+      "player": "Duncan Robinson",
+      "player_id": "3157465",
       "team": "Detroit Pistons",
-      "stat": "threes",
-      "stat_label": "Threes",
+      "stat": "ast",
+      "stat_label": "Assists",
       "line": 2.5,
-      "projection": 2.82,
+      "projection": 2.7,
       "hit_rates": {
         "L5": "2/5",
-        "L10": "5/10",
-        "L20": "12/20",
-        "all": "12/21"
+        "L10": "3/10",
+        "L20": "6/20",
+        "all": "7/25"
       },
       "recent": [
-        1.0,
-        7.0,
+        2.0,
+        2.0,
+        5.0,
+        2.0,
+        6.0,
         2.0,
         4.0,
-        0.0,
-        3.0,
-        3.0,
-        1.0,
         2.0,
-        5.0
+        2.0,
+        2.0
       ],
       "ladder": [
         {
           "line": 0.5,
-          "p_over": 0.903,
-          "fair_over": -931,
-          "fair_under": 931,
-          "L10": "9/10"
+          "p_over": 0.927,
+          "fair_over": -1273,
+          "fair_under": 1273,
+          "L10": "10/10"
         },
         {
           "line": 1.0,
-          "p_over": 0.884,
-          "fair_over": -759,
-          "fair_under": 759,
-          "L10": "7/10"
+          "p_over": 0.917,
+          "fair_over": -1112,
+          "fair_under": 1112,
+          "L10": "10/10"
         },
         {
           "line": 1.5,
-          "p_over": 0.736,
-          "fair_over": -278,
-          "fair_under": 278,
-          "L10": "7/10"
+          "p_over": 0.809,
+          "fair_over": -424,
+          "fair_under": 424,
+          "L10": "10/10"
         },
         {
           "line": 2.0,
-          "p_over": 0.666,
-          "fair_over": -200,
-          "fair_under": 200,
-          "L10": "5/10"
+          "p_over": 0.716,
+          "fair_over": -252,
+          "fair_under": 252,
+          "L10": "3/10"
         },
         {
           "line": 2.5,
-          "p_over": 0.523,
-          "fair_over": -110,
-          "fair_under": 110,
-          "L10": "5/10"
+          "p_over": 0.446,
+          "fair_over": 124,
+          "fair_under": -124,
+          "L10": "3/10"
         },
         {
           "line": 3.0,
-          "p_over": 0.402,
-          "fair_over": 149,
-          "fair_under": -149,
+          "p_over": 0.355,
+          "fair_over": 182,
+          "fair_under": -182,
           "L10": "3/10"
         },
         {
           "line": 3.5,
-          "p_over": 0.32,
-          "fair_over": 212,
-          "fair_under": -212,
+          "p_over": 0.303,
+          "fair_over": 231,
+          "fair_under": -231,
           "L10": "3/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.216,
-          "fair_over": 364,
-          "fair_under": -364,
+          "p_over": 0.2,
+          "fair_over": 400,
+          "fair_under": -400,
           "L10": "2/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.189,
-          "fair_over": 430,
-          "fair_under": -430,
+          "p_over": 0.177,
+          "fair_over": 466,
+          "fair_under": -466,
           "L10": "2/10"
         }
       ],
@@ -2766,56 +2152,209 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Isaiah Joe Over 2.5 threes",
+            "selection": "Duncan Robinson Over 2.5 ast",
             "side": "over",
             "line": 2.5,
-            "odds": -167.0,
-            "model_raw": 0.5234,
-            "model_prob": 0.5483,
-            "market_prob": 0.5857,
-            "fair_odds": -121,
-            "edge": -0.0374,
-            "edge_at_price": -0.0772,
-            "ev": -0.1234,
+            "odds": -104.0,
+            "model_raw": 0.4458,
+            "model_prob": 0.4585,
+            "market_prob": 0.4776,
+            "fair_odds": 118,
+            "edge": -0.0191,
+            "edge_at_price": -0.0513,
+            "ev": -0.1006,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model over 2.5: 52.3% before shrink, this book's no-vig 58.6%.",
-              "Projection 2.82 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 12/20, all 12/21."
+              "Model over 2.5: 44.6% before shrink, this book's no-vig 47.8%.",
+              "Projection 2.7 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 6/20, all 7/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -116 or better.",
+            "next_step": "Pass. Only interesting at +122 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Isaiah Joe Under 2.5 threes",
+            "selection": "Duncan Robinson Under 2.5 ast",
             "side": "under",
             "line": 2.5,
-            "odds": 126.0,
-            "model_raw": 0.4766,
-            "model_prob": 0.4517,
-            "market_prob": 0.4143,
-            "fair_odds": 121,
-            "edge": 0.0374,
-            "edge_at_price": 0.0092,
-            "ev": 0.0208,
-            "tier": "Medium",
+            "odds": -126.0,
+            "model_raw": 0.5542,
+            "model_prob": 0.5415,
+            "market_prob": 0.5224,
+            "fair_odds": -118,
+            "edge": 0.0191,
+            "edge_at_price": -0.0161,
+            "ev": -0.0288,
+            "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 2.5: 47.7% before shrink, this book's no-vig 41.4%.",
-              "Projection 2.82 (Poisson).",
-              "Hit rate over L5 2/5, L10 5/10, L20 12/20, all 12/21."
+              "Model under 2.5: 55.4% before shrink, this book's no-vig 52.2%.",
+              "Projection 2.7 (Poisson).",
+              "Hit rate over L5 2/5, L10 3/10, L20 6/20, all 7/25."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Playable at +126 or better (current +126); re-check injuries/line 60 min before start.",
+            "next_step": "Pass. Only interesting at -113 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Duncan Robinson",
+      "player_id": "3157465",
+      "team": "Detroit Pistons",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 3.5,
+      "projection": 3.32,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "4/10",
+        "L20": "7/20",
+        "all": "10/25"
+      },
+      "recent": [
+        4.0,
+        4.0,
+        2.0,
+        5.0,
+        5.0,
+        3.0,
+        3.0,
+        1.0,
+        3.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.84,
+          "fair_over": -527,
+          "fair_under": 527,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.81,
+          "fair_over": -426,
+          "fair_under": 426,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.682,
+          "fair_over": -214,
+          "fair_under": 214,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.573,
+          "fair_over": -134,
+          "fair_under": 134,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.422,
+          "fair_over": 137,
+          "fair_under": -137,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.297,
+          "fair_over": 236,
+          "fair_under": -236,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.245,
+          "fair_over": 309,
+          "fair_under": -309,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.124,
+          "fair_over": 708,
+          "fair_under": -708,
+          "L10": "0/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.107,
+          "fair_over": 833,
+          "fair_under": -833,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Duncan Robinson Over 3.5 threes",
+            "side": "over",
+            "line": 3.5,
+            "odds": 132.0,
+            "model_raw": 0.4221,
+            "model_prob": 0.4148,
+            "market_prob": 0.4038,
+            "fair_odds": 141,
+            "edge": 0.011,
+            "edge_at_price": -0.0162,
+            "ev": -0.0377,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 42.2% before shrink, this book's no-vig 40.4%.",
+              "Projection 3.32 (Poisson).",
+              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +146 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Duncan Robinson Under 3.5 threes",
+            "side": "under",
+            "line": 3.5,
+            "odds": -175.0,
+            "model_raw": 0.5779,
+            "model_prob": 0.5852,
+            "market_prob": 0.5962,
+            "fair_odds": -141,
+            "edge": -0.011,
+            "edge_at_price": -0.0512,
+            "ev": -0.0804,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 57.8% before shrink, this book's no-vig 59.6%.",
+              "Projection 3.32 (Poisson).",
+              "Hit rate over L5 4/5, L10 4/10, L20 7/20, all 10/25."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -135 or better.",
             "proven": false
           }
         }
@@ -3128,93 +2667,254 @@
       }
     },
     {
-      "player": "Jalen Green",
-      "player_id": "4437244",
-      "team": "New Orleans Pelicans",
-      "stat": "ast",
-      "stat_label": "Assists",
+      "player": "Isaiah Joe",
+      "player_id": "4395702",
+      "team": "Detroit Pistons",
+      "stat": "reb",
+      "stat_label": "Rebounds",
       "line": 2.5,
-      "projection": 3.12,
+      "projection": 2.29,
       "hit_rates": {
         "L5": "2/5",
-        "L10": "6/10",
-        "L20": "11/20",
-        "all": "17/31"
+        "L10": "5/10",
+        "L20": "8/20",
+        "all": "8/21"
       },
       "recent": [
-        1.0,
+        5.0,
         0.0,
         1.0,
-        5.0,
-        5.0,
+        0.0,
         4.0,
-        6.0,
+        0.0,
         4.0,
-        2.0,
-        4.0
+        3.0,
+        5.0,
+        1.0
       ],
       "ladder": [
         {
           "line": 0.5,
-          "p_over": 0.913,
-          "fair_over": -1049,
-          "fair_under": 1049,
+          "p_over": 0.818,
+          "fair_over": -449,
+          "fair_under": 449,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.775,
+          "fair_over": -344,
+          "fair_under": 344,
+          "L10": "5/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.609,
+          "fair_over": -156,
+          "fair_under": 156,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.531,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.437,
+          "fair_over": 129,
+          "fair_under": -129,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.322,
+          "fair_over": 211,
+          "fair_under": -211,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.276,
+          "fair_over": 263,
+          "fair_under": -263,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.166,
+          "fair_over": 502,
+          "fair_under": -502,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.142,
+          "fair_over": 607,
+          "fair_under": -607,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Isaiah Joe Over 2.5 reb",
+            "side": "over",
+            "line": 2.5,
+            "odds": -153.0,
+            "model_raw": 0.4366,
+            "model_prob": 0.4885,
+            "market_prob": 0.5664,
+            "fair_odds": 105,
+            "edge": -0.0779,
+            "edge_at_price": -0.1162,
+            "ev": -0.1922,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 43.7% before shrink, this book's no-vig 56.6%.",
+              "Projection 2.29 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 8/20, all 8/21."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (44% vs 57%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (44% vs 57%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Isaiah Joe Under 2.5 reb",
+            "side": "under",
+            "line": 2.5,
+            "odds": 116.0,
+            "model_raw": 0.5634,
+            "model_prob": 0.5115,
+            "market_prob": 0.4336,
+            "fair_odds": -105,
+            "edge": 0.0779,
+            "edge_at_price": 0.0485,
+            "ev": 0.1048,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 56.3% before shrink, this book's no-vig 43.4%.",
+              "Projection 2.29 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 8/20, all 8/21."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (56% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (56% vs 43%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -101 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Isaiah Joe",
+      "player_id": "4395702",
+      "team": "Detroit Pistons",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 2.5,
+      "projection": 3.58,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "7/10",
+        "L20": "11/20",
+        "all": "11/21"
+      },
+      "recent": [
+        3.0,
+        3.0,
+        2.0,
+        8.0,
+        1.0,
+        3.0,
+        7.0,
+        4.0,
+        8.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.924,
+          "fair_over": -1207,
+          "fair_under": 1207,
           "L10": "9/10"
         },
         {
           "line": 1.0,
-          "p_over": 0.897,
-          "fair_over": -868,
-          "fair_under": 868,
-          "L10": "7/10"
+          "p_over": 0.916,
+          "fair_over": -1093,
+          "fair_under": 1093,
+          "L10": "8/10"
         },
         {
           "line": 1.5,
-          "p_over": 0.765,
-          "fair_over": -326,
-          "fair_under": 326,
-          "L10": "7/10"
+          "p_over": 0.829,
+          "fair_over": -486,
+          "fair_under": 486,
+          "L10": "8/10"
         },
         {
           "line": 2.0,
-          "p_over": 0.722,
-          "fair_over": -260,
-          "fair_under": 260,
-          "L10": "6/10"
+          "p_over": 0.803,
+          "fair_over": -408,
+          "fair_under": 408,
+          "L10": "7/10"
         },
         {
           "line": 2.5,
-          "p_over": 0.596,
-          "fair_over": -148,
-          "fair_under": 148,
-          "L10": "6/10"
+          "p_over": 0.684,
+          "fair_over": -216,
+          "fair_under": 216,
+          "L10": "7/10"
         },
         {
           "line": 3.0,
-          "p_over": 0.522,
-          "fair_over": -109,
-          "fair_under": 109,
-          "L10": "6/10"
+          "p_over": 0.591,
+          "fair_over": -145,
+          "fair_under": 145,
+          "L10": "4/10"
         },
         {
           "line": 3.5,
-          "p_over": 0.451,
-          "fair_over": 122,
-          "fair_under": -122,
-          "L10": "6/10"
+          "p_over": 0.458,
+          "fair_over": 118,
+          "fair_under": -118,
+          "L10": "4/10"
         },
         {
           "line": 4.0,
-          "p_over": 0.317,
-          "fair_over": 215,
-          "fair_under": -215,
+          "p_over": 0.36,
+          "fair_over": 178,
+          "fair_under": -178,
           "L10": "3/10"
         },
         {
           "line": 4.5,
-          "p_over": 0.25,
-          "fair_over": 300,
-          "fair_under": -300,
+          "p_over": 0.305,
+          "fair_over": 228,
+          "fair_under": -228,
           "L10": "3/10"
         }
       ],
@@ -3225,56 +2925,362 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Jalen Green Over 2.5 ast",
+            "selection": "Isaiah Joe Over 2.5 ast",
             "side": "over",
             "line": 2.5,
-            "odds": -130.0,
-            "model_raw": 0.5962,
-            "model_prob": 0.5695,
-            "market_prob": 0.5294,
-            "fair_odds": -132,
-            "edge": 0.0401,
-            "edge_at_price": 0.0043,
-            "ev": 0.0075,
-            "tier": "Low",
+            "odds": -163.0,
+            "model_raw": 0.684,
+            "model_prob": 0.6425,
+            "market_prob": 0.5802,
+            "fair_odds": -180,
+            "edge": 0.0623,
+            "edge_at_price": 0.0227,
+            "ev": 0.0366,
+            "tier": "Medium",
             "data_quality": "High",
             "reasons": [
-              "Model over 2.5: 59.6% before shrink, this book's no-vig 52.9%.",
-              "Projection 3.12 (Poisson).",
-              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 17/31."
+              "Model over 2.5: 68.4% before shrink, this book's no-vig 58.0%.",
+              "Projection 3.58 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 11/21."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -126 or better and re-check injuries near start.",
+            "next_step": "Playable at -170 or better (current -163); re-check injuries/line 60 min before start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Jalen Green Under 2.5 ast",
+            "selection": "Isaiah Joe Under 2.5 ast",
             "side": "under",
             "line": 2.5,
-            "odds": -101.0,
-            "model_raw": 0.4038,
-            "model_prob": 0.4305,
-            "market_prob": 0.4706,
-            "fair_odds": 132,
-            "edge": -0.0401,
-            "edge_at_price": -0.072,
-            "ev": -0.1432,
+            "odds": 123.0,
+            "model_raw": 0.316,
+            "model_prob": 0.3575,
+            "market_prob": 0.4198,
+            "fair_odds": 180,
+            "edge": -0.0623,
+            "edge_at_price": -0.0909,
+            "ev": -0.2027,
             "tier": "Low",
             "data_quality": "High",
             "reasons": [
-              "Model under 2.5: 40.4% before shrink, this book's no-vig 47.1%.",
-              "Projection 3.12 (Poisson).",
-              "Hit rate over L5 2/5, L10 6/10, L20 11/20, all 17/31."
+              "Model under 2.5: 31.6% before shrink, this book's no-vig 42.0%.",
+              "Projection 3.58 (Poisson).",
+              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 11/21."
             ],
             "flags": [],
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +137 or better.",
+            "next_step": "Pass. Only interesting at +185 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Isaiah Joe",
+      "player_id": "4395702",
+      "team": "Detroit Pistons",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.82,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "12/20",
+        "all": "12/21"
+      },
+      "recent": [
+        1.0,
+        7.0,
+        2.0,
+        4.0,
+        0.0,
+        3.0,
+        3.0,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.903,
+          "fair_over": -931,
+          "fair_under": 931,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.884,
+          "fair_over": -759,
+          "fair_under": 759,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.736,
+          "fair_over": -278,
+          "fair_under": 278,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.666,
+          "fair_over": -200,
+          "fair_under": 200,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.523,
+          "fair_over": -110,
+          "fair_under": 110,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.402,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "3/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.32,
+          "fair_over": 212,
+          "fair_under": -212,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.216,
+          "fair_over": 364,
+          "fair_under": -364,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.189,
+          "fair_over": 430,
+          "fair_under": -430,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Isaiah Joe Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": -167.0,
+            "model_raw": 0.5234,
+            "model_prob": 0.5483,
+            "market_prob": 0.5857,
+            "fair_odds": -121,
+            "edge": -0.0374,
+            "edge_at_price": -0.0772,
+            "ev": -0.1234,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 52.3% before shrink, this book's no-vig 58.6%.",
+              "Projection 2.82 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 12/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -116 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Isaiah Joe Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": 126.0,
+            "model_raw": 0.4766,
+            "model_prob": 0.4517,
+            "market_prob": 0.4143,
+            "fair_odds": 121,
+            "edge": 0.0374,
+            "edge_at_price": 0.0092,
+            "ev": 0.0208,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 47.7% before shrink, this book's no-vig 41.4%.",
+              "Projection 2.82 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 12/20, all 12/21."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at +126 or better (current +126); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jalen Green",
+      "player_id": "4437244",
+      "team": "New Orleans Pelicans",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 20.5,
+      "projection": 21.1,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "13/20",
+        "all": "17/31"
+      },
+      "recent": [
+        16.0,
+        12.0,
+        20.0,
+        25.0,
+        25.0,
+        32.0,
+        26.0,
+        31.0,
+        9.0,
+        20.0
+      ],
+      "ladder": [
+        {
+          "line": 16.5,
+          "p_over": 0.712,
+          "fair_over": -248,
+          "fair_under": 248,
+          "L10": "7/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.682,
+          "fair_over": -214,
+          "fair_under": 214,
+          "L10": "7/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.649,
+          "fair_over": -185,
+          "fair_under": 185,
+          "L10": "7/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.615,
+          "fair_over": -160,
+          "fair_under": 160,
+          "L10": "7/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.521,
+          "fair_over": -109,
+          "fair_under": 109,
+          "L10": "5/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.486,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "5/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.45,
+          "fair_over": 122,
+          "fair_under": -122,
+          "L10": "5/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.416,
+          "fair_over": 140,
+          "fair_under": -140,
+          "L10": "5/10"
+        },
+        {
+          "line": 24.5,
+          "p_over": 0.383,
+          "fair_over": 161,
+          "fair_under": -161,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jalen Green Over 20.5 pra",
+            "side": "over",
+            "line": 20.5,
+            "odds": -105.0,
+            "model_raw": 0.5215,
+            "model_prob": 0.5048,
+            "market_prob": 0.4797,
+            "fair_odds": -102,
+            "edge": 0.0251,
+            "edge_at_price": -0.0074,
+            "ev": -0.0145,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 20.5: 52.1% before shrink, this book's no-vig 48.0%.",
+              "Projection 21.1 (Normal(sd 7.3)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 17/31."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +102 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jalen Green Under 20.5 pra",
+            "side": "under",
+            "line": 20.5,
+            "odds": -125.0,
+            "model_raw": 0.4785,
+            "model_prob": 0.4952,
+            "market_prob": 0.5203,
+            "fair_odds": 102,
+            "edge": -0.0251,
+            "edge_at_price": -0.0603,
+            "ev": -0.1086,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 20.5: 47.9% before shrink, this book's no-vig 52.0%.",
+              "Projection 21.1 (Normal(sd 7.3)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 13/20, all 17/31."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +106 or better.",
             "proven": false
           }
         }
