@@ -153,21 +153,15 @@
   "injuries": {
     "home": [
       {
-        "name": "Mike Evans",
-        "status": "Questionable",
-        "pos": "WR",
-        "key": false
-      },
-      {
-        "name": "Deebo Samuel Sr.",
-        "status": "Questionable",
-        "pos": "WR",
-        "key": false
-      },
-      {
         "name": "De'Zhaun Stribling",
         "status": "Injured Reserve",
         "pos": "WR",
+        "key": false
+      },
+      {
+        "name": "Upton Stout",
+        "status": "Questionable",
+        "pos": "CB",
         "key": false
       },
       {
@@ -177,23 +171,35 @@
         "key": false
       },
       {
-        "name": "Mykel Williams",
+        "name": "Ji'Ayir Brown",
         "status": "Questionable",
-        "pos": "DE",
+        "pos": "S",
+        "key": false
+      },
+      {
+        "name": "Siran Neal",
+        "status": "Questionable",
+        "pos": "S",
         "key": false
       }
     ],
     "away": [
       {
-        "name": "Jeremiah Trotter Jr.",
-        "status": "Injured Reserve",
-        "pos": "LB",
+        "name": "Jalen Carter",
+        "status": "Questionable",
+        "pos": "DT",
         "key": false
       },
       {
-        "name": "Riq Woolen",
+        "name": "Jihaad Campbell",
         "status": "Questionable",
-        "pos": "CB",
+        "pos": "LB",
+        "key": true
+      },
+      {
+        "name": "Darius Cooper",
+        "status": "Questionable",
+        "pos": "WR",
         "key": false
       },
       {
@@ -203,16 +209,10 @@
         "key": false
       },
       {
-        "name": "Jonathan Jones",
+        "name": "Nolan Smith Jr.",
         "status": "Questionable",
-        "pos": "CB",
-        "key": false
-      },
-      {
-        "name": "Darius Cooper",
-        "status": "Questionable",
-        "pos": "WR",
-        "key": false
+        "pos": "LB",
+        "key": true
       }
     ]
   },
@@ -1694,13 +1694,13 @@
       "team": "San Francisco 49ers",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
-      "line": 13.5,
+      "line": 12.5,
       "projection": 17.21,
       "hit_rates": {
         "L5": "2/5",
         "L10": "5/10",
         "L20": "14/20",
-        "all": "16/25"
+        "all": "17/25"
       },
       "recent": [
         4.0,
@@ -1715,6 +1715,13 @@
         6.0
       ],
       "ladder": [
+        {
+          "line": 8.5,
+          "p_over": 0.697,
+          "fair_over": -230,
+          "fair_under": 230,
+          "L10": "6/10"
+        },
         {
           "line": 9.5,
           "p_over": 0.68,
@@ -1770,13 +1777,6 @@
           "fair_over": 106,
           "fair_under": -106,
           "L10": "4/10"
-        },
-        {
-          "line": 17.5,
-          "p_over": 0.465,
-          "fair_over": 115,
-          "fair_under": -115,
-          "L10": "4/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1788,55 +1788,57 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brock Purdy Over 13.5 rush_yds",
+            "selection": "Brock Purdy Over 12.5 rush_yds",
             "side": "over",
-            "line": 13.5,
-            "odds": -113.0,
-            "model_raw": 0.5763,
-            "model_prob": 0.5392,
-            "market_prob": 0.5021,
-            "fair_odds": -117,
-            "edge": 0.0371,
-            "edge_at_price": 0.0087,
-            "ev": 0.0164,
+            "line": 12.5,
+            "odds": -117.0,
+            "model_raw": 0.596,
+            "model_prob": 0.5527,
+            "market_prob": 0.5094,
+            "fair_odds": -124,
+            "edge": 0.0433,
+            "edge_at_price": 0.0135,
+            "ev": 0.0251,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 13.5: 57.6% before shrink, this book's no-vig 50.2%.",
+              "Model over 12.5: 59.6% before shrink, this book's no-vig 50.9%.",
               "Projection 17.21 (Normal(sd 12.4)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 14/20, all 16/25."
+              "Hit rate over L5 2/5, L10 5/10, L20 14/20, all 17/25."
             ],
             "flags": [
               "current season only 14 games; added 11 from prior season (role/team may differ)"
             ],
             "caution": [
-              "thin data: current season only 14 games; added 11 from prior season (role/team may differ)"
+              "thin data: current season only 14 games; added 11 from prior season (role/team may differ)",
+              "downgraded Medium -> Low",
+              "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -112 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -118 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brock Purdy Under 13.5 rush_yds",
+            "selection": "Brock Purdy Under 12.5 rush_yds",
             "side": "under",
-            "line": 13.5,
-            "odds": -111.0,
-            "model_raw": 0.4237,
-            "model_prob": 0.4608,
-            "market_prob": 0.4979,
-            "fair_odds": 117,
-            "edge": -0.0371,
-            "edge_at_price": -0.0653,
-            "ev": -0.1241,
+            "line": 12.5,
+            "odds": -108.0,
+            "model_raw": 0.404,
+            "model_prob": 0.4473,
+            "market_prob": 0.4906,
+            "fair_odds": 124,
+            "edge": -0.0433,
+            "edge_at_price": -0.0719,
+            "ev": -0.1386,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 13.5: 42.4% before shrink, this book's no-vig 49.8%.",
+              "Model under 12.5: 40.4% before shrink, this book's no-vig 49.1%.",
               "Projection 17.21 (Normal(sd 12.4)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 14/20, all 16/25."
+              "Hit rate over L5 2/5, L10 5/10, L20 14/20, all 17/25."
             ],
             "flags": [
               "current season only 14 games; added 11 from prior season (role/team may differ)"
@@ -1845,7 +1847,7 @@
               "thin data: current season only 14 games; added 11 from prior season (role/team may differ)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +121 or better.",
+            "next_step": "Pass. Only interesting at +128 or better.",
             "proven": false
           }
         }
@@ -1857,7 +1859,7 @@
       "team": "San Francisco 49ers",
       "stat": "pass_yds",
       "stat_label": "Pass yds",
-      "line": 240.5,
+      "line": 247.5,
       "projection": 260.52,
       "hit_rates": {
         "L5": "3/5",
@@ -1879,67 +1881,67 @@
       ],
       "ladder": [
         {
-          "line": 232.5,
-          "p_over": 0.649,
-          "fair_over": -185,
-          "fair_under": 185,
+          "line": 239.5,
+          "p_over": 0.62,
+          "fair_over": -163,
+          "fair_under": 163,
           "L10": "6/10"
         },
         {
-          "line": 234.5,
-          "p_over": 0.641,
-          "fair_over": -178,
-          "fair_under": 178,
+          "line": 241.5,
+          "p_over": 0.612,
+          "fair_over": -158,
+          "fair_under": 158,
           "L10": "6/10"
         },
         {
-          "line": 236.5,
-          "p_over": 0.633,
-          "fair_over": -172,
-          "fair_under": 172,
+          "line": 243.5,
+          "p_over": 0.603,
+          "fair_over": -152,
+          "fair_under": 152,
           "L10": "6/10"
         },
         {
-          "line": 238.5,
-          "p_over": 0.624,
-          "fair_over": -166,
-          "fair_under": 166,
+          "line": 245.5,
+          "p_over": 0.595,
+          "fair_over": -147,
+          "fair_under": 147,
           "L10": "6/10"
         },
         {
-          "line": 240.5,
-          "p_over": 0.616,
-          "fair_over": -160,
-          "fair_under": 160,
+          "line": 247.5,
+          "p_over": 0.586,
+          "fair_over": -142,
+          "fair_under": 142,
           "L10": "6/10"
         },
         {
-          "line": 242.5,
-          "p_over": 0.608,
-          "fair_over": -155,
-          "fair_under": 155,
+          "line": 249.5,
+          "p_over": 0.578,
+          "fair_over": -137,
+          "fair_under": 137,
           "L10": "6/10"
         },
         {
-          "line": 244.5,
-          "p_over": 0.599,
-          "fair_over": -150,
-          "fair_under": 150,
+          "line": 251.5,
+          "p_over": 0.569,
+          "fair_over": -132,
+          "fair_under": 132,
           "L10": "6/10"
         },
         {
-          "line": 246.5,
-          "p_over": 0.591,
-          "fair_over": -144,
-          "fair_under": 144,
+          "line": 253.5,
+          "p_over": 0.56,
+          "fair_over": -127,
+          "fair_under": 127,
           "L10": "6/10"
         },
         {
-          "line": 248.5,
-          "p_over": 0.582,
-          "fair_over": -139,
-          "fair_under": 139,
-          "L10": "6/10"
+          "line": 255.5,
+          "p_over": 0.522,
+          "fair_over": -109,
+          "fair_under": 109,
+          "L10": "5/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -1951,21 +1953,21 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brock Purdy Over 240.5 pass_yds",
+            "selection": "Brock Purdy Over 247.5 pass_yds",
             "side": "over",
-            "line": 240.5,
+            "line": 247.5,
             "odds": -113.0,
-            "model_raw": 0.6161,
-            "model_prob": 0.5591,
+            "model_raw": 0.5863,
+            "model_prob": 0.5442,
             "market_prob": 0.5021,
-            "fair_odds": -127,
-            "edge": 0.057,
-            "edge_at_price": 0.0286,
-            "ev": 0.0539,
+            "fair_odds": -119,
+            "edge": 0.0421,
+            "edge_at_price": 0.0137,
+            "ev": 0.0258,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 240.5: 61.6% before shrink, this book's no-vig 50.2%.",
+              "Model over 247.5: 58.6% before shrink, this book's no-vig 50.2%.",
               "Projection 260.52 (Normal(sd 58.6)).",
               "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 14/25."
             ],
@@ -1978,28 +1980,28 @@
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -121 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -114 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Brock Purdy Under 240.5 pass_yds",
+            "selection": "Brock Purdy Under 247.5 pass_yds",
             "side": "under",
-            "line": 240.5,
+            "line": 247.5,
             "odds": -111.0,
-            "model_raw": 0.3839,
-            "model_prob": 0.4409,
+            "model_raw": 0.4137,
+            "model_prob": 0.4558,
             "market_prob": 0.4979,
-            "fair_odds": 127,
-            "edge": -0.057,
-            "edge_at_price": -0.0852,
-            "ev": -0.1619,
+            "fair_odds": 119,
+            "edge": -0.0421,
+            "edge_at_price": -0.0703,
+            "ev": -0.1336,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 240.5: 38.4% before shrink, this book's no-vig 49.8%.",
+              "Model under 247.5: 41.4% before shrink, this book's no-vig 49.8%.",
               "Projection 260.52 (Normal(sd 58.6)).",
               "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 14/25."
             ],
@@ -2009,320 +2011,6 @@
             "caution": [
               "thin data: current season only 14 games; added 11 from prior season (role/team may differ)"
             ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +131 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Christian McCaffrey",
-      "player_id": "3117251",
-      "team": "San Francisco 49ers",
-      "stat": "rush_yds",
-      "stat_label": "Rush yds",
-      "line": 65.5,
-      "projection": 56.16,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "3/10",
-        "L20": "6/15",
-        "all": "6/15"
-      },
-      "recent": [
-        20.0,
-        39.0,
-        69.0,
-        95.0,
-        55.0,
-        49.0,
-        62.0,
-        68.0,
-        39.0,
-        64.0
-      ],
-      "ladder": [
-        {
-          "line": 57.5,
-          "p_over": 0.482,
-          "fair_over": 107,
-          "fair_under": -107,
-          "L10": "5/10"
-        },
-        {
-          "line": 59.5,
-          "p_over": 0.456,
-          "fair_over": 119,
-          "fair_under": -119,
-          "L10": "5/10"
-        },
-        {
-          "line": 61.5,
-          "p_over": 0.43,
-          "fair_over": 132,
-          "fair_under": -132,
-          "L10": "5/10"
-        },
-        {
-          "line": 63.5,
-          "p_over": 0.376,
-          "fair_over": 166,
-          "fair_under": -166,
-          "L10": "4/10"
-        },
-        {
-          "line": 65.5,
-          "p_over": 0.323,
-          "fair_over": 210,
-          "fair_under": -210,
-          "L10": "3/10"
-        },
-        {
-          "line": 67.5,
-          "p_over": 0.3,
-          "fair_over": 233,
-          "fair_under": -233,
-          "L10": "3/10"
-        },
-        {
-          "line": 69.5,
-          "p_over": 0.22,
-          "fair_over": 355,
-          "fair_under": -355,
-          "L10": "1/10"
-        },
-        {
-          "line": 71.5,
-          "p_over": 0.2,
-          "fair_over": 401,
-          "fair_under": -401,
-          "L10": "1/10"
-        },
-        {
-          "line": 73.5,
-          "p_over": 0.181,
-          "fair_over": 453,
-          "fair_under": -453,
-          "L10": "1/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Christian McCaffrey Over 65.5 rush_yds",
-            "side": "over",
-            "line": 65.5,
-            "odds": -113.0,
-            "model_raw": 0.3229,
-            "model_prob": 0.3946,
-            "market_prob": 0.5021,
-            "fair_odds": 153,
-            "edge": -0.1075,
-            "edge_at_price": -0.1359,
-            "ev": -0.2562,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 65.5: 32.3% before shrink, this book's no-vig 50.2%.",
-              "Projection 56.16 (Normal(sd 19.6)).",
-              "Hit rate over L5 2/5, L10 3/10, L20 6/15, all 6/15."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (32% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (32% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
-            ],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +158 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Christian McCaffrey Under 65.5 rush_yds",
-            "side": "under",
-            "line": 65.5,
-            "odds": -111.0,
-            "model_raw": 0.6771,
-            "model_prob": 0.6054,
-            "market_prob": 0.4979,
-            "fair_odds": -153,
-            "edge": 0.1075,
-            "edge_at_price": 0.0794,
-            "ev": 0.1508,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 65.5: 67.7% before shrink, this book's no-vig 49.8%.",
-              "Projection 56.16 (Normal(sd 19.6)).",
-              "Hit rate over L5 2/5, L10 3/10, L20 6/15, all 6/15."
-            ],
-            "flags": [],
-            "caution": [
-              "model far from market (68% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Medium",
-              "model far from market (68% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
-              "downgraded High -> Low"
-            ],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Monitor only; if anything, wait for -146 or better and re-check injuries near start.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Christian McCaffrey",
-      "player_id": "3117251",
-      "team": "San Francisco 49ers",
-      "stat": "rec_yds",
-      "stat_label": "Rec yds",
-      "line": 38.5,
-      "projection": 51.58,
-      "hit_rates": {
-        "L5": "2/5",
-        "L10": "5/10",
-        "L20": "7/15",
-        "all": "7/15"
-      },
-      "recent": [
-        27.0,
-        113.0,
-        37.0,
-        43.0,
-        26.0,
-        13.0,
-        161.0,
-        19.0,
-        61.0,
-        53.0
-      ],
-      "ladder": [
-        {
-          "line": 30.5,
-          "p_over": 0.648,
-          "fair_over": -184,
-          "fair_under": 184,
-          "L10": "6/10"
-        },
-        {
-          "line": 32.5,
-          "p_over": 0.637,
-          "fair_over": -176,
-          "fair_under": 176,
-          "L10": "6/10"
-        },
-        {
-          "line": 34.5,
-          "p_over": 0.626,
-          "fair_over": -168,
-          "fair_under": 168,
-          "L10": "6/10"
-        },
-        {
-          "line": 36.5,
-          "p_over": 0.615,
-          "fair_over": -160,
-          "fair_under": 160,
-          "L10": "6/10"
-        },
-        {
-          "line": 38.5,
-          "p_over": 0.575,
-          "fair_over": -135,
-          "fair_under": 135,
-          "L10": "5/10"
-        },
-        {
-          "line": 40.5,
-          "p_over": 0.564,
-          "fair_over": -129,
-          "fair_under": 129,
-          "L10": "5/10"
-        },
-        {
-          "line": 42.5,
-          "p_over": 0.553,
-          "fair_over": -123,
-          "fair_under": 123,
-          "L10": "5/10"
-        },
-        {
-          "line": 44.5,
-          "p_over": 0.512,
-          "fair_over": -105,
-          "fair_under": 105,
-          "L10": "4/10"
-        },
-        {
-          "line": 46.5,
-          "p_over": 0.5,
-          "fair_over": -100,
-          "fair_under": 100,
-          "L10": "4/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Christian McCaffrey Over 38.5 rec_yds",
-            "side": "over",
-            "line": 38.5,
-            "odds": -111.0,
-            "model_raw": 0.5752,
-            "model_prob": 0.5443,
-            "market_prob": 0.4979,
-            "fair_odds": -119,
-            "edge": 0.0464,
-            "edge_at_price": 0.0182,
-            "ev": 0.0346,
-            "tier": "Medium",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 38.5: 57.5% before shrink, this book's no-vig 49.8%.",
-              "Projection 51.58 (Normal(sd 44.5)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 7/15, all 7/15."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Playable at -114 or better (current -111); re-check injuries/line 60 min before start.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Christian McCaffrey Under 38.5 rec_yds",
-            "side": "under",
-            "line": 38.5,
-            "odds": -113.0,
-            "model_raw": 0.4248,
-            "model_prob": 0.4557,
-            "market_prob": 0.5021,
-            "fair_odds": 119,
-            "edge": -0.0464,
-            "edge_at_price": -0.0748,
-            "ev": -0.141,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 38.5: 42.5% before shrink, this book's no-vig 50.2%.",
-              "Projection 51.58 (Normal(sd 44.5)).",
-              "Hit rate over L5 2/5, L10 5/10, L20 7/15, all 7/15."
-            ],
-            "flags": [],
-            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +124 or better.",
             "proven": false
@@ -2412,18 +2100,18 @@
             "selection": "Christian McCaffrey Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": -290.0,
+            "odds": -320.0,
             "model_raw": 0.7114,
-            "model_prob": 0.7115,
-            "market_prob": 0.7116,
-            "fair_odds": -247,
-            "edge": -0.0001,
-            "edge_at_price": -0.0321,
-            "ev": -0.0432,
+            "model_prob": 0.7203,
+            "market_prob": 0.7291,
+            "fair_odds": -257,
+            "edge": -0.0088,
+            "edge_at_price": -0.0417,
+            "ev": -0.0547,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 71.1% before shrink, this book's no-vig 71.2%.",
+              "Model over 0.5: 71.1% before shrink, this book's no-vig 72.9%.",
               "Projection 1.17 (Poisson).",
               "Hit rate over L5 3/5, L10 8/10, L20 12/15, all 12/15."
             ],
@@ -2432,7 +2120,313 @@
             ],
             "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at -231 or better.",
+            "next_step": "Pass. Only interesting at -240 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Christian McCaffrey",
+      "player_id": "3117251",
+      "team": "San Francisco 49ers",
+      "stat": "rec_yds",
+      "stat_label": "Rec yds",
+      "line": 37.5,
+      "projection": 51.58,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "7/15",
+        "all": "7/15"
+      },
+      "recent": [
+        27.0,
+        113.0,
+        37.0,
+        43.0,
+        26.0,
+        13.0,
+        161.0,
+        19.0,
+        61.0,
+        53.0
+      ],
+      "ladder": [
+        {
+          "line": 29.5,
+          "p_over": 0.653,
+          "fair_over": -188,
+          "fair_under": 188,
+          "L10": "6/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.642,
+          "fair_over": -180,
+          "fair_under": 180,
+          "L10": "6/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.632,
+          "fair_over": -172,
+          "fair_under": 172,
+          "L10": "6/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.621,
+          "fair_over": -164,
+          "fair_under": 164,
+          "L10": "6/10"
+        },
+        {
+          "line": 37.5,
+          "p_over": 0.581,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "5/10"
+        },
+        {
+          "line": 39.5,
+          "p_over": 0.57,
+          "fair_over": -132,
+          "fair_under": 132,
+          "L10": "5/10"
+        },
+        {
+          "line": 41.5,
+          "p_over": 0.558,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "5/10"
+        },
+        {
+          "line": 43.5,
+          "p_over": 0.518,
+          "fair_over": -107,
+          "fair_under": 107,
+          "L10": "4/10"
+        },
+        {
+          "line": 45.5,
+          "p_over": 0.506,
+          "fair_over": -102,
+          "fair_under": 102,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Over 37.5 rec_yds",
+            "side": "over",
+            "line": 37.5,
+            "odds": -111.0,
+            "model_raw": 0.5807,
+            "model_prob": 0.5476,
+            "market_prob": 0.4979,
+            "fair_odds": -121,
+            "edge": 0.0497,
+            "edge_at_price": 0.0215,
+            "ev": 0.0409,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 37.5: 58.1% before shrink, this book's no-vig 49.8%.",
+              "Projection 51.58 (Normal(sd 44.5)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 7/15, all 7/15."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -116 or better (current -111); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Under 37.5 rec_yds",
+            "side": "under",
+            "line": 37.5,
+            "odds": -113.0,
+            "model_raw": 0.4193,
+            "model_prob": 0.4524,
+            "market_prob": 0.5021,
+            "fair_odds": 121,
+            "edge": -0.0497,
+            "edge_at_price": -0.0781,
+            "ev": -0.1472,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 37.5: 41.9% before shrink, this book's no-vig 50.2%.",
+              "Projection 51.58 (Normal(sd 44.5)).",
+              "Hit rate over L5 2/5, L10 5/10, L20 7/15, all 7/15."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +125 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Christian McCaffrey",
+      "player_id": "3117251",
+      "team": "San Francisco 49ers",
+      "stat": "rush_yds",
+      "stat_label": "Rush yds",
+      "line": 62.5,
+      "projection": 56.16,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "7/15",
+        "all": "7/15"
+      },
+      "recent": [
+        20.0,
+        39.0,
+        69.0,
+        95.0,
+        55.0,
+        49.0,
+        62.0,
+        68.0,
+        39.0,
+        64.0
+      ],
+      "ladder": [
+        {
+          "line": 54.5,
+          "p_over": 0.551,
+          "fair_over": -123,
+          "fair_under": 123,
+          "L10": "6/10"
+        },
+        {
+          "line": 56.5,
+          "p_over": 0.496,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "5/10"
+        },
+        {
+          "line": 58.5,
+          "p_over": 0.469,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "5/10"
+        },
+        {
+          "line": 60.5,
+          "p_over": 0.443,
+          "fair_over": 126,
+          "fair_under": -126,
+          "L10": "5/10"
+        },
+        {
+          "line": 62.5,
+          "p_over": 0.389,
+          "fair_over": 157,
+          "fair_under": -157,
+          "L10": "4/10"
+        },
+        {
+          "line": 64.5,
+          "p_over": 0.335,
+          "fair_over": 199,
+          "fair_under": -199,
+          "L10": "3/10"
+        },
+        {
+          "line": 66.5,
+          "p_over": 0.311,
+          "fair_over": 221,
+          "fair_under": -221,
+          "L10": "3/10"
+        },
+        {
+          "line": 68.5,
+          "p_over": 0.26,
+          "fair_over": 285,
+          "fair_under": -285,
+          "L10": "2/10"
+        },
+        {
+          "line": 70.5,
+          "p_over": 0.21,
+          "fair_over": 377,
+          "fair_under": -377,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Over 62.5 rush_yds",
+            "side": "over",
+            "line": 62.5,
+            "odds": -113.0,
+            "model_raw": 0.3886,
+            "model_prob": 0.434,
+            "market_prob": 0.5021,
+            "fair_odds": 130,
+            "edge": -0.0681,
+            "edge_at_price": -0.0965,
+            "ev": -0.1819,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 62.5: 38.9% before shrink, this book's no-vig 50.2%.",
+              "Projection 56.16 (Normal(sd 19.6)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 7/15, all 7/15."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +135 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Christian McCaffrey Under 62.5 rush_yds",
+            "side": "under",
+            "line": 62.5,
+            "odds": -111.0,
+            "model_raw": 0.6114,
+            "model_prob": 0.566,
+            "market_prob": 0.4979,
+            "fair_odds": -130,
+            "edge": 0.0681,
+            "edge_at_price": 0.0399,
+            "ev": 0.0759,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 62.5: 61.1% before shrink, this book's no-vig 49.8%.",
+              "Projection 56.16 (Normal(sd 19.6)).",
+              "Hit rate over L5 2/5, L10 4/10, L20 7/15, all 7/15."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -125 or better (current -111); re-check injuries/line 60 min before start.",
             "proven": false
           }
         }
@@ -2521,18 +2515,18 @@
             "selection": "Dallas Goedert Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": 450.0,
+            "odds": 500.0,
             "model_raw": 0.2548,
-            "model_prob": 0.2144,
-            "market_prob": 0.174,
-            "fair_odds": 366,
-            "edge": 0.0404,
-            "edge_at_price": 0.0326,
-            "ev": 0.1792,
+            "model_prob": 0.2072,
+            "market_prob": 0.1595,
+            "fair_odds": 383,
+            "edge": 0.0476,
+            "edge_at_price": 0.0405,
+            "ev": 0.2429,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 25.5% before shrink, this book's no-vig 17.4%.",
+              "Model over 0.5: 25.5% before shrink, this book's no-vig 16.0%.",
               "Projection 0.36 (Poisson).",
               "Hit rate over L5 0/5, L10 1/10, L20 6/20, all 10/25."
             ],
@@ -2546,7 +2540,7 @@
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for +376 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for +392 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -2558,7 +2552,7 @@
       "team": "Philadelphia Eagles",
       "stat": "rec_yds",
       "stat_label": "Rec yds",
-      "line": 25.5,
+      "line": 26.5,
       "projection": 39.22,
       "hit_rates": {
         "L5": "4/5",
@@ -2579,13 +2573,6 @@
         77.0
       ],
       "ladder": [
-        {
-          "line": 21.5,
-          "p_over": 0.784,
-          "fair_over": -363,
-          "fair_under": 363,
-          "L10": "8/10"
-        },
         {
           "line": 22.5,
           "p_over": 0.775,
@@ -2641,6 +2628,13 @@
           "fair_over": -238,
           "fair_under": 238,
           "L10": "8/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.664,
+          "fair_over": -198,
+          "fair_under": 198,
+          "L10": "7/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
@@ -2652,21 +2646,21 @@
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Dallas Goedert Over 25.5 rec_yds",
+            "selection": "Dallas Goedert Over 26.5 rec_yds",
             "side": "over",
-            "line": 25.5,
-            "odds": -115.0,
-            "model_raw": 0.7468,
-            "model_prob": 0.6266,
-            "market_prob": 0.5063,
-            "fair_odds": -168,
-            "edge": 0.1202,
-            "edge_at_price": 0.0917,
-            "ev": 0.1714,
+            "line": 26.5,
+            "odds": -109.0,
+            "model_raw": 0.7366,
+            "model_prob": 0.6151,
+            "market_prob": 0.4937,
+            "fair_odds": -160,
+            "edge": 0.1215,
+            "edge_at_price": 0.0936,
+            "ev": 0.1795,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 25.5: 74.7% before shrink, this book's no-vig 50.6%.",
+              "Model over 26.5: 73.7% before shrink, this book's no-vig 49.4%.",
               "Projection 39.22 (Normal(sd 20.8)).",
               "Hit rate over L5 4/5, L10 8/10, L20 15/20, all 18/25."
             ],
@@ -2675,34 +2669,34 @@
             ],
             "caution": [
               "thin data: current season only 10 games; added 15 from prior season (role/team may differ)",
-              "model far from market (75% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (74% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
-              "model far from market (75% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (74% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -159 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -152 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Dallas Goedert Under 25.5 rec_yds",
+            "selection": "Dallas Goedert Under 26.5 rec_yds",
             "side": "under",
-            "line": 25.5,
-            "odds": -109.0,
-            "model_raw": 0.2532,
-            "model_prob": 0.3734,
-            "market_prob": 0.4937,
-            "fair_odds": 168,
-            "edge": -0.1202,
-            "edge_at_price": -0.1481,
-            "ev": -0.284,
+            "line": 26.5,
+            "odds": -115.0,
+            "model_raw": 0.2634,
+            "model_prob": 0.3849,
+            "market_prob": 0.5063,
+            "fair_odds": 160,
+            "edge": -0.1215,
+            "edge_at_price": -0.15,
+            "ev": -0.2805,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 25.5: 25.3% before shrink, this book's no-vig 49.4%.",
+              "Model under 26.5: 26.3% before shrink, this book's no-vig 50.6%.",
               "Projection 39.22 (Normal(sd 20.8)).",
               "Hit rate over L5 4/5, L10 8/10, L20 15/20, all 18/25."
             ],
@@ -2711,11 +2705,11 @@
             ],
             "caution": [
               "thin data: current season only 10 games; added 15 from prior season (role/team may differ)",
-              "model far from market (25% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
-              "model far from market (25% vs 49%): usually means the model is missing info (lineups, motivation, SOS)"
+              "model far from market (26% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (26% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +173 or better.",
+            "next_step": "Pass. Only interesting at +165 or better.",
             "proven": false
           }
         }
@@ -2796,7 +2790,7 @@
         "current season only 10 games; added 15 from prior season (role/team may differ)",
         "only one side's price given; market no-vig assumes a standard ~4.5% hold"
       ],
-      "status": null,
+      "status": "Questionable: Smith didn't practice Wednesday due to a calf injury.",
       "sides": {
         "over": {
           "draftkings": {
@@ -2804,18 +2798,18 @@
             "selection": "DeVonta Smith Anytime TD",
             "side": "over",
             "line": 0.5,
-            "odds": 275.0,
+            "odds": 280.0,
             "model_raw": 0.4323,
-            "model_prob": 0.3438,
-            "market_prob": 0.2552,
-            "fair_odds": 191,
-            "edge": 0.0886,
-            "edge_at_price": 0.0771,
-            "ev": 0.2891,
+            "model_prob": 0.3421,
+            "market_prob": 0.2518,
+            "fair_odds": 192,
+            "edge": 0.0902,
+            "edge_at_price": 0.0789,
+            "ev": 0.2998,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 0.5: 43.2% before shrink, this book's no-vig 25.5%.",
+              "Model over 0.5: 43.2% before shrink, this book's no-vig 25.2%.",
               "Projection 0.5 (Poisson).",
               "Hit rate over L5 3/5, L10 5/10, L20 7/20, all 8/25."
             ],
@@ -2824,14 +2818,15 @@
               "only one side's price given; market no-vig assumes a standard ~4.5% hold"
             ],
             "caution": [
+              "injury news: listed Questionable: Smith didn't practice Wednesday due to a calf injury.",
               "thin data: current season only 10 games; added 15 from prior season (role/team may differ)",
-              "model far from market (43% vs 26%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (43% vs 25%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
-              "model far from market (43% vs 26%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (43% vs 25%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for +197 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for +198 or better and re-check injuries near start.",
             "proven": false
           }
         }
@@ -2843,13 +2838,13 @@
       "team": "Philadelphia Eagles",
       "stat": "rec_yds",
       "stat_label": "Rec yds",
-      "line": 50.5,
+      "line": 49.5,
       "projection": 72.49,
       "hit_rates": {
         "L5": "3/5",
         "L10": "7/10",
-        "L20": "11/20",
-        "all": "14/25"
+        "L20": "12/20",
+        "all": "15/25"
       },
       "recent": [
         44.0,
@@ -2865,66 +2860,66 @@
       ],
       "ladder": [
         {
-          "line": 42.5,
-          "p_over": 0.73,
-          "fair_over": -271,
-          "fair_under": 271,
+          "line": 41.5,
+          "p_over": 0.735,
+          "fair_over": -277,
+          "fair_under": 277,
           "L10": "8/10"
         },
         {
-          "line": 44.5,
-          "p_over": 0.693,
-          "fair_over": -225,
-          "fair_under": 225,
+          "line": 43.5,
+          "p_over": 0.726,
+          "fair_over": -265,
+          "fair_under": 265,
+          "L10": "8/10"
+        },
+        {
+          "line": 45.5,
+          "p_over": 0.688,
+          "fair_over": -221,
+          "fair_under": 221,
           "L10": "7/10"
         },
         {
-          "line": 46.5,
-          "p_over": 0.684,
-          "fair_over": -216,
-          "fair_under": 216,
+          "line": 47.5,
+          "p_over": 0.679,
+          "fair_over": -212,
+          "fair_under": 212,
           "L10": "7/10"
         },
         {
-          "line": 48.5,
-          "p_over": 0.675,
-          "fair_over": -208,
-          "fair_under": 208,
+          "line": 49.5,
+          "p_over": 0.67,
+          "fair_over": -203,
+          "fair_under": 203,
           "L10": "7/10"
         },
         {
-          "line": 50.5,
-          "p_over": 0.666,
-          "fair_over": -199,
-          "fair_under": 199,
+          "line": 51.5,
+          "p_over": 0.661,
+          "fair_over": -195,
+          "fair_under": 195,
           "L10": "7/10"
         },
         {
-          "line": 52.5,
-          "p_over": 0.657,
-          "fair_over": -191,
-          "fair_under": 191,
-          "L10": "7/10"
-        },
-        {
-          "line": 54.5,
-          "p_over": 0.618,
-          "fair_over": -162,
-          "fair_under": 162,
+          "line": 53.5,
+          "p_over": 0.623,
+          "fair_over": -165,
+          "fair_under": 165,
           "L10": "6/10"
         },
         {
-          "line": 56.5,
-          "p_over": 0.608,
-          "fair_over": -155,
-          "fair_under": 155,
+          "line": 55.5,
+          "p_over": 0.613,
+          "fair_over": -159,
+          "fair_under": 159,
           "L10": "6/10"
         },
         {
-          "line": 58.5,
-          "p_over": 0.599,
-          "fair_over": -149,
-          "fair_under": 149,
+          "line": 57.5,
+          "p_over": 0.604,
+          "fair_over": -152,
+          "fair_under": 152,
           "L10": "6/10"
         }
       ],
@@ -2932,33 +2927,34 @@
       "flags": [
         "current season only 10 games; added 15 from prior season (role/team may differ)"
       ],
-      "status": null,
+      "status": "Questionable: Smith didn't practice Wednesday due to a calf injury.",
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "DeVonta Smith Over 50.5 rec_yds",
+            "selection": "DeVonta Smith Over 49.5 rec_yds",
             "side": "over",
-            "line": 50.5,
+            "line": 49.5,
             "odds": -112.0,
-            "model_raw": 0.6658,
-            "model_prob": 0.5829,
+            "model_raw": 0.6704,
+            "model_prob": 0.5852,
             "market_prob": 0.5,
-            "fair_odds": -140,
-            "edge": 0.0829,
-            "edge_at_price": 0.0546,
-            "ev": 0.1033,
+            "fair_odds": -141,
+            "edge": 0.0852,
+            "edge_at_price": 0.0569,
+            "ev": 0.1077,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model over 50.5: 66.6% before shrink, this book's no-vig 50.0%.",
+              "Model over 49.5: 67.0% before shrink, this book's no-vig 50.0%.",
               "Projection 72.49 (Normal(sd 51.5)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/25."
+              "Hit rate over L5 3/5, L10 7/10, L20 12/20, all 15/25."
             ],
             "flags": [
               "current season only 10 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
+              "injury news: listed Questionable: Smith didn't practice Wednesday due to a calf injury.",
               "thin data: current season only 10 games; added 15 from prior season (role/team may differ)",
               "model far from market (67% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
               "downgraded Medium -> Low",
@@ -2966,41 +2962,42 @@
               "downgraded Medium -> Low"
             ],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -133 or better and re-check injuries near start.",
+            "next_step": "Monitor only; if anything, wait for -135 or better and re-check injuries near start.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "DeVonta Smith Under 50.5 rec_yds",
+            "selection": "DeVonta Smith Under 49.5 rec_yds",
             "side": "under",
-            "line": 50.5,
+            "line": 49.5,
             "odds": -112.0,
-            "model_raw": 0.3342,
-            "model_prob": 0.4171,
+            "model_raw": 0.3296,
+            "model_prob": 0.4148,
             "market_prob": 0.5,
-            "fair_odds": 140,
-            "edge": -0.0829,
-            "edge_at_price": -0.1112,
-            "ev": -0.2105,
+            "fair_odds": 141,
+            "edge": -0.0852,
+            "edge_at_price": -0.1135,
+            "ev": -0.2148,
             "tier": "Low",
             "data_quality": "Medium",
             "reasons": [
-              "Model under 50.5: 33.4% before shrink, this book's no-vig 50.0%.",
+              "Model under 49.5: 33.0% before shrink, this book's no-vig 50.0%.",
               "Projection 72.49 (Normal(sd 51.5)).",
-              "Hit rate over L5 3/5, L10 7/10, L20 11/20, all 14/25."
+              "Hit rate over L5 3/5, L10 7/10, L20 12/20, all 15/25."
             ],
             "flags": [
               "current season only 10 games; added 15 from prior season (role/team may differ)"
             ],
             "caution": [
+              "injury news: listed Questionable: Smith didn't practice Wednesday due to a calf injury.",
               "thin data: current season only 10 games; added 15 from prior season (role/team may differ)",
               "model far from market (33% vs 50%): usually means the model is missing info (lineups, motivation, SOS)",
               "model far from market (33% vs 50%): usually means the model is missing info (lineups, motivation, SOS)"
             ],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +145 or better.",
+            "next_step": "Pass. Only interesting at +146 or better.",
             "proven": false
           }
         }
