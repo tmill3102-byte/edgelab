@@ -23,7 +23,7 @@
     "id": "368"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -34,26 +34,33 @@
   "lines": {
     "draftkings": {
       "ml_home": -120.0,
-      "ml_away": 360.0,
       "ml_draw": 255.0,
-      "spread_home": -0.5,
-      "spread_home_odds": -135.0,
-      "spread_away": 0.5,
-      "spread_away_odds": -105.0,
+      "ml_away": 360.0,
       "total": 2.5,
+      "under_odds": -135.0,
       "over_odds": 105.0,
-      "under_odds": -135.0
+      "spread_home": -0.5,
+      "spread_home_odds": -130.0,
+      "spread_away": 0.5,
+      "spread_away_odds": -105.0
     }
   },
   "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "model_summary": "Expected goals LEE 1.57 \u2013 EVE 0.68 \u00b7 total 2.25",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.41 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WDWLW",
+    "away": "L5 DLLLD"
+  },
   "markets": [
     {
       "market": "1X2",
@@ -67,58 +74,27 @@
               "side": "home",
               "line": null,
               "odds": -120.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5865,
+              "model_prob": 0.5479,
+              "market_prob": 0.5222,
+              "fair_odds": -121,
+              "edge": 0.0257,
+              "edge_at_price": 0.0025,
+              "ev": 0.0045,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model LEE win 58.7% vs market no-vig 52.2%.",
+                "Expected goals LEE 1.57 - EVE 0.68 (Poisson).",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "EVE ML",
-              "side": "away",
-              "line": null,
-              "odds": 360.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes LEE 52%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Monitor only; if anything, wait for -116 or better and re-check injuries near start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +107,60 @@
               "side": "draw",
               "line": null,
               "odds": 255.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2523,
+              "model_prob": 0.2627,
+              "market_prob": 0.2697,
+              "fair_odds": 281,
+              "edge": -0.007,
+              "edge_at_price": -0.019,
+              "ev": -0.0673,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 25.2% vs market no-vig 27.0%.",
+                "Expected goals LEE 1.57 - EVE 0.68 (Poisson).",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Market makes Draw 27%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +288 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "EVE ML",
+              "side": "away",
+              "line": null,
+              "odds": 360.0,
+              "model_raw": 0.1612,
+              "model_prob": 0.1894,
+              "market_prob": 0.2081,
+              "fair_odds": 428,
+              "edge": -0.0188,
+              "edge_at_price": -0.028,
+              "ev": -0.129,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model EVE win 16.1% vs market no-vig 20.8%.",
+                "Expected goals LEE 1.57 - EVE 0.68 (Poisson).",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes EVE 21%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +439 or better.",
+              "proven": true
             }
           }
         }
@@ -167,27 +177,28 @@
               "selection": "LEE -0.5",
               "side": "home",
               "line": -0.5,
-              "odds": -135.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "odds": -130.0,
+              "model_raw": 0.5865,
+              "model_prob": 0.5494,
+              "market_prob": 0.5246,
+              "fair_odds": -122,
+              "edge": 0.0248,
+              "edge_at_price": -0.0159,
+              "ev": -0.0281,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model LEE -0.5 covers 58.6% vs market 52.5%.",
+                "Poisson xG LEE 1.57-0.68 EVE.",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -117 or better.",
+              "proven": true
             }
           }
         },
@@ -200,26 +211,27 @@
               "side": "away",
               "line": 0.5,
               "odds": -105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4135,
+              "model_prob": 0.4506,
+              "market_prob": 0.4754,
+              "fair_odds": 122,
+              "edge": -0.0248,
+              "edge_at_price": -0.0616,
+              "ev": -0.1202,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model EVE +0.5 covers 41.4% vs market 47.5%.",
+                "Poisson xG LEE 1.57-0.68 EVE.",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +126 or better.",
+              "proven": true
             }
           }
         }
@@ -229,38 +241,6 @@
       "market": "Total",
       "sides": [
         {
-          "side": "over",
-          "offers": {
-            "draftkings": {
-              "market": "Total",
-              "selection": "Over 2.5",
-              "side": "over",
-              "line": 2.5,
-              "odds": 105.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "under",
           "offers": {
             "draftkings": {
@@ -269,26 +249,60 @@
               "side": "under",
               "line": 2.5,
               "odds": -135.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.6098,
+              "model_prob": 0.5629,
+              "market_prob": 0.5408,
+              "fair_odds": -129,
+              "edge": 0.0221,
+              "edge_at_price": -0.0116,
+              "ev": -0.0202,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 2.5: 61.0% vs market 54.1%.",
+                "Projected total 2.2 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -123 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "over",
+          "offers": {
+            "draftkings": {
+              "market": "Total",
+              "selection": "Over 2.5",
+              "side": "over",
+              "line": 2.5,
+              "odds": 105.0,
+              "model_raw": 0.3902,
+              "model_prob": 0.4371,
+              "market_prob": 0.4592,
+              "fair_odds": 129,
+              "edge": -0.0221,
+              "edge_at_price": -0.0507,
+              "ev": -0.1039,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model over 2.5: 39.0% vs market 45.9%.",
+                "Projected total 2.2 from season/recent scoring & allowing averages (no pace/weather/lineup inputs).",
+                "EVE L5 DLLLD (MOV -0.4), LEE L5 WDWLW (MOV 0.7)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at +133 or better.",
+              "proven": true
             }
           }
         }

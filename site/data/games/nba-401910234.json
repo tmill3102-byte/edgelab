@@ -33,15 +33,15 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": 110.0,
-      "ml_away": -130.0,
-      "total": 213.5,
-      "over_odds": -110.0,
-      "under_odds": -110.0,
-      "spread_home": 2.5,
-      "spread_home_odds": -115.0,
-      "spread_away": -2.5,
-      "spread_away_odds": -105.0
+      "total": 212.5,
+      "over_odds": -108.0,
+      "under_odds": -112.0,
+      "ml_away": 103.0,
+      "ml_home": -122.0,
+      "spread_home": -1.5,
+      "spread_home_odds": -105.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -115.0
     }
   },
   "badge": null,
@@ -74,6 +74,24 @@
     ],
     "away": [
       {
+        "name": "Landry Shamet",
+        "status": "Out",
+        "pos": "G",
+        "key": false
+      },
+      {
+        "name": "Jalen Brunson",
+        "status": "Day-To-Day",
+        "pos": "G",
+        "key": true
+      },
+      {
+        "name": "OG Anunoby",
+        "status": "Out",
+        "pos": "F",
+        "key": false
+      },
+      {
         "name": "Miles McBride",
         "status": "Out",
         "pos": "G",
@@ -82,12 +100,6 @@
       {
         "name": "Mohamed Diawara",
         "status": "Out",
-        "pos": "F",
-        "key": false
-      },
-      {
-        "name": "Tyler Nickel",
-        "status": "Day-To-Day",
         "pos": "F",
         "key": false
       }
@@ -102,39 +114,6 @@
       "market": "ML",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "ML",
-              "selection": "PHX ML",
-              "side": "home",
-              "line": null,
-              "odds": 110.0,
-              "model_raw": 0.5157,
-              "model_prob": 0.4654,
-              "market_prob": 0.4573,
-              "fair_odds": 115,
-              "edge": 0.0081,
-              "edge_at_price": -0.0108,
-              "ev": -0.0227,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model PHX win 51.6% vs market no-vig 45.7%.",
-                "v2 projected margin PHX +0.5 (ratings PHX -0.5, NY +0.6, home edge 1.5); raw model 51.6%.",
-                "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
-                "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Market makes PHX 46%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
-              "next_step": "Pass. Only interesting at +119 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -142,27 +121,63 @@
               "selection": "NY ML",
               "side": "away",
               "line": null,
-              "odds": -130.0,
+              "odds": 103.0,
               "model_raw": 0.4843,
-              "model_prob": 0.5346,
-              "market_prob": 0.5427,
-              "fair_odds": -115,
-              "edge": -0.0081,
-              "edge_at_price": -0.0306,
-              "ev": -0.0542,
+              "model_prob": 0.4743,
+              "market_prob": 0.4727,
+              "fair_odds": 111,
+              "edge": 0.0016,
+              "edge_at_price": -0.0183,
+              "ev": -0.0372,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NY win 48.4% vs market no-vig 54.3%.",
+                "Model NY win 48.4% vs market no-vig 47.3%.",
                 "v2 projected margin PHX +0.5 (ratings PHX -0.5, NY +0.6, home edge 1.5); raw model 48.4%.",
                 "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
                 "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
               ],
               "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Jalen Brunson (Day-To-Day)",
+                "line move: price drifted against this side (-131 -> +103)"
+              ],
+              "case_against": "Market makes NY 47%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +115 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "ML",
+              "selection": "PHX ML",
+              "side": "home",
+              "line": null,
+              "odds": -122.0,
+              "model_raw": 0.5157,
+              "model_prob": 0.5257,
+              "market_prob": 0.5273,
+              "fair_odds": -111,
+              "edge": -0.0016,
+              "edge_at_price": -0.0239,
+              "ev": -0.0434,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model PHX win 51.6% vs market no-vig 52.7%.",
+                "v2 projected margin PHX +0.5 (ratings PHX -0.5, NY +0.6, home edge 1.5); raw model 51.6%.",
+                "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
+                "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 14% weight vs the market in log-odds for NBA moneylines; walk-forward High+Medium picks beat the closing line by +1.9% on average (n=145)"
+              ],
+              "flags": [],
               "caution": [],
-              "case_against": "Market makes NY 54%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
-              "next_step": "Pass. Only interesting at -110 or better.",
+              "case_against": "Market makes PHX 53%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -106 or better.",
               "proven": true
             }
           }
@@ -177,44 +192,11 @@
           "offers": {
             "draftkings": {
               "market": "Spread",
-              "selection": "PHX +2.5",
+              "selection": "PHX -1.5",
               "side": "home",
-              "line": 2.5,
-              "odds": -115.0,
-              "model_raw": 0.5946,
-              "model_prob": 0.5108,
-              "market_prob": 0.5108,
-              "fair_odds": -104,
-              "edge": 0.0,
-              "edge_at_price": -0.024,
-              "ev": -0.045,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model PHX +2.5 covers 59.5% vs market 51.1%.",
-                "Projected margin PHX +0.5 vs line PHX +2.5.",
-                "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
-                "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
-                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at -100 or better.",
-              "proven": false
-            }
-          }
-        },
-        {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "NY -2.5",
-              "side": "away",
-              "line": -2.5,
+              "line": -1.5,
               "odds": -105.0,
-              "model_raw": 0.4054,
+              "model_raw": 0.4678,
               "model_prob": 0.4892,
               "market_prob": 0.4892,
               "fair_odds": 104,
@@ -224,16 +206,53 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model NY -2.5 covers 40.5% vs market 48.9%.",
-                "Projected margin PHX +0.5 vs line PHX +2.5.",
+                "Model PHX -1.5 covers 46.8% vs market 48.9%.",
+                "Projected margin PHX +0.5 vs line PHX -1.5.",
                 "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
                 "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
                 "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
-              "caution": [],
+              "caution": [
+                "line move: spread moved against this side (+2.5 -> -1.5)"
+              ],
               "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
               "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": false
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "NY +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -115.0,
+              "model_raw": 0.5322,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
+              "edge": 0.0,
+              "edge_at_price": -0.024,
+              "ev": -0.045,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model NY +1.5 covers 53.2% vs market 51.1%.",
+                "Projected margin PHX +0.5 vs line PHX -1.5.",
+                "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
+                "pace: projected total -1.5 vs these teams' rating-only total (recent shot volume)",
+                "Backtest: the model showed no out-of-sample edge over the market for NBA spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
+              ],
+              "flags": [],
+              "caution": [
+                "injury news: key player status uncertain - Jalen Brunson (Day-To-Day)"
+              ],
+              "case_against": "Margin s.d. is ~12.5 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
+              "next_step": "Pass. Only interesting at -100 or better.",
               "proven": false
             }
           }
@@ -248,29 +267,27 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Over 213.5",
+              "selection": "Over 212.5",
               "side": "over",
-              "line": 213.5,
-              "odds": -110.0,
-              "model_raw": 0.5151,
-              "model_prob": 0.5026,
-              "market_prob": 0.5,
+              "line": 212.5,
+              "odds": -108.0,
+              "model_raw": 0.5358,
+              "model_prob": 0.5025,
+              "market_prob": 0.4957,
               "fair_odds": -101,
-              "edge": 0.0026,
-              "edge_at_price": -0.0212,
-              "ev": -0.0406,
+              "edge": 0.0068,
+              "edge_at_price": -0.0167,
+              "ev": -0.0322,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 213.5: 51.5% vs market 50.0%.",
-                "Projected total 214.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 212.5 -> 213.5.",
+                "Model over 212.5: 53.6% vs market 49.6%.",
+                "Projected total 214.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
                 "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
-              "caution": [
-                "line move: total already moved toward over (212.5 -> 213.5); value may be gone"
-              ],
+              "caution": [],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
               "next_step": "Pass. Only interesting at +103 or better.",
               "proven": true
@@ -282,29 +299,27 @@
           "offers": {
             "draftkings": {
               "market": "Total",
-              "selection": "Under 213.5",
+              "selection": "Under 212.5",
               "side": "under",
-              "line": 213.5,
-              "odds": -110.0,
-              "model_raw": 0.4849,
-              "model_prob": 0.4974,
-              "market_prob": 0.5,
+              "line": 212.5,
+              "odds": -112.0,
+              "model_raw": 0.4642,
+              "model_prob": 0.4975,
+              "market_prob": 0.5043,
               "fair_odds": 101,
-              "edge": -0.0026,
-              "edge_at_price": -0.0264,
-              "ev": -0.0503,
+              "edge": -0.0068,
+              "edge_at_price": -0.0308,
+              "ev": -0.0583,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 213.5: 48.5% vs market 50.0%.",
-                "Projected total 214.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs). Line moved 212.5 -> 213.5.",
+                "Model under 212.5: 46.4% vs market 50.4%.",
+                "Projected total 214.2 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
                 "NY L5 LLLWW (MOV 2.1), PHX L5 WLLWW (MOV -1.4)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 17% weight vs the market in log-odds for NBA totals; walk-forward blend beat the opening line's log loss over 1469 test games (dLL -0.0009 \u00b1 0.0006)"
               ],
               "flags": [],
-              "caution": [
-                "line move: market moved against the under (212.5 -> 213.5)"
-              ],
+              "caution": [],
               "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
               "next_step": "Pass. Only interesting at +105 or better.",
               "proven": true
@@ -314,5 +329,2491 @@
       ]
     }
   ],
-  "props": []
+  "props": [
+    {
+      "player": "Collin Gillespie",
+      "player_id": "4278585",
+      "team": "Phoenix Suns",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 2.5,
+      "projection": 3.22,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "13/20",
+        "all": "17/28"
+      },
+      "recent": [
+        2.0,
+        0.0,
+        3.0,
+        4.0,
+        3.0,
+        0.0,
+        6.0,
+        8.0,
+        1.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.887,
+          "fair_over": -782,
+          "fair_under": 782,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.875,
+          "fair_over": -699,
+          "fair_under": 699,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.774,
+          "fair_over": -342,
+          "fair_under": 342,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.735,
+          "fair_over": -277,
+          "fair_under": 277,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.61,
+          "fair_over": -157,
+          "fair_under": 157,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.511,
+          "fair_over": -105,
+          "fair_under": 105,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.408,
+          "fair_over": 145,
+          "fair_under": -145,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.304,
+          "fair_over": 229,
+          "fair_under": -229,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.262,
+          "fair_over": 282,
+          "fair_under": -282,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Over 2.5 reb",
+            "side": "over",
+            "line": 2.5,
+            "odds": -170.0,
+            "model_raw": 0.6103,
+            "model_prob": 0.6019,
+            "market_prob": 0.5894,
+            "fair_odds": -151,
+            "edge": 0.0125,
+            "edge_at_price": -0.0277,
+            "ev": -0.044,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 61.0% before shrink, this book's no-vig 58.9%.",
+              "Projection 3.22 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 17/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -144 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Under 2.5 reb",
+            "side": "under",
+            "line": 2.5,
+            "odds": 128.0,
+            "model_raw": 0.3897,
+            "model_prob": 0.3981,
+            "market_prob": 0.4106,
+            "fair_odds": 151,
+            "edge": -0.0125,
+            "edge_at_price": -0.0405,
+            "ev": -0.0924,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 39.0% before shrink, this book's no-vig 41.1%.",
+              "Projection 3.22 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 17/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +156 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Collin Gillespie",
+      "player_id": "4278585",
+      "team": "Phoenix Suns",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 3.5,
+      "projection": 4.14,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "10/20",
+        "all": "13/28"
+      },
+      "recent": [
+        4.0,
+        2.0,
+        5.0,
+        4.0,
+        8.0,
+        3.0,
+        8.0,
+        4.0,
+        0.0,
+        5.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.888,
+          "fair_over": -796,
+          "fair_under": 796,
+          "L10": "9/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.875,
+          "fair_over": -697,
+          "fair_under": 697,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.77,
+          "fair_over": -335,
+          "fair_under": 335,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.729,
+          "fair_over": -270,
+          "fair_under": 270,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.619,
+          "fair_over": -162,
+          "fair_under": 162,
+          "L10": "7/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.516,
+          "fair_over": -106,
+          "fair_under": 106,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.404,
+          "fair_over": 147,
+          "fair_under": -147,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.288,
+          "fair_over": 247,
+          "fair_under": -247,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.241,
+          "fair_over": 314,
+          "fair_under": -314,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Over 3.5 ast",
+            "side": "over",
+            "line": 3.5,
+            "odds": -110.0,
+            "model_raw": 0.6187,
+            "model_prob": 0.5672,
+            "market_prob": 0.4899,
+            "fair_odds": -131,
+            "edge": 0.0773,
+            "edge_at_price": 0.0434,
+            "ev": 0.0828,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 61.9% before shrink, this book's no-vig 49.0%.",
+              "Projection 4.14 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 13/28."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (62% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (62% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Under 3.5 ast",
+            "side": "under",
+            "line": 3.5,
+            "odds": -120.0,
+            "model_raw": 0.3813,
+            "model_prob": 0.4328,
+            "market_prob": 0.5101,
+            "fair_odds": 131,
+            "edge": -0.0773,
+            "edge_at_price": -0.1126,
+            "ev": -0.2065,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 38.1% before shrink, this book's no-vig 51.0%.",
+              "Projection 4.14 (Poisson).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 13/28."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (38% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (38% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +136 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Collin Gillespie",
+      "player_id": "4278585",
+      "team": "Phoenix Suns",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 17.5,
+      "projection": 19.04,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "11/20",
+        "all": "13/28"
+      },
+      "recent": [
+        25.0,
+        13.0,
+        22.0,
+        33.0,
+        17.0,
+        6.0,
+        26.0,
+        29.0,
+        6.0,
+        21.0
+      ],
+      "ladder": [
+        {
+          "line": 13.5,
+          "p_over": 0.712,
+          "fair_over": -247,
+          "fair_under": 247,
+          "L10": "7/10"
+        },
+        {
+          "line": 14.5,
+          "p_over": 0.687,
+          "fair_over": -219,
+          "fair_under": 219,
+          "L10": "7/10"
+        },
+        {
+          "line": 15.5,
+          "p_over": 0.66,
+          "fair_over": -194,
+          "fair_under": 194,
+          "L10": "7/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.632,
+          "fair_over": -172,
+          "fair_under": 172,
+          "L10": "7/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.574,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "6/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.545,
+          "fair_over": -120,
+          "fair_under": 120,
+          "L10": "6/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.515,
+          "fair_over": -106,
+          "fair_under": 106,
+          "L10": "6/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.486,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "6/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.428,
+          "fair_over": 134,
+          "fair_under": -134,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Over 17.5 pra",
+            "side": "over",
+            "line": 17.5,
+            "odds": -115.0,
+            "model_raw": 0.5745,
+            "model_prob": 0.5451,
+            "market_prob": 0.501,
+            "fair_odds": -120,
+            "edge": 0.0441,
+            "edge_at_price": 0.0102,
+            "ev": 0.0191,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 17.5: 57.5% before shrink, this book's no-vig 50.1%.",
+              "Projection 19.04 (Normal(sd 8.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 13/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -115 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Under 17.5 pra",
+            "side": "under",
+            "line": 17.5,
+            "odds": -114.0,
+            "model_raw": 0.4255,
+            "model_prob": 0.4549,
+            "market_prob": 0.499,
+            "fair_odds": 120,
+            "edge": -0.0441,
+            "edge_at_price": -0.0778,
+            "ev": -0.1461,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 17.5: 42.5% before shrink, this book's no-vig 49.9%.",
+              "Projection 19.04 (Normal(sd 8.7)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 11/20, all 13/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +124 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Collin Gillespie",
+      "player_id": "4278585",
+      "team": "Phoenix Suns",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.64,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "12/28"
+      },
+      "recent": [
+        3.0,
+        2.0,
+        4.0,
+        7.0,
+        2.0,
+        1.0,
+        3.0,
+        3.0,
+        1.0,
+        2.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.924,
+          "fair_over": -1221,
+          "fair_under": 1221,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.908,
+          "fair_over": -983,
+          "fair_under": 983,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.743,
+          "fair_over": -290,
+          "fair_under": 290,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.658,
+          "fair_over": -192,
+          "fair_under": 192,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.494,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.343,
+          "fair_over": 191,
+          "fair_under": -191,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.264,
+          "fair_over": 278,
+          "fair_under": -278,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.161,
+          "fair_over": 522,
+          "fair_under": -522,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.141,
+          "fair_over": 607,
+          "fair_under": -607,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 111.0,
+            "model_raw": 0.4941,
+            "model_prob": 0.4741,
+            "market_prob": 0.444,
+            "fair_odds": 111,
+            "edge": 0.0301,
+            "edge_at_price": 0.0001,
+            "ev": 0.0003,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 49.4% before shrink, this book's no-vig 44.4%.",
+              "Projection 2.64 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 12/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for +115 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -146.0,
+            "model_raw": 0.5059,
+            "model_prob": 0.5259,
+            "market_prob": 0.556,
+            "fair_odds": -111,
+            "edge": -0.0301,
+            "edge_at_price": -0.0676,
+            "ev": -0.1138,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 50.6% before shrink, this book's no-vig 55.6%.",
+              "Projection 2.64 (Poisson).",
+              "Hit rate over L5 3/5, L10 5/10, L20 10/20, all 12/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at -106 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Collin Gillespie",
+      "player_id": "4278585",
+      "team": "Phoenix Suns",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 10.5,
+      "projection": 11.68,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "14/28"
+      },
+      "recent": [
+        19.0,
+        11.0,
+        14.0,
+        25.0,
+        6.0,
+        3.0,
+        12.0,
+        17.0,
+        5.0,
+        10.0
+      ],
+      "ladder": [
+        {
+          "line": 8.5,
+          "p_over": 0.681,
+          "fair_over": -213,
+          "fair_under": 213,
+          "L10": "7/10"
+        },
+        {
+          "line": 9.0,
+          "p_over": 0.669,
+          "fair_over": -202,
+          "fair_under": 202,
+          "L10": "7/10"
+        },
+        {
+          "line": 9.5,
+          "p_over": 0.644,
+          "fair_over": -181,
+          "fair_under": 181,
+          "L10": "7/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.618,
+          "fair_over": -162,
+          "fair_under": 162,
+          "L10": "6/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.576,
+          "fair_over": -136,
+          "fair_under": 136,
+          "L10": "6/10"
+        },
+        {
+          "line": 11.0,
+          "p_over": 0.545,
+          "fair_over": -120,
+          "fair_under": 120,
+          "L10": "5/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.507,
+          "fair_over": -103,
+          "fair_under": 103,
+          "L10": "5/10"
+        },
+        {
+          "line": 12.0,
+          "p_over": 0.47,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "4/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "4/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Over 10.5 pts",
+            "side": "over",
+            "line": 10.5,
+            "odds": -115.0,
+            "model_raw": 0.5761,
+            "model_prob": 0.5473,
+            "market_prob": 0.5042,
+            "fair_odds": -121,
+            "edge": 0.0432,
+            "edge_at_price": 0.0124,
+            "ev": 0.0233,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 10.5: 57.6% before shrink, this book's no-vig 50.4%.",
+              "Projection 11.68 (Normal(sd 6.5)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 12/20, all 14/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Playable at -116 or better (current -115); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Collin Gillespie Under 10.5 pts",
+            "side": "under",
+            "line": 10.5,
+            "odds": -111.0,
+            "model_raw": 0.4239,
+            "model_prob": 0.4527,
+            "market_prob": 0.4958,
+            "fair_odds": 121,
+            "edge": -0.0432,
+            "edge_at_price": -0.0734,
+            "ev": -0.1395,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 10.5: 42.4% before shrink, this book's no-vig 49.6%.",
+              "Projection 11.68 (Normal(sd 6.5)).",
+              "Hit rate over L5 4/5, L10 6/10, L20 12/20, all 14/28."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +125 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 3.5,
+      "projection": 3.18,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "4/10",
+        "L20": "8/20",
+        "all": "8/20"
+      },
+      "recent": [
+        1.0,
+        2.0,
+        0.0,
+        2.0,
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        2.0,
+        6.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.8,
+          "fair_over": -399,
+          "fair_under": 399,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.74,
+          "fair_over": -285,
+          "fair_under": 285,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.575,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.488,
+          "fair_over": 105,
+          "fair_under": -105,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.401,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.276,
+          "fair_over": 263,
+          "fair_under": -263,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.228,
+          "fair_over": 339,
+          "fair_under": -339,
+          "L10": "2/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.139,
+          "fair_over": 618,
+          "fair_under": -618,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.125,
+          "fair_over": 698,
+          "fair_under": -698,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 3.5 reb",
+            "side": "over",
+            "line": 3.5,
+            "odds": -109.0,
+            "model_raw": 0.4013,
+            "model_prob": 0.4359,
+            "market_prob": 0.4878,
+            "fair_odds": 129,
+            "edge": -0.0519,
+            "edge_at_price": -0.0856,
+            "ev": -0.1642,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 40.1% before shrink, this book's no-vig 48.8%.",
+              "Projection 3.18 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 8/20, all 8/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +134 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 3.5 reb",
+            "side": "under",
+            "line": 3.5,
+            "odds": -121.0,
+            "model_raw": 0.5987,
+            "model_prob": 0.5641,
+            "market_prob": 0.5122,
+            "fair_odds": -129,
+            "edge": 0.0519,
+            "edge_at_price": 0.0166,
+            "ev": 0.0303,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 59.9% before shrink, this book's no-vig 51.2%.",
+              "Projection 3.18 (Poisson).",
+              "Hit rate over L5 1/5, L10 4/10, L20 8/20, all 8/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -124 or better (current -121); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 3.5,
+      "projection": 3.4,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "11/20",
+        "all": "11/20"
+      },
+      "recent": [
+        3.0,
+        6.0,
+        1.0,
+        3.0,
+        5.0,
+        5.0,
+        3.0,
+        1.0,
+        1.0,
+        4.0
+      ],
+      "ladder": [
+        {
+          "line": 1.5,
+          "p_over": 0.788,
+          "fair_over": -371,
+          "fair_under": 371,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.765,
+          "fair_over": -326,
+          "fair_under": 326,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.663,
+          "fair_over": -196,
+          "fair_under": 196,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.562,
+          "fair_over": -128,
+          "fair_under": 128,
+          "L10": "4/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.433,
+          "fair_over": 131,
+          "fair_under": -131,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.332,
+          "fair_over": 202,
+          "fair_under": -202,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.283,
+          "fair_over": 253,
+          "fair_under": -253,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.166,
+          "fair_over": 501,
+          "fair_under": -501,
+          "L10": "1/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.142,
+          "fair_over": 602,
+          "fair_under": -602,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 3.5 ast",
+            "side": "over",
+            "line": 3.5,
+            "odds": -112.0,
+            "model_raw": 0.4329,
+            "model_prob": 0.4573,
+            "market_prob": 0.4939,
+            "fair_odds": 119,
+            "edge": -0.0366,
+            "edge_at_price": -0.071,
+            "ev": -0.1344,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 3.5: 43.3% before shrink, this book's no-vig 49.4%.",
+              "Projection 3.4 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 11/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +123 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 3.5 ast",
+            "side": "under",
+            "line": 3.5,
+            "odds": -118.0,
+            "model_raw": 0.5671,
+            "model_prob": 0.5427,
+            "market_prob": 0.5061,
+            "fair_odds": -119,
+            "edge": 0.0366,
+            "edge_at_price": 0.0014,
+            "ev": 0.0026,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 3.5: 56.7% before shrink, this book's no-vig 50.6%.",
+              "Projection 3.4 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 11/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -114 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 19.5,
+      "projection": 18.2,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "8/20",
+        "all": "8/20"
+      },
+      "recent": [
+        13.0,
+        31.0,
+        10.0,
+        8.0,
+        28.0,
+        23.0,
+        16.0,
+        12.0,
+        14.0,
+        18.0
+      ],
+      "ladder": [
+        {
+          "line": 15.5,
+          "p_over": 0.594,
+          "fair_over": -146,
+          "fair_under": 146,
+          "L10": "5/10"
+        },
+        {
+          "line": 16.5,
+          "p_over": 0.531,
+          "fair_over": -113,
+          "fair_under": 113,
+          "L10": "4/10"
+        },
+        {
+          "line": 17.5,
+          "p_over": 0.496,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "4/10"
+        },
+        {
+          "line": 18.5,
+          "p_over": 0.431,
+          "fair_over": 132,
+          "fair_under": -132,
+          "L10": "3/10"
+        },
+        {
+          "line": 19.5,
+          "p_over": 0.396,
+          "fair_over": 153,
+          "fair_under": -153,
+          "L10": "3/10"
+        },
+        {
+          "line": 20.5,
+          "p_over": 0.361,
+          "fair_over": 177,
+          "fair_under": -177,
+          "L10": "3/10"
+        },
+        {
+          "line": 21.5,
+          "p_over": 0.328,
+          "fair_over": 204,
+          "fair_under": -204,
+          "L10": "3/10"
+        },
+        {
+          "line": 22.5,
+          "p_over": 0.297,
+          "fair_over": 236,
+          "fair_under": -236,
+          "L10": "3/10"
+        },
+        {
+          "line": 23.5,
+          "p_over": 0.24,
+          "fair_over": 317,
+          "fair_under": -317,
+          "L10": "2/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 19.5 pra",
+            "side": "over",
+            "line": 19.5,
+            "odds": -104.0,
+            "model_raw": 0.3958,
+            "model_prob": 0.4282,
+            "market_prob": 0.4768,
+            "fair_odds": 134,
+            "edge": -0.0486,
+            "edge_at_price": -0.0816,
+            "ev": -0.1601,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 19.5: 39.6% before shrink, this book's no-vig 47.7%.",
+              "Projection 18.2 (Normal(sd 7.3)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 8/20, all 8/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +138 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 19.5 pra",
+            "side": "under",
+            "line": 19.5,
+            "odds": -127.0,
+            "model_raw": 0.6042,
+            "model_prob": 0.5718,
+            "market_prob": 0.5232,
+            "fair_odds": -134,
+            "edge": 0.0486,
+            "edge_at_price": 0.0123,
+            "ev": 0.0221,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 19.5: 60.4% before shrink, this book's no-vig 52.3%.",
+              "Projection 18.2 (Normal(sd 7.3)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 8/20, all 8/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -128 or better (current -127); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 1.5,
+      "projection": 0.98,
+      "hit_rates": {
+        "L5": "1/5",
+        "L10": "1/10",
+        "L20": "3/20",
+        "all": "3/20"
+      },
+      "recent": [
+        1.0,
+        3.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.0,
+          "p_over": 0.965,
+          "fair_over": -2757,
+          "fair_under": 2757,
+          "L10": "8/10"
+        },
+        {
+          "line": 0.5,
+          "p_over": 0.669,
+          "fair_over": -202,
+          "fair_under": 202,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.404,
+          "fair_over": 147,
+          "fair_under": -147,
+          "L10": "1/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.225,
+          "fair_over": 344,
+          "fair_under": -344,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.119,
+          "fair_over": 740,
+          "fair_under": -740,
+          "L10": "1/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.108,
+          "fair_over": 825,
+          "fair_under": -825,
+          "L10": "1/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.044,
+          "fair_over": 2167,
+          "fair_under": -2167,
+          "L10": "0/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.041,
+          "fair_over": 2355,
+          "fair_under": -2355,
+          "L10": "0/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 1.5 threes",
+            "side": "over",
+            "line": 1.5,
+            "odds": 169.0,
+            "model_raw": 0.2253,
+            "model_prob": 0.2748,
+            "market_prob": 0.3491,
+            "fair_odds": 264,
+            "edge": -0.0743,
+            "edge_at_price": -0.0969,
+            "ev": -0.2608,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 1.5: 22.5% before shrink, this book's no-vig 34.9%.",
+              "Projection 0.98 (Poisson).",
+              "Hit rate over L5 1/5, L10 1/10, L20 3/20, all 3/20."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (23% vs 35%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (23% vs 35%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +271 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 1.5 threes",
+            "side": "under",
+            "line": 1.5,
+            "odds": -226.0,
+            "model_raw": 0.7747,
+            "model_prob": 0.7252,
+            "market_prob": 0.6509,
+            "fair_odds": -264,
+            "edge": 0.0743,
+            "edge_at_price": 0.0319,
+            "ev": 0.0461,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 1.5: 77.5% before shrink, this book's no-vig 65.1%.",
+              "Projection 0.98 (Poisson).",
+              "Hit rate over L5 1/5, L10 1/10, L20 3/20, all 3/20."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (77% vs 65%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low",
+              "model far from market (77% vs 65%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded Medium -> Low"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Monitor only; if anything, wait for -246 or better and re-check injuries near start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Dejounte Murray",
+      "player_id": "3907497",
+      "team": "Phoenix Suns",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 11.5,
+      "projection": 11.62,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "3/10",
+        "L20": "9/20",
+        "all": "9/20"
+      },
+      "recent": [
+        9.0,
+        23.0,
+        9.0,
+        3.0,
+        18.0,
+        15.0,
+        9.0,
+        7.0,
+        11.0,
+        8.0
+      ],
+      "ladder": [
+        {
+          "line": 9.5,
+          "p_over": 0.567,
+          "fair_over": -131,
+          "fair_under": 131,
+          "L10": "4/10"
+        },
+        {
+          "line": 10.0,
+          "p_over": 0.55,
+          "fair_over": -122,
+          "fair_under": 122,
+          "L10": "4/10"
+        },
+        {
+          "line": 10.5,
+          "p_over": 0.523,
+          "fair_over": -110,
+          "fair_under": 110,
+          "L10": "4/10"
+        },
+        {
+          "line": 11.0,
+          "p_over": 0.483,
+          "fair_over": 107,
+          "fair_under": -107,
+          "L10": "3/10"
+        },
+        {
+          "line": 11.5,
+          "p_over": 0.447,
+          "fair_over": 124,
+          "fair_under": -124,
+          "L10": "3/10"
+        },
+        {
+          "line": 12.0,
+          "p_over": 0.423,
+          "fair_over": 137,
+          "fair_under": -137,
+          "L10": "3/10"
+        },
+        {
+          "line": 12.5,
+          "p_over": 0.401,
+          "fair_over": 149,
+          "fair_under": -149,
+          "L10": "3/10"
+        },
+        {
+          "line": 13.0,
+          "p_over": 0.374,
+          "fair_over": 168,
+          "fair_under": -168,
+          "L10": "3/10"
+        },
+        {
+          "line": 13.5,
+          "p_over": 0.356,
+          "fair_over": 181,
+          "fair_under": -181,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Over 11.5 pts",
+            "side": "over",
+            "line": 11.5,
+            "odds": -120.0,
+            "model_raw": 0.4473,
+            "model_prob": 0.4742,
+            "market_prob": 0.5146,
+            "fair_odds": 111,
+            "edge": -0.0404,
+            "edge_at_price": -0.0712,
+            "ev": -0.1306,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 11.5: 44.7% before shrink, this book's no-vig 51.5%.",
+              "Projection 11.62 (Normal(sd 5.6)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 9/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +115 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Dejounte Murray Under 11.5 pts",
+            "side": "under",
+            "line": 11.5,
+            "odds": -106.0,
+            "model_raw": 0.5527,
+            "model_prob": 0.5258,
+            "market_prob": 0.4854,
+            "fair_odds": -111,
+            "edge": 0.0404,
+            "edge_at_price": 0.0112,
+            "ev": 0.0218,
+            "tier": "Medium",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 11.5: 55.3% before shrink, this book's no-vig 48.5%.",
+              "Projection 11.62 (Normal(sd 5.6)).",
+              "Hit rate over L5 2/5, L10 3/10, L20 9/20, all 9/20."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -106 or better (current -106); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 2.5,
+      "projection": 3.23,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "5/10",
+        "L20": "10/20",
+        "all": "16/33"
+      },
+      "recent": [
+        1.0,
+        1.0,
+        5.0,
+        2.0,
+        4.0,
+        9.0,
+        7.0,
+        4.0,
+        1.0,
+        0.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.916,
+          "fair_over": -1089,
+          "fair_under": 1089,
+          "L10": "9/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.893,
+          "fair_over": -832,
+          "fair_under": 832,
+          "L10": "6/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.745,
+          "fair_over": -293,
+          "fair_under": 293,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.704,
+          "fair_over": -237,
+          "fair_under": 237,
+          "L10": "5/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.582,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.512,
+          "fair_over": -105,
+          "fair_under": 105,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.437,
+          "fair_over": 129,
+          "fair_under": -129,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.318,
+          "fair_over": 215,
+          "fair_under": -215,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.263,
+          "fair_over": 281,
+          "fair_under": -281,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 2.5 reb",
+            "side": "over",
+            "line": 2.5,
+            "odds": -176.0,
+            "model_raw": 0.5818,
+            "model_prob": 0.5882,
+            "market_prob": 0.5977,
+            "fair_odds": -143,
+            "edge": -0.0095,
+            "edge_at_price": -0.0495,
+            "ev": -0.0776,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 58.2% before shrink, this book's no-vig 59.8%.",
+              "Projection 3.23 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 16/33."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -136 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 2.5 reb",
+            "side": "under",
+            "line": 2.5,
+            "odds": 133.0,
+            "model_raw": 0.4182,
+            "model_prob": 0.4118,
+            "market_prob": 0.4023,
+            "fair_odds": 143,
+            "edge": 0.0095,
+            "edge_at_price": -0.0174,
+            "ev": -0.0404,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 41.8% before shrink, this book's no-vig 40.2%.",
+              "Projection 3.23 (Poisson).",
+              "Hit rate over L5 2/5, L10 5/10, L20 10/20, all 16/33."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +148 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "ast",
+      "stat_label": "Assists",
+      "line": 4.5,
+      "projection": 4.5,
+      "hit_rates": {
+        "L5": "2/5",
+        "L10": "4/10",
+        "L20": "11/20",
+        "all": "20/33"
+      },
+      "recent": [
+        6.0,
+        4.0,
+        4.0,
+        1.0,
+        7.0,
+        5.0,
+        6.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 2.5,
+          "p_over": 0.799,
+          "fair_over": -398,
+          "fair_under": 398,
+          "L10": "8/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.768,
+          "fair_over": -332,
+          "fair_under": 332,
+          "L10": "7/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.66,
+          "fair_over": -194,
+          "fair_under": 194,
+          "L10": "7/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.569,
+          "fair_over": -132,
+          "fair_under": 132,
+          "L10": "4/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.449,
+          "fair_over": 122,
+          "fair_under": -122,
+          "L10": "4/10"
+        },
+        {
+          "line": 5.0,
+          "p_over": 0.36,
+          "fair_over": 178,
+          "fair_under": -178,
+          "L10": "3/10"
+        },
+        {
+          "line": 5.5,
+          "p_over": 0.309,
+          "fair_over": 223,
+          "fair_under": -223,
+          "L10": "3/10"
+        },
+        {
+          "line": 6.0,
+          "p_over": 0.196,
+          "fair_over": 411,
+          "fair_under": -411,
+          "L10": "1/10"
+        },
+        {
+          "line": 6.5,
+          "p_over": 0.168,
+          "fair_over": 496,
+          "fair_under": -496,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 4.5 ast",
+            "side": "over",
+            "line": 4.5,
+            "odds": -138.0,
+            "model_raw": 0.4494,
+            "model_prob": 0.4869,
+            "market_prob": 0.5431,
+            "fair_odds": 105,
+            "edge": -0.0562,
+            "edge_at_price": -0.093,
+            "ev": -0.1603,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 4.5: 44.9% before shrink, this book's no-vig 54.3%.",
+              "Projection 4.5 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 20/33."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at +109 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 4.5 ast",
+            "side": "under",
+            "line": 4.5,
+            "odds": 105.0,
+            "model_raw": 0.5506,
+            "model_prob": 0.5131,
+            "market_prob": 0.4569,
+            "fair_odds": -105,
+            "edge": 0.0562,
+            "edge_at_price": 0.0253,
+            "ev": 0.0519,
+            "tier": "High",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 4.5: 55.1% before shrink, this book's no-vig 45.7%.",
+              "Projection 4.5 (Poisson).",
+              "Hit rate over L5 2/5, L10 4/10, L20 11/20, all 20/33."
+            ],
+            "flags": [],
+            "caution": [],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Playable at -101 or better (current +105); re-check injuries/line 60 min before start.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "pra",
+      "stat_label": "PRA",
+      "line": 36.5,
+      "projection": 38.3,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "7/10",
+        "L20": "10/20",
+        "all": "14/33"
+      },
+      "recent": [
+        43.0,
+        37.0,
+        40.0,
+        29.0,
+        51.0,
+        49.0,
+        47.0,
+        48.0,
+        36.0,
+        25.0
+      ],
+      "ladder": [
+        {
+          "line": 32.5,
+          "p_over": 0.755,
+          "fair_over": -308,
+          "fair_under": 308,
+          "L10": "8/10"
+        },
+        {
+          "line": 33.5,
+          "p_over": 0.729,
+          "fair_over": -269,
+          "fair_under": 269,
+          "L10": "8/10"
+        },
+        {
+          "line": 34.5,
+          "p_over": 0.702,
+          "fair_over": -235,
+          "fair_under": 235,
+          "L10": "8/10"
+        },
+        {
+          "line": 35.5,
+          "p_over": 0.673,
+          "fair_over": -206,
+          "fair_under": 206,
+          "L10": "8/10"
+        },
+        {
+          "line": 36.5,
+          "p_over": 0.614,
+          "fair_over": -159,
+          "fair_under": 159,
+          "L10": "7/10"
+        },
+        {
+          "line": 37.5,
+          "p_over": 0.554,
+          "fair_over": -124,
+          "fair_under": 124,
+          "L10": "6/10"
+        },
+        {
+          "line": 38.5,
+          "p_over": 0.523,
+          "fair_over": -110,
+          "fair_under": 110,
+          "L10": "6/10"
+        },
+        {
+          "line": 39.5,
+          "p_over": 0.492,
+          "fair_over": 103,
+          "fair_under": -103,
+          "L10": "6/10"
+        },
+        {
+          "line": 40.5,
+          "p_over": 0.432,
+          "fair_over": 131,
+          "fair_under": -131,
+          "L10": "5/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 36.5 pra",
+            "side": "over",
+            "line": 36.5,
+            "odds": -112.0,
+            "model_raw": 0.614,
+            "model_prob": 0.566,
+            "market_prob": 0.4939,
+            "fair_odds": -130,
+            "edge": 0.072,
+            "edge_at_price": 0.0377,
+            "ev": 0.0713,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 36.5: 61.4% before shrink, this book's no-vig 49.4%.",
+              "Projection 38.3 (Normal(sd 8.3)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 14/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (61% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (61% vs 49%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -125 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 36.5 pra",
+            "side": "under",
+            "line": 36.5,
+            "odds": -118.0,
+            "model_raw": 0.386,
+            "model_prob": 0.434,
+            "market_prob": 0.5061,
+            "fair_odds": 130,
+            "edge": -0.072,
+            "edge_at_price": -0.1073,
+            "ev": -0.1982,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 36.5: 38.6% before shrink, this book's no-vig 50.6%.",
+              "Projection 38.3 (Normal(sd 8.3)).",
+              "Hit rate over L5 4/5, L10 7/10, L20 10/20, all 14/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (39% vs 51%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (39% vs 51%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +135 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "threes",
+      "stat_label": "Threes",
+      "line": 2.5,
+      "projection": 2.94,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "6/10",
+        "L20": "8/20",
+        "all": "12/33"
+      },
+      "recent": [
+        5.0,
+        5.0,
+        4.0,
+        2.0,
+        3.0,
+        1.0,
+        6.0,
+        2.0,
+        4.0,
+        1.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.936,
+          "fair_over": -1472,
+          "fair_under": 1472,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.924,
+          "fair_over": -1219,
+          "fair_under": 1219,
+          "L10": "8/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.777,
+          "fair_over": -348,
+          "fair_under": 348,
+          "L10": "8/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.719,
+          "fair_over": -256,
+          "fair_under": 256,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.57,
+          "fair_over": -133,
+          "fair_under": 133,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.475,
+          "fair_over": 111,
+          "fair_under": -111,
+          "L10": "5/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.395,
+          "fair_over": 153,
+          "fair_under": -153,
+          "L10": "5/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.276,
+          "fair_over": 263,
+          "fair_under": -263,
+          "L10": "3/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.23,
+          "fair_over": 335,
+          "fair_under": -335,
+          "L10": "3/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 2.5 threes",
+            "side": "over",
+            "line": 2.5,
+            "odds": 112.0,
+            "model_raw": 0.5699,
+            "model_prob": 0.5185,
+            "market_prob": 0.4415,
+            "fair_odds": -108,
+            "edge": 0.0771,
+            "edge_at_price": 0.0468,
+            "ev": 0.0993,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 57.0% before shrink, this book's no-vig 44.1%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 12/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (57% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (57% vs 44%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -103 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 2.5 threes",
+            "side": "under",
+            "line": 2.5,
+            "odds": -148.0,
+            "model_raw": 0.4301,
+            "model_prob": 0.4815,
+            "market_prob": 0.5585,
+            "fair_odds": 108,
+            "edge": -0.0771,
+            "edge_at_price": -0.1153,
+            "ev": -0.1932,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 43.0% before shrink, this book's no-vig 55.9%.",
+              "Projection 2.94 (Poisson).",
+              "Hit rate over L5 4/5, L10 6/10, L20 8/20, all 12/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (43% vs 56%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (43% vs 56%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +112 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Devin Booker",
+      "player_id": "3136193",
+      "team": "Phoenix Suns",
+      "stat": "pts",
+      "stat_label": "Points",
+      "line": 28.5,
+      "projection": 30.58,
+      "hit_rates": {
+        "L5": "4/5",
+        "L10": "8/10",
+        "L20": "12/20",
+        "all": "17/33"
+      },
+      "recent": [
+        36.0,
+        32.0,
+        31.0,
+        26.0,
+        40.0,
+        35.0,
+        34.0,
+        40.0,
+        33.0,
+        22.0
+      ],
+      "ladder": [
+        {
+          "line": 24.5,
+          "p_over": 0.858,
+          "fair_over": -606,
+          "fair_under": 606,
+          "L10": "9/10"
+        },
+        {
+          "line": 25.5,
+          "p_over": 0.83,
+          "fair_over": -489,
+          "fair_under": 489,
+          "L10": "9/10"
+        },
+        {
+          "line": 26.5,
+          "p_over": 0.767,
+          "fair_over": -330,
+          "fair_under": 330,
+          "L10": "8/10"
+        },
+        {
+          "line": 27.5,
+          "p_over": 0.729,
+          "fair_over": -269,
+          "fair_under": 269,
+          "L10": "8/10"
+        },
+        {
+          "line": 28.5,
+          "p_over": 0.686,
+          "fair_over": -218,
+          "fair_under": 218,
+          "L10": "8/10"
+        },
+        {
+          "line": 29.5,
+          "p_over": 0.639,
+          "fair_over": -177,
+          "fair_under": 177,
+          "L10": "8/10"
+        },
+        {
+          "line": 30.5,
+          "p_over": 0.591,
+          "fair_over": -145,
+          "fair_under": 145,
+          "L10": "8/10"
+        },
+        {
+          "line": 31.5,
+          "p_over": 0.514,
+          "fair_over": -106,
+          "fair_under": 106,
+          "L10": "7/10"
+        },
+        {
+          "line": 32.5,
+          "p_over": 0.438,
+          "fair_over": 128,
+          "fair_under": -128,
+          "L10": "6/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Over 28.5 pts",
+            "side": "over",
+            "line": 28.5,
+            "odds": -104.0,
+            "model_raw": 0.6856,
+            "model_prob": 0.6039,
+            "market_prob": 0.4812,
+            "fair_odds": -152,
+            "edge": 0.1226,
+            "edge_at_price": 0.0941,
+            "ev": 0.1845,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 28.5: 68.6% before shrink, this book's no-vig 48.1%.",
+              "Projection 30.58 (Normal(sd 5.4)).",
+              "Hit rate over L5 4/5, L10 8/10, L20 12/20, all 17/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (69% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Medium",
+              "model far from market (69% vs 48%): usually means the model is missing info (lineups, motivation, SOS)",
+              "downgraded High -> Low"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -145 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Devin Booker Under 28.5 pts",
+            "side": "under",
+            "line": 28.5,
+            "odds": -122.0,
+            "model_raw": 0.3144,
+            "model_prob": 0.3961,
+            "market_prob": 0.5188,
+            "fair_odds": 152,
+            "edge": -0.1226,
+            "edge_at_price": -0.1534,
+            "ev": -0.2791,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 28.5: 31.4% before shrink, this book's no-vig 51.9%.",
+              "Projection 30.58 (Normal(sd 5.4)).",
+              "Hit rate over L5 4/5, L10 8/10, L20 12/20, all 17/33."
+            ],
+            "flags": [],
+            "caution": [
+              "model far from market (31% vs 52%): usually means the model is missing info (lineups, motivation, SOS)",
+              "model far from market (31% vs 52%): usually means the model is missing info (lineups, motivation, SOS)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +158 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jalen Brunson",
+      "player_id": "3934672",
+      "team": "New York Knicks",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "line": 2.5,
+      "projection": 2.88,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "13/20",
+        "all": "19/32"
+      },
+      "recent": [
+        4.0,
+        3.0,
+        7.0,
+        2.0,
+        1.0,
+        1.0,
+        3.0,
+        3.0,
+        1.0,
+        3.0
+      ],
+      "ladder": [
+        {
+          "line": 0.5,
+          "p_over": 0.934,
+          "fair_over": -1423,
+          "fair_under": 1423,
+          "L10": "10/10"
+        },
+        {
+          "line": 1.0,
+          "p_over": 0.918,
+          "fair_over": -1113,
+          "fair_under": 1113,
+          "L10": "7/10"
+        },
+        {
+          "line": 1.5,
+          "p_over": 0.742,
+          "fair_over": -287,
+          "fair_under": 287,
+          "L10": "7/10"
+        },
+        {
+          "line": 2.0,
+          "p_over": 0.688,
+          "fair_over": -221,
+          "fair_under": 221,
+          "L10": "6/10"
+        },
+        {
+          "line": 2.5,
+          "p_over": 0.561,
+          "fair_over": -128,
+          "fair_under": 128,
+          "L10": "6/10"
+        },
+        {
+          "line": 3.0,
+          "p_over": 0.404,
+          "fair_over": 147,
+          "fair_under": -147,
+          "L10": "2/10"
+        },
+        {
+          "line": 3.5,
+          "p_over": 0.299,
+          "fair_over": 234,
+          "fair_under": -234,
+          "L10": "2/10"
+        },
+        {
+          "line": 4.0,
+          "p_over": 0.191,
+          "fair_over": 422,
+          "fair_under": -422,
+          "L10": "1/10"
+        },
+        {
+          "line": 4.5,
+          "p_over": 0.166,
+          "fair_over": 504,
+          "fair_under": -504,
+          "L10": "1/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [],
+      "status": "Day-To-Day: Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jalen Brunson Over 2.5 reb",
+            "side": "over",
+            "line": 2.5,
+            "odds": -117.0,
+            "model_raw": 0.5613,
+            "model_prob": 0.5388,
+            "market_prob": 0.5051,
+            "fair_odds": -117,
+            "edge": 0.0337,
+            "edge_at_price": -0.0004,
+            "ev": -0.0007,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model over 2.5: 56.1% before shrink, this book's no-vig 50.5%.",
+              "Projection 2.88 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 19/32."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brunson (neck) is listed as questionable for Thursday's game against the Suns."
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Pass. Only interesting at -112 or better.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jalen Brunson Under 2.5 reb",
+            "side": "under",
+            "line": 2.5,
+            "odds": -112.0,
+            "model_raw": 0.4387,
+            "model_prob": 0.4612,
+            "market_prob": 0.4949,
+            "fair_odds": 117,
+            "edge": -0.0337,
+            "edge_at_price": -0.0671,
+            "ev": -0.127,
+            "tier": "Low",
+            "data_quality": "High",
+            "reasons": [
+              "Model under 2.5: 43.9% before shrink, this book's no-vig 49.5%.",
+              "Projection 2.88 (Poisson).",
+              "Hit rate over L5 3/5, L10 6/10, L20 13/20, all 19/32."
+            ],
+            "flags": [],
+            "caution": [
+              "injury news: listed Day-To-Day: Brunson (neck) is listed as questionable for Thursday's game against the Suns."
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +121 or better.",
+            "proven": false
+          }
+        }
+      }
+    }
+  ]
 }
