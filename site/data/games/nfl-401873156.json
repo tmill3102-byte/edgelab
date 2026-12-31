@@ -147,7 +147,7 @@
   "model_summary": "Margin CIN +7.1 \u00b7 total 53.3",
   "flags": [],
   "notes": [
-    "ESPN matchup predictor: CIN 76.9% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
+    "ESPN matchup predictor: CIN 82.5% (shown for reference only; it can't be backtested, so v2 doesn't use it).",
     "v2 ratings: margin CIN +7.1, total 53.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
@@ -2552,6 +2552,169 @@
       "player": "Jacoby Brissett",
       "player_id": "2578570",
       "team": "Baltimore Ravens",
+      "stat": "pass_yds",
+      "stat_label": "Pass yds",
+      "line": 234.5,
+      "projection": 243.18,
+      "hit_rates": {
+        "L5": "3/5",
+        "L10": "6/10",
+        "L20": "12/20",
+        "all": "18/28"
+      },
+      "recent": [
+        217.0,
+        181.0,
+        303.0,
+        251.0,
+        276.0,
+        340.0,
+        119.0,
+        272.0,
+        218.0,
+        292.0
+      ],
+      "ladder": [
+        {
+          "line": 226.5,
+          "p_over": 0.599,
+          "fair_over": -149,
+          "fair_under": 149,
+          "L10": "6/10"
+        },
+        {
+          "line": 228.5,
+          "p_over": 0.591,
+          "fair_over": -144,
+          "fair_under": 144,
+          "L10": "6/10"
+        },
+        {
+          "line": 230.5,
+          "p_over": 0.582,
+          "fair_over": -139,
+          "fair_under": 139,
+          "L10": "6/10"
+        },
+        {
+          "line": 232.5,
+          "p_over": 0.574,
+          "fair_over": -135,
+          "fair_under": 135,
+          "L10": "6/10"
+        },
+        {
+          "line": 234.5,
+          "p_over": 0.566,
+          "fair_over": -130,
+          "fair_under": 130,
+          "L10": "6/10"
+        },
+        {
+          "line": 236.5,
+          "p_over": 0.557,
+          "fair_over": -126,
+          "fair_under": 126,
+          "L10": "6/10"
+        },
+        {
+          "line": 238.5,
+          "p_over": 0.549,
+          "fair_over": -122,
+          "fair_under": 122,
+          "L10": "6/10"
+        },
+        {
+          "line": 240.5,
+          "p_over": 0.54,
+          "fair_over": -118,
+          "fair_under": 118,
+          "L10": "6/10"
+        },
+        {
+          "line": 242.5,
+          "p_over": 0.532,
+          "fair_over": -114,
+          "fair_under": 114,
+          "L10": "6/10"
+        }
+      ],
+      "ladder_note": "Model fair prices from the game log. Not book prices.",
+      "flags": [
+        "current season only 14 games; added 14 from prior season (role/team may differ)"
+      ],
+      "status": null,
+      "sides": {
+        "over": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jacoby Brissett Over 234.5 pass_yds",
+            "side": "over",
+            "line": 234.5,
+            "odds": -111.0,
+            "model_raw": 0.5657,
+            "model_prob": 0.5318,
+            "market_prob": 0.4979,
+            "fair_odds": -114,
+            "edge": 0.0339,
+            "edge_at_price": 0.0057,
+            "ev": 0.0109,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model over 234.5: 56.6% before shrink, this book's no-vig 49.8%.",
+              "Projection 243.18 (Normal(sd 61.5)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 18/28."
+            ],
+            "flags": [
+              "current season only 14 games; added 14 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 14 from prior season (role/team may differ)"
+            ],
+            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
+            "next_step": "Monitor only; if anything, wait for -109 or better and re-check injuries near start.",
+            "proven": false
+          }
+        },
+        "under": {
+          "draftkings": {
+            "market": "Prop",
+            "selection": "Jacoby Brissett Under 234.5 pass_yds",
+            "side": "under",
+            "line": 234.5,
+            "odds": -113.0,
+            "model_raw": 0.4343,
+            "model_prob": 0.4682,
+            "market_prob": 0.5021,
+            "fair_odds": 114,
+            "edge": -0.0339,
+            "edge_at_price": -0.0623,
+            "ev": -0.1175,
+            "tier": "Low",
+            "data_quality": "Medium",
+            "reasons": [
+              "Model under 234.5: 43.4% before shrink, this book's no-vig 50.2%.",
+              "Projection 243.18 (Normal(sd 61.5)).",
+              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 18/28."
+            ],
+            "flags": [
+              "current season only 14 games; added 14 from prior season (role/team may differ)"
+            ],
+            "caution": [
+              "thin data: current season only 14 games; added 14 from prior season (role/team may differ)"
+            ],
+            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
+            "next_step": "Pass. Only interesting at +118 or better.",
+            "proven": false
+          }
+        }
+      }
+    },
+    {
+      "player": "Jacoby Brissett",
+      "player_id": "2578570",
+      "team": "Baltimore Ravens",
       "stat": "rush_yds",
       "stat_label": "Rush yds",
       "line": 8.5,
@@ -2718,163 +2881,153 @@
       }
     },
     {
-      "player": "Jacoby Brissett",
-      "player_id": "2578570",
-      "team": "Baltimore Ravens",
+      "player": "Joe Burrow",
+      "player_id": "3915511",
+      "team": "Cincinnati Bengals",
       "stat": "pass_yds",
       "stat_label": "Pass yds",
-      "line": 234.5,
-      "projection": 243.18,
+      "line": 282.5,
+      "projection": 276.53,
       "hit_rates": {
-        "L5": "3/5",
-        "L10": "6/10",
-        "L20": "12/20",
-        "all": "18/28"
+        "L5": "1/5",
+        "L10": "5/10",
+        "L20": "6/15",
+        "all": "6/15"
       },
       "recent": [
+        117.0,
+        257.0,
         217.0,
-        181.0,
-        303.0,
-        251.0,
-        276.0,
-        340.0,
-        119.0,
-        272.0,
-        218.0,
+        306.0,
+        141.0,
+        300.0,
+        409.0,
+        271.0,
+        462.0,
         292.0
       ],
       "ladder": [
         {
-          "line": 226.5,
-          "p_over": 0.599,
-          "fair_over": -149,
-          "fair_under": 149,
-          "L10": "6/10"
+          "line": 274.5,
+          "p_over": 0.505,
+          "fair_over": -102,
+          "fair_under": 102,
+          "L10": "5/10"
         },
         {
-          "line": 228.5,
-          "p_over": 0.591,
-          "fair_over": -144,
-          "fair_under": 144,
-          "L10": "6/10"
+          "line": 276.5,
+          "p_over": 0.5,
+          "fair_over": -100,
+          "fair_under": 100,
+          "L10": "5/10"
         },
         {
-          "line": 230.5,
-          "p_over": 0.582,
-          "fair_over": -139,
-          "fair_under": 139,
-          "L10": "6/10"
+          "line": 278.5,
+          "p_over": 0.495,
+          "fair_over": 102,
+          "fair_under": -102,
+          "L10": "5/10"
         },
         {
-          "line": 232.5,
-          "p_over": 0.574,
-          "fair_over": -135,
-          "fair_under": 135,
-          "L10": "6/10"
+          "line": 280.5,
+          "p_over": 0.49,
+          "fair_over": 104,
+          "fair_under": -104,
+          "L10": "5/10"
         },
         {
-          "line": 234.5,
-          "p_over": 0.566,
-          "fair_over": -130,
-          "fair_under": 130,
-          "L10": "6/10"
+          "line": 282.5,
+          "p_over": 0.485,
+          "fair_over": 106,
+          "fair_under": -106,
+          "L10": "5/10"
         },
         {
-          "line": 236.5,
-          "p_over": 0.557,
-          "fair_over": -126,
-          "fair_under": 126,
-          "L10": "6/10"
+          "line": 284.5,
+          "p_over": 0.48,
+          "fair_over": 109,
+          "fair_under": -109,
+          "L10": "5/10"
         },
         {
-          "line": 238.5,
-          "p_over": 0.549,
-          "fair_over": -122,
-          "fair_under": 122,
-          "L10": "6/10"
+          "line": 286.5,
+          "p_over": 0.474,
+          "fair_over": 111,
+          "fair_under": -111,
+          "L10": "5/10"
         },
         {
-          "line": 240.5,
-          "p_over": 0.54,
-          "fair_over": -118,
-          "fair_under": 118,
-          "L10": "6/10"
+          "line": 288.5,
+          "p_over": 0.469,
+          "fair_over": 113,
+          "fair_under": -113,
+          "L10": "5/10"
         },
         {
-          "line": 242.5,
-          "p_over": 0.532,
-          "fair_over": -114,
-          "fair_under": 114,
-          "L10": "6/10"
+          "line": 290.5,
+          "p_over": 0.464,
+          "fair_over": 115,
+          "fair_under": -115,
+          "L10": "5/10"
         }
       ],
       "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [
-        "current season only 14 games; added 14 from prior season (role/team may differ)"
-      ],
+      "flags": [],
       "status": null,
       "sides": {
         "over": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Jacoby Brissett Over 234.5 pass_yds",
+            "selection": "Joe Burrow Over 282.5 pass_yds",
             "side": "over",
-            "line": 234.5,
-            "odds": -111.0,
-            "model_raw": 0.5657,
-            "model_prob": 0.5318,
-            "market_prob": 0.4979,
-            "fair_odds": -114,
-            "edge": 0.0339,
-            "edge_at_price": 0.0057,
-            "ev": 0.0109,
+            "line": 282.5,
+            "odds": -113.0,
+            "model_raw": 0.4846,
+            "model_prob": 0.4916,
+            "market_prob": 0.5021,
+            "fair_odds": 103,
+            "edge": -0.0105,
+            "edge_at_price": -0.0389,
+            "ev": -0.0734,
             "tier": "Low",
-            "data_quality": "Medium",
+            "data_quality": "High",
             "reasons": [
-              "Model over 234.5: 56.6% before shrink, this book's no-vig 49.8%.",
-              "Projection 243.18 (Normal(sd 61.5)).",
-              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 18/28."
+              "Model over 282.5: 48.5% before shrink, this book's no-vig 50.2%.",
+              "Projection 276.53 (Normal(sd 100.7)).",
+              "Hit rate over L5 1/5, L10 5/10, L20 6/15, all 6/15."
             ],
-            "flags": [
-              "current season only 14 games; added 14 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 14 games; added 14 from prior season (role/team may differ)"
-            ],
+            "flags": [],
+            "caution": [],
             "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Monitor only; if anything, wait for -109 or better and re-check injuries near start.",
+            "next_step": "Pass. Only interesting at +107 or better.",
             "proven": false
           }
         },
         "under": {
           "draftkings": {
             "market": "Prop",
-            "selection": "Jacoby Brissett Under 234.5 pass_yds",
+            "selection": "Joe Burrow Under 282.5 pass_yds",
             "side": "under",
-            "line": 234.5,
-            "odds": -113.0,
-            "model_raw": 0.4343,
-            "model_prob": 0.4682,
-            "market_prob": 0.5021,
-            "fair_odds": 114,
-            "edge": -0.0339,
-            "edge_at_price": -0.0623,
-            "ev": -0.1175,
+            "line": 282.5,
+            "odds": -111.0,
+            "model_raw": 0.5154,
+            "model_prob": 0.5084,
+            "market_prob": 0.4979,
+            "fair_odds": -103,
+            "edge": 0.0105,
+            "edge_at_price": -0.0177,
+            "ev": -0.0336,
             "tier": "Low",
-            "data_quality": "Medium",
+            "data_quality": "High",
             "reasons": [
-              "Model under 234.5: 43.4% before shrink, this book's no-vig 50.2%.",
-              "Projection 243.18 (Normal(sd 61.5)).",
-              "Hit rate over L5 3/5, L10 6/10, L20 12/20, all 18/28."
+              "Model under 282.5: 51.5% before shrink, this book's no-vig 49.8%.",
+              "Projection 276.53 (Normal(sd 100.7)).",
+              "Hit rate over L5 1/5, L10 5/10, L20 6/15, all 6/15."
             ],
-            "flags": [
-              "current season only 14 games; added 14 from prior season (role/team may differ)"
-            ],
-            "caution": [
-              "thin data: current season only 14 games; added 14 from prior season (role/team may differ)"
-            ],
+            "flags": [],
+            "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +118 or better.",
+            "next_step": "Pass. Only interesting at +101 or better.",
             "proven": false
           }
         }
@@ -3028,159 +3181,6 @@
             "caution": [],
             "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
             "next_step": "Pass. Only interesting at +128 or better.",
-            "proven": false
-          }
-        }
-      }
-    },
-    {
-      "player": "Joe Burrow",
-      "player_id": "3915511",
-      "team": "Cincinnati Bengals",
-      "stat": "pass_yds",
-      "stat_label": "Pass yds",
-      "line": 282.5,
-      "projection": 276.53,
-      "hit_rates": {
-        "L5": "1/5",
-        "L10": "5/10",
-        "L20": "6/15",
-        "all": "6/15"
-      },
-      "recent": [
-        117.0,
-        257.0,
-        217.0,
-        306.0,
-        141.0,
-        300.0,
-        409.0,
-        271.0,
-        462.0,
-        292.0
-      ],
-      "ladder": [
-        {
-          "line": 274.5,
-          "p_over": 0.505,
-          "fair_over": -102,
-          "fair_under": 102,
-          "L10": "5/10"
-        },
-        {
-          "line": 276.5,
-          "p_over": 0.5,
-          "fair_over": -100,
-          "fair_under": 100,
-          "L10": "5/10"
-        },
-        {
-          "line": 278.5,
-          "p_over": 0.495,
-          "fair_over": 102,
-          "fair_under": -102,
-          "L10": "5/10"
-        },
-        {
-          "line": 280.5,
-          "p_over": 0.49,
-          "fair_over": 104,
-          "fair_under": -104,
-          "L10": "5/10"
-        },
-        {
-          "line": 282.5,
-          "p_over": 0.485,
-          "fair_over": 106,
-          "fair_under": -106,
-          "L10": "5/10"
-        },
-        {
-          "line": 284.5,
-          "p_over": 0.48,
-          "fair_over": 109,
-          "fair_under": -109,
-          "L10": "5/10"
-        },
-        {
-          "line": 286.5,
-          "p_over": 0.474,
-          "fair_over": 111,
-          "fair_under": -111,
-          "L10": "5/10"
-        },
-        {
-          "line": 288.5,
-          "p_over": 0.469,
-          "fair_over": 113,
-          "fair_under": -113,
-          "L10": "5/10"
-        },
-        {
-          "line": 290.5,
-          "p_over": 0.464,
-          "fair_over": 115,
-          "fair_under": -115,
-          "L10": "5/10"
-        }
-      ],
-      "ladder_note": "Model fair prices from the game log. Not book prices.",
-      "flags": [],
-      "status": null,
-      "sides": {
-        "over": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Joe Burrow Over 282.5 pass_yds",
-            "side": "over",
-            "line": 282.5,
-            "odds": -113.0,
-            "model_raw": 0.4846,
-            "model_prob": 0.4916,
-            "market_prob": 0.5021,
-            "fair_odds": 103,
-            "edge": -0.0105,
-            "edge_at_price": -0.0389,
-            "ev": -0.0734,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model over 282.5: 48.5% before shrink, this book's no-vig 50.2%.",
-              "Projection 276.53 (Normal(sd 100.7)).",
-              "Hit rate over L5 1/5, L10 5/10, L20 6/15, all 6/15."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Game logs ignore tonight's minutes, role, matchup and blowout risk; small samples overstate streaks.",
-            "next_step": "Pass. Only interesting at +107 or better.",
-            "proven": false
-          }
-        },
-        "under": {
-          "draftkings": {
-            "market": "Prop",
-            "selection": "Joe Burrow Under 282.5 pass_yds",
-            "side": "under",
-            "line": 282.5,
-            "odds": -111.0,
-            "model_raw": 0.5154,
-            "model_prob": 0.5084,
-            "market_prob": 0.4979,
-            "fair_odds": -103,
-            "edge": 0.0105,
-            "edge_at_price": -0.0177,
-            "ev": -0.0336,
-            "tier": "Low",
-            "data_quality": "High",
-            "reasons": [
-              "Model under 282.5: 51.5% before shrink, this book's no-vig 49.8%.",
-              "Projection 276.53 (Normal(sd 100.7)).",
-              "Hit rate over L5 1/5, L10 5/10, L20 6/15, all 6/15."
-            ],
-            "flags": [],
-            "caution": [],
-            "case_against": "Unders lose to one hot night or overtime; a role/minutes bump isn't in the logs.",
-            "next_step": "Pass. Only interesting at +101 or better.",
             "proven": false
           }
         }
