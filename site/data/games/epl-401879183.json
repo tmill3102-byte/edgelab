@@ -23,7 +23,7 @@
     "id": "361"
   },
   "score": null,
-  "analyzed": false,
+  "analyzed": true,
   "odds_feed": "espn",
   "books": [
     "draftkings"
@@ -33,63 +33,44 @@
   },
   "lines": {
     "draftkings": {
-      "ml_home": -130.0,
       "ml_away": 320.0,
       "ml_draw": 310.0,
-      "spread_home": -0.5,
-      "spread_home_odds": -140.0,
-      "spread_away": 0.5,
-      "spread_away_odds": 100.0,
+      "ml_home": -130.0,
       "total": 3.5,
       "over_odds": 140.0,
-      "under_odds": -170.0
+      "under_odds": -170.0,
+      "spread_away": 0.5,
+      "spread_away_odds": 100.0,
+      "spread_home": -0.5,
+      "spread_home_odds": -140.0
     }
   },
-  "badge": null,
-  "model_summary": null,
-  "flags": [],
-  "notes": [],
+  "badge": {
+    "tier": "Medium",
+    "edge": 0.0341,
+    "selection": "NEW ML",
+    "market": "1X2",
+    "book": "draftkings"
+  },
+  "model_summary": "Expected goals CHE 2.01 \u2013 NEW 1.61 \u00b7 total 3.62",
+  "flags": [
+    "injury report not available for this league"
+  ],
+  "notes": [
+    "League scoring average this season (ESPN standings): 1.41 per team-game."
+  ],
   "injuries": {
     "home": [],
     "away": []
   },
-  "form": {},
+  "form": {
+    "home": "L5 WDLWW",
+    "away": "L5 LWWLD"
+  },
   "markets": [
     {
       "market": "1X2",
       "sides": [
-        {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "1X2",
-              "selection": "CHE ML",
-              "side": "home",
-              "line": null,
-              "odds": -130.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
         {
           "side": "away",
           "offers": {
@@ -99,26 +80,27 @@
               "side": "away",
               "line": null,
               "odds": 320.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.3126,
+              "model_prob": 0.2615,
+              "market_prob": 0.2274,
+              "fair_odds": 282,
+              "edge": 0.0341,
+              "edge_at_price": 0.0234,
+              "ev": 0.0981,
+              "tier": "Medium",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model NEW win 31.3% vs market no-vig 22.7%.",
+                "Expected goals CHE 2.01 - NEW 1.61 (Poisson).",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Market makes NEW 23%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Playable at +290 or better (current +320); re-check injuries/line 60 min before start.",
+              "proven": true
             }
           }
         },
@@ -131,26 +113,60 @@
               "side": "draw",
               "line": null,
               "odds": 310.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.2147,
+              "model_prob": 0.2256,
+              "market_prob": 0.2329,
+              "fair_odds": 343,
+              "edge": -0.0073,
+              "edge_at_price": -0.0183,
+              "ev": -0.0749,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model Draw win 21.5% vs market no-vig 23.3%.",
+                "Expected goals CHE 2.01 - NEW 1.61 (Poisson).",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "Market makes Draw 23%; books see lineup/goalie/motivation info this model doesn't, and an underdog price means it loses more often than not.",
+              "next_step": "Pass. Only interesting at +352 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "1X2",
+              "selection": "CHE ML",
+              "side": "home",
+              "line": null,
+              "odds": -130.0,
+              "model_raw": 0.4726,
+              "model_prob": 0.5129,
+              "market_prob": 0.5397,
+              "fair_odds": -105,
+              "edge": -0.0269,
+              "edge_at_price": -0.0523,
+              "ev": -0.0926,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model CHE win 47.3% vs market no-vig 54.0%.",
+                "Expected goals CHE 2.01 - NEW 1.61 (Poisson).",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "Market makes CHE 54%; books see lineup/goalie/motivation info this model doesn't, and favorites in this range still lose often, and public money tends to inflate them.",
+              "next_step": "Pass. Only interesting at -101 or better.",
+              "proven": true
             }
           }
         }
@@ -160,38 +176,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "home",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "CHE -0.5",
-              "side": "home",
-              "line": -0.5,
-              "odds": -140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
-              "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
-              ],
-              "flags": [
-                "!not modeled this refresh"
-              ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
-            }
-          }
-        },
-        {
           "side": "away",
           "offers": {
             "draftkings": {
@@ -200,26 +184,60 @@
               "side": "away",
               "line": 0.5,
               "odds": 100.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5274,
+              "model_prob": 0.4879,
+              "market_prob": 0.4615,
+              "fair_odds": 105,
+              "edge": 0.0263,
+              "edge_at_price": -0.0121,
+              "ev": -0.0243,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model NEW +0.5 covers 52.7% vs market 46.2%.",
+                "Poisson xG CHE 2.01-1.61 NEW.",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +109 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "home",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "CHE -0.5",
+              "side": "home",
+              "line": -0.5,
+              "odds": -140.0,
+              "model_raw": 0.4726,
+              "model_prob": 0.5121,
+              "market_prob": 0.5385,
+              "fair_odds": -105,
+              "edge": -0.0263,
+              "edge_at_price": -0.0712,
+              "ev": -0.1221,
+              "tier": "Low",
+              "data_quality": "Medium",
+              "reasons": [
+                "Model CHE -0.5 covers 47.3% vs market 53.8%.",
+                "Poisson xG CHE 2.01-1.61 NEW.",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "flags": [
+                "injury report not available for this league"
+              ],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at -101 or better.",
+              "proven": true
             }
           }
         }
@@ -237,26 +255,27 @@
               "side": "over",
               "line": 3.5,
               "odds": 140.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.4884,
+              "model_prob": 0.4271,
+              "market_prob": 0.3982,
+              "fair_odds": 134,
+              "edge": 0.0288,
+              "edge_at_price": 0.0104,
+              "ev": 0.025,
+              "tier": "Medium",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model over 3.5: 48.8% vs market 39.8%.",
+                "Projected total 3.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs). Line moved 2.5 -> 3.5.",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Playable at +139 or better (current +140); re-check injuries/line 60 min before start.",
+              "proven": true
             }
           }
         },
@@ -269,26 +288,27 @@
               "side": "under",
               "line": 3.5,
               "odds": -170.0,
-              "model_raw": null,
-              "model_prob": null,
-              "market_prob": null,
-              "fair_odds": null,
-              "edge": null,
-              "edge_at_price": null,
-              "ev": null,
-              "tier": null,
-              "data_quality": null,
+              "model_raw": 0.5116,
+              "model_prob": 0.5729,
+              "market_prob": 0.6018,
+              "fair_odds": -134,
+              "edge": -0.0288,
+              "edge_at_price": -0.0567,
+              "ev": -0.0901,
+              "tier": "Low",
+              "data_quality": "Medium",
               "reasons": [
-                "Line from the ESPN/DraftKings scoreboard. This game was not modeled in the latest refresh."
+                "Model under 3.5: 51.2% vs market 60.2%.",
+                "Projected total 3.6 from season/recent scoring & allowing averages (no pace/weather/lineup inputs). Line moved 2.5 -> 3.5.",
+                "NEW L5 LWWLD (MOV 0.2), CHE L5 WDLWW (MOV 0.4)"
               ],
               "flags": [
-                "!not modeled this refresh"
+                "injury report not available for this league"
               ],
-              "caution": [
-                "no model on this refresh"
-              ],
-              "case_against": "No model was run, so there is no edge to show.",
-              "next_step": "Open a modeled game for a full pick, or wait for the next refresh."
+              "caution": [],
+              "case_against": "Averages ignore pace changes, weather, rest-day lineups and opponent-adjusted defense; totals markets are among the sharpest.",
+              "next_step": "Pass. Only interesting at -128 or better.",
+              "proven": true
             }
           }
         }
