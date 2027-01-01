@@ -35,13 +35,13 @@
     "draftkings": {
       "ml_home": 330.0,
       "ml_away": -425.0,
+      "spread_home": 10.5,
+      "spread_home_odds": -105.0,
+      "spread_away": -10.5,
+      "spread_away_odds": -115.0,
       "total": 54.5,
       "over_odds": -115.0,
-      "under_odds": -105.0,
-      "spread_home": 10.5,
-      "spread_home_odds": -108.0,
-      "spread_away": -10.5,
-      "spread_away_odds": -112.0
+      "under_odds": -105.0
     }
   },
   "badge": null,
@@ -153,22 +153,22 @@
               "selection": "LT +10.5",
               "side": "home",
               "line": 10.5,
-              "odds": -108.0,
+              "odds": -105.0,
               "model_raw": 0.8078,
-              "model_prob": 0.4957,
-              "market_prob": 0.4957,
-              "fair_odds": 102,
+              "model_prob": 0.4892,
+              "market_prob": 0.4892,
+              "fair_odds": 104,
               "edge": 0.0,
-              "edge_at_price": -0.0236,
-              "ev": -0.0454,
+              "edge_at_price": -0.023,
+              "ev": -0.045,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model LT +10.5 covers 80.8% vs market 49.6%.",
+                "Model LT +10.5 covers 80.8% vs market 48.9%.",
                 "Projected margin LT +3.0 vs line LT +10.5.",
                 "MEM L5 - (MOV None), LT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (81% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (81% vs 49%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
                 "!no completed games this season for at least one team",
@@ -178,7 +178,7 @@
                 "thin data: no completed games this season for at least one team; injury report not available for this league"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +106 or better.",
+              "next_step": "Pass. Only interesting at +109 or better.",
               "proven": false
             }
           }
@@ -191,22 +191,22 @@
               "selection": "MEM -10.5",
               "side": "away",
               "line": -10.5,
-              "odds": -112.0,
+              "odds": -115.0,
               "model_raw": 0.1922,
-              "model_prob": 0.5043,
-              "market_prob": 0.5043,
-              "fair_odds": -102,
+              "model_prob": 0.5108,
+              "market_prob": 0.5108,
+              "fair_odds": -104,
               "edge": 0.0,
               "edge_at_price": -0.024,
-              "ev": -0.0454,
+              "ev": -0.045,
               "tier": "Low",
               "data_quality": "Low",
               "reasons": [
-                "Model MEM -10.5 covers 19.2% vs market 50.4%.",
+                "Model MEM -10.5 covers 19.2% vs market 51.1%.",
                 "Projected margin LT +3.0 vs line LT +10.5.",
                 "MEM L5 - (MOV None), LT L5 - (MOV None)",
                 "Backtest: the model showed no out-of-sample edge over the market for CFB spreads, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only.",
-                "Note: model far from market (19% vs 50%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
+                "Note: model far from market (19% vs 51%): usually means the model is missing info (lineups, motivation, SOS) (no tier downgrade in v2: backtested picks like this did not do worse against the closing line)."
               ],
               "flags": [
                 "!no completed games this season for at least one team",
@@ -217,7 +217,7 @@
                 "line move: spread moved against this side (+2.5 -> -10.5)"
               ],
               "case_against": "Margin s.d. is ~16.0 pts; one garbage-time/late score flips it, and the closing number is usually sharper than this model.",
-              "next_step": "Pass. Only interesting at +102 or better.",
+              "next_step": "Pass. Only interesting at -100 or better.",
               "proven": false
             }
           }
@@ -236,7 +236,7 @@
               "side": "over",
               "line": 54.5,
               "odds": -115.0,
-              "model_raw": 0.6247,
+              "model_raw": 0.6251,
               "model_prob": 0.5108,
               "market_prob": 0.5108,
               "fair_odds": -104,
@@ -274,7 +274,7 @@
               "side": "under",
               "line": 54.5,
               "odds": -105.0,
-              "model_raw": 0.3753,
+              "model_raw": 0.3749,
               "model_prob": 0.4892,
               "market_prob": 0.4892,
               "fair_odds": 104,
