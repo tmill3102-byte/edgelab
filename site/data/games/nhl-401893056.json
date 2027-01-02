@@ -19,7 +19,7 @@
   "away": {
     "abbr": "CHI",
     "name": "Chicago Blackhawks",
-    "record": "14-22-2",
+    "record": "15-22-2",
     "id": "4"
   },
   "score": null,
@@ -33,10 +33,10 @@
   },
   "lines": {
     "draftkings": {
-      "spread_away": 1.5,
-      "spread_away_odds": 105.0,
       "spread_home": -1.5,
-      "spread_home_odds": -125.0,
+      "spread_home_odds": -112.0,
+      "spread_away": 1.5,
+      "spread_away_odds": -108.0,
       "ml_home": -310.0,
       "ml_away": 250.0,
       "total": 5.5,
@@ -45,10 +45,10 @@
     }
   },
   "badge": null,
-  "model_summary": "Margin DAL +1.6 \u00b7 total 6.3",
+  "model_summary": "Margin DAL +1.9 \u00b7 total 6.3",
   "flags": [],
   "notes": [
-    "v2 ratings: margin DAL +1.6, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin DAL +1.9, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -85,6 +85,12 @@
     ],
     "away": [
       {
+        "name": "Anton Frondell",
+        "status": "Day-To-Day",
+        "pos": "C",
+        "key": false
+      },
+      {
         "name": "Bowen Byram",
         "status": "Injured Reserve",
         "pos": "D",
@@ -100,7 +106,7 @@
   },
   "form": {
     "home": "L5 WWLLL",
-    "away": "L5 LWLWL"
+    "away": "L5 WLWLW"
   },
   "markets": [
     {
@@ -115,7 +121,7 @@
               "side": "home",
               "line": null,
               "odds": -310.0,
-              "model_raw": 0.7378,
+              "model_raw": 0.7791,
               "model_prob": 0.7258,
               "market_prob": 0.7258,
               "fair_odds": -265,
@@ -125,9 +131,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model DAL win 73.8% vs market no-vig 72.6%.",
-                "v2 projected margin DAL +1.6 (ratings DAL +0.3, CHI -0.9, home edge 0.4); raw model 73.8%.",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
+                "Model DAL win 77.9% vs market no-vig 72.6%.",
+                "v2 projected margin DAL +1.9 (ratings DAL +0.3, CHI -0.9, home edge 0.4); raw model 77.9%.",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
+                "rest/back-to-back adjustment +0.35 to DAL's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -149,7 +156,7 @@
               "side": "away",
               "line": null,
               "odds": 250.0,
-              "model_raw": 0.2622,
+              "model_raw": 0.2209,
               "model_prob": 0.2742,
               "market_prob": 0.2742,
               "fair_odds": 265,
@@ -159,9 +166,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model CHI win 26.2% vs market no-vig 27.4%.",
-                "v2 projected margin DAL +1.6 (ratings DAL +0.3, CHI -0.9, home edge 0.4); raw model 26.2%.",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
+                "Model CHI win 22.1% vs market no-vig 27.4%.",
+                "v2 projected margin DAL +1.9 (ratings DAL +0.3, CHI -0.9, home edge 0.4); raw model 22.1%.",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
+                "rest/back-to-back adjustment +0.35 to DAL's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -178,38 +186,6 @@
       "market": "Spread",
       "sides": [
         {
-          "side": "away",
-          "offers": {
-            "draftkings": {
-              "market": "Spread",
-              "selection": "CHI +1.5",
-              "side": "away",
-              "line": 1.5,
-              "odds": 105.0,
-              "model_raw": 0.4887,
-              "model_prob": 0.4732,
-              "market_prob": 0.4675,
-              "fair_odds": 111,
-              "edge": 0.0057,
-              "edge_at_price": -0.0146,
-              "ev": -0.0299,
-              "tier": "Low",
-              "data_quality": "High",
-              "reasons": [
-                "Model CHI +1.5 covers 48.9% vs market 46.8%.",
-                "Projected margin DAL +1.6 vs line DAL -1.5.",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
-                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
-              ],
-              "flags": [],
-              "caution": [],
-              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +116 or better.",
-              "proven": true
-            }
-          }
-        },
-        {
           "side": "home",
           "offers": {
             "draftkings": {
@@ -217,20 +193,21 @@
               "selection": "DAL -1.5",
               "side": "home",
               "line": -1.5,
-              "odds": -125.0,
-              "model_raw": 0.5113,
-              "model_prob": 0.5268,
-              "market_prob": 0.5325,
-              "fair_odds": -111,
-              "edge": -0.0057,
-              "edge_at_price": -0.0288,
-              "ev": -0.0518,
+              "odds": -112.0,
+              "model_raw": 0.5634,
+              "model_prob": 0.5204,
+              "market_prob": 0.5043,
+              "fair_odds": -108,
+              "edge": 0.016,
+              "edge_at_price": -0.0079,
+              "ev": -0.015,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model DAL -1.5 covers 51.1% vs market 53.2%.",
-                "Projected margin DAL +1.6 vs line DAL -1.5.",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
+                "Model DAL -1.5 covers 56.3% vs market 50.4%.",
+                "Projected margin DAL +1.9 vs line DAL -1.5.",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
+                "rest/back-to-back adjustment +0.35 to DAL's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
@@ -238,7 +215,40 @@
                 "injury news: key player status uncertain - Jason Robertson (Injured Reserve)"
               ],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -107 or better.",
+              "next_step": "Pass. Only interesting at -104 or better.",
+              "proven": true
+            }
+          }
+        },
+        {
+          "side": "away",
+          "offers": {
+            "draftkings": {
+              "market": "Spread",
+              "selection": "CHI +1.5",
+              "side": "away",
+              "line": 1.5,
+              "odds": -108.0,
+              "model_raw": 0.4366,
+              "model_prob": 0.4796,
+              "market_prob": 0.4957,
+              "fair_odds": 108,
+              "edge": -0.016,
+              "edge_at_price": -0.0396,
+              "ev": -0.0763,
+              "tier": "Low",
+              "data_quality": "High",
+              "reasons": [
+                "Model CHI +1.5 covers 43.7% vs market 49.6%.",
+                "Projected margin DAL +1.9 vs line DAL -1.5.",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
+                "rest/back-to-back adjustment +0.35 to DAL's margin (away b2b)",
+                "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
+              ],
+              "flags": [],
+              "caution": [],
+              "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
+              "next_step": "Pass. Only interesting at +113 or better.",
               "proven": true
             }
           }
@@ -257,7 +267,7 @@
               "side": "over",
               "line": 5.5,
               "odds": -125.0,
-              "model_raw": 0.5972,
+              "model_raw": 0.5957,
               "model_prob": 0.5325,
               "market_prob": 0.5325,
               "fair_odds": -114,
@@ -267,9 +277,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 5.5: 59.7% vs market 53.2%.",
+                "Model over 5.5: 59.6% vs market 53.2%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -289,7 +299,7 @@
               "side": "under",
               "line": 5.5,
               "odds": 105.0,
-              "model_raw": 0.4028,
+              "model_raw": 0.4043,
               "model_prob": 0.4675,
               "market_prob": 0.4675,
               "fair_odds": 114,
@@ -299,9 +309,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 5.5: 40.3% vs market 46.8%.",
+                "Model under 5.5: 40.4% vs market 46.8%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "CHI L5 LWLWL (MOV -1.3), DAL L5 WWLLL (MOV 0.3)",
+                "CHI L5 WLWLW (MOV -1.2), DAL L5 WWLLL (MOV 0.3)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],

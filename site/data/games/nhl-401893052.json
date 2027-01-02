@@ -19,7 +19,7 @@
   "away": {
     "abbr": "BOS",
     "name": "Boston Bruins",
-    "record": "21-18-1",
+    "record": "21-19-1",
     "id": "1"
   },
   "score": null,
@@ -45,10 +45,10 @@
     }
   },
   "badge": null,
-  "model_summary": "Margin CBJ +0.1 \u00b7 total 6.3",
+  "model_summary": "Margin CBJ +0.5 \u00b7 total 6.3",
   "flags": [],
   "notes": [
-    "v2 ratings: margin CBJ +0.2, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
+    "v2 ratings: margin CBJ +0.5, total 6.3; probabilities are then blended with the market using backtested weights (BACKTEST.md)."
   ],
   "injuries": {
     "home": [
@@ -88,7 +88,7 @@
   },
   "form": {
     "home": "L5 WLLWL",
-    "away": "L5 LLWWL"
+    "away": "L5 LWWLL"
   },
   "markets": [
     {
@@ -103,7 +103,7 @@
               "side": "home",
               "line": null,
               "odds": -142.0,
-              "model_raw": 0.5239,
+              "model_raw": 0.5812,
               "model_prob": 0.5635,
               "market_prob": 0.5635,
               "fair_odds": -129,
@@ -113,9 +113,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model CBJ win 52.4% vs market no-vig 56.3%.",
-                "v2 projected margin CBJ +0.1 (ratings CBJ -0.2, BOS +0.1, home edge 0.4); raw model 52.4%.",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "Model CBJ win 58.1% vs market no-vig 56.3%.",
+                "v2 projected margin CBJ +0.5 (ratings CBJ -0.2, BOS +0.0, home edge 0.4); raw model 58.1%.",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
+                "rest/back-to-back adjustment +0.35 to CBJ's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -135,7 +136,7 @@
               "side": "away",
               "line": null,
               "odds": 120.0,
-              "model_raw": 0.4761,
+              "model_raw": 0.4188,
               "model_prob": 0.4365,
               "market_prob": 0.4365,
               "fair_odds": 129,
@@ -145,9 +146,10 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model BOS win 47.6% vs market no-vig 43.7%.",
-                "v2 projected margin CBJ +0.1 (ratings CBJ -0.2, BOS +0.1, home edge 0.4); raw model 47.6%.",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "Model BOS win 41.9% vs market no-vig 43.7%.",
+                "v2 projected margin CBJ +0.5 (ratings CBJ -0.2, BOS +0.0, home edge 0.4); raw model 41.9%.",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
+                "rest/back-to-back adjustment +0.35 to CBJ's margin (away b2b)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL moneylines, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -172,25 +174,26 @@
               "side": "away",
               "line": 1.5,
               "odds": -205.0,
-              "model_raw": 0.7092,
-              "model_prob": 0.6628,
+              "model_raw": 0.6569,
+              "model_prob": 0.648,
               "market_prob": 0.6447,
-              "fair_odds": -197,
-              "edge": 0.0181,
-              "edge_at_price": -0.0093,
-              "ev": -0.0139,
+              "fair_odds": -184,
+              "edge": 0.0033,
+              "edge_at_price": -0.0241,
+              "ev": -0.0359,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model BOS +1.5 covers 70.9% vs market 64.5%.",
-                "Projected margin CBJ +0.1 vs line CBJ -1.5.",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "Model BOS +1.5 covers 65.7% vs market 64.5%.",
+                "Projected margin CBJ +0.5 vs line CBJ -1.5.",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
+                "rest/back-to-back adjustment +0.35 to CBJ's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at -186 or better.",
+              "next_step": "Pass. Only interesting at -174 or better.",
               "proven": true
             }
           }
@@ -204,25 +207,26 @@
               "side": "home",
               "line": -1.5,
               "odds": 170.0,
-              "model_raw": 0.2908,
-              "model_prob": 0.3372,
+              "model_raw": 0.3431,
+              "model_prob": 0.352,
               "market_prob": 0.3553,
-              "fair_odds": 197,
-              "edge": -0.0181,
-              "edge_at_price": -0.0332,
-              "ev": -0.0895,
+              "fair_odds": 184,
+              "edge": -0.0033,
+              "edge_at_price": -0.0184,
+              "ev": -0.0497,
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model CBJ -1.5 covers 29.1% vs market 35.5%.",
-                "Projected margin CBJ +0.1 vs line CBJ -1.5.",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "Model CBJ -1.5 covers 34.3% vs market 35.5%.",
+                "Projected margin CBJ +0.5 vs line CBJ -1.5.",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
+                "rest/back-to-back adjustment +0.35 to CBJ's margin (away b2b)",
                 "Backtest (fit on 2024-25, 2025-26, 2026-27 to Nov 9): model gets 27% weight vs the market in log-odds for NHL spreads; walk-forward blend beat the opening line's log loss over 1632 test games (dLL -0.0006 \u00b1 0.0003)"
               ],
               "flags": [],
               "caution": [],
               "case_against": "One-goal games (and empty-net/late goals) decide most of these; goalie/lineup news isn't in the model.",
-              "next_step": "Pass. Only interesting at +202 or better.",
+              "next_step": "Pass. Only interesting at +190 or better.",
               "proven": true
             }
           }
@@ -241,7 +245,7 @@
               "side": "over",
               "line": 6.5,
               "odds": -110.0,
-              "model_raw": 0.4448,
+              "model_raw": 0.4433,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -251,9 +255,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model over 6.5: 44.5% vs market 50.0%.",
+                "Model over 6.5: 44.3% vs market 50.0%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
@@ -273,7 +277,7 @@
               "side": "under",
               "line": 6.5,
               "odds": -110.0,
-              "model_raw": 0.5552,
+              "model_raw": 0.5567,
               "model_prob": 0.5,
               "market_prob": 0.5,
               "fair_odds": 100,
@@ -283,9 +287,9 @@
               "tier": "Low",
               "data_quality": "High",
               "reasons": [
-                "Model under 6.5: 55.5% vs market 50.0%.",
+                "Model under 6.5: 55.7% vs market 50.0%.",
                 "Projected total 6.3 from v2 team-total ratings (carry-over + this season; no weather/lineup inputs).",
-                "BOS L5 LLWWL (MOV 0.2), CBJ L5 WLLWL (MOV -0.6)",
+                "BOS L5 LWWLL (MOV 0.1), CBJ L5 WLLWL (MOV -0.6)",
                 "Backtest: the model showed no out-of-sample edge over the market for NHL totals, so the final % = market no-vig and this can't rate above Low. Raw model lean shown for context only."
               ],
               "flags": [],
